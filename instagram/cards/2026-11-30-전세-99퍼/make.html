@@ -1,49 +1,176 @@
-<html><head><meta charset="utf-8"><link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet"><style>
-*{margin:0;padding:0;box-sizing:border-box}body{background:#777;font-family:Pretendard;word-break:keep-all}
-.s{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:10px;background:#f4f1ea}
-.cover{background:url(room.jpg) center/cover}
-.cover .g{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 58%,rgba(0,0,0,.88) 100%)}
-.cover .t{position:absolute;left:70px;right:70px;bottom:170px;color:#fff}
-.cover .pill{display:inline-block;background:#ffd84d;color:#1a1a1a;font-weight:900;font-size:40px;padding:12px 30px;border-radius:50px;margin-bottom:26px}
-.cover h1{font-size:118px;font-weight:900;line-height:1.12;letter-spacing:-4px}
-.cover h1 em{font-style:normal;color:#ffd84d}
-.cover .sub{font-size:40px;font-weight:600;margin-top:26px;opacity:.92}
-.cover .br{position:absolute;left:70px;bottom:70px;color:#fff;font-size:30px;font-weight:800;opacity:.85}
-.hd{position:absolute;left:0;right:0;top:0;height:135px;display:flex;align-items:center;padding:0 60px;gap:20px}
-.hd .n{width:74px;height:74px;border-radius:50%;background:#1a2f5e;color:#fff;font-size:38px;font-weight:900;display:flex;align-items:center;justify-content:center}
-.hd .x{font-size:44px;font-weight:900;color:#1a2f5e;letter-spacing:-1px}
-.im{position:absolute;left:0;top:135px;width:1080px;height:1080px}
-.ft{position:absolute;left:0;right:0;bottom:0;height:135px;display:flex;align-items:center;justify-content:space-between;padding:0 60px;font-size:28px;font-weight:800;color:#555}
-.ft b{color:#e2560c}
-.inner{position:absolute;left:0;top:135px;width:1080px;height:1080px;padding:70px 60px;background:linear-gradient(160deg,#fff7e6,#ffe3b0)}
-.inner .pill{display:inline-block;background:#b45309;color:#fff;font-weight:800;font-size:44px;padding:16px 34px;border-radius:60px}
-.inner h2{font-size:104px;font-weight:900;line-height:1.12;letter-spacing:-4px;margin-top:40px;color:#1a1a1a}
-.inner h2 em{font-style:normal;color:#e2560c}
-.rows{margin-top:56px;display:flex;flex-direction:column;gap:24px}
-.r{background:#fff;border-radius:30px;padding:30px 36px;display:flex;align-items:center;gap:28px;box-shadow:0 8px 22px rgba(0,0,0,.08)}
-.k{flex:none;width:200px;text-align:center;font-size:40px;font-weight:900;color:#fff;border-radius:20px;padding:16px 0;background:#b45309}
-.v{font-size:50px;font-weight:900}.v em{font-style:normal;color:#e2560c}
-.cta{background:linear-gradient(160deg,#1a2f5e,#0f1d3d);color:#fff;text-align:center}
-.cta .big{position:absolute;left:60px;right:60px;top:300px;font-size:96px;font-weight:900;line-height:1.2;letter-spacing:-3px}
-.cta .big em{font-style:normal;color:#ffd84d}
-.cta .box{position:absolute;left:120px;right:120px;top:700px;background:#ffd84d;color:#1a2f5e;border-radius:40px;padding:44px;font-size:56px;font-weight:900;line-height:1.35}
-.cta .sm{position:absolute;left:0;right:0;top:1030px;font-size:40px;font-weight:700;opacity:.85}
-.cta .br{position:absolute;left:0;right:0;bottom:80px;font-size:32px;font-weight:800;opacity:.7}
-.cap{position:absolute;left:60px;right:60px;bottom:170px;background:rgba(0,0,0,.62);color:#fff;border-radius:24px;padding:26px 30px;font-size:46px;font-weight:900;text-align:center}
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff');font-weight:700}
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format('woff');font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#bbb}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFBF2;color:#16202E;padding:96px 90px 0;margin-bottom:20px;font-family:Pretendard,sans-serif;letter-spacing:-.03em}
+.dark{background:#16202E;color:#fff}
+.ser{display:inline-flex;align-items:center;gap:12px;font-family:G;font-weight:500;font-size:28px;color:#D9502A}
+.ser i{font-style:normal;background:#D9502A;color:#fff;border-radius:10px;padding:6px 14px;font-size:26px}
+.dark .ser{color:#FFD34D}.dark .ser i{background:#FFD34D;color:#16202E}
+.foot{position:absolute;left:90px;right:90px;bottom:54px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#A39579}
+.dark .foot{color:rgba(255,255,255,.6)}
+.save{position:absolute;right:90px;top:96px;font-size:24px;font-weight:700;color:#A39579}
+/* cover */
+.ct{font-family:G;font-weight:700;font-size:92px;line-height:1.2;margin-top:40px}.ct em{font-style:normal;color:#FFD34D}
+.cs{font-size:36px;font-weight:600;line-height:1.5;margin-top:28px;color:rgba(255,255,255,.85)}
+.cs b{color:#fff}
+.stack{position:absolute;left:90px;right:90px;bottom:150px;height:470px}
+.doc{position:absolute;width:420px;height:300px;background:#FFFBF2;border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.35);padding:34px 36px;color:#16202E}
+.doc b{font-family:G;font-weight:700;font-size:34px;display:block}
+.doc .ln{height:14px;background:#EDE3CC;border-radius:7px;margin-top:22px}
+.doc .ln.y{background:#FFD34D}
+.doc .no{position:absolute;right:28px;top:24px;font-family:G;font-weight:700;font-size:56px;color:#D9502A}
+.big5{position:absolute;right:0;bottom:-10px;font-family:G;font-weight:700;font-size:400px;line-height:.8;color:#FFD34D;opacity:.95}
+/* problem */
+.h{font-family:G;font-weight:700;font-size:72px;line-height:1.25;margin-top:30px}.h em{font-style:normal;color:#D9502A}
+.p{font-size:34px;line-height:1.6;margin-top:30px;color:#3B4656;font-weight:500}.p b{color:#16202E}
+.ice{margin-top:56px;position:relative;height:620px}
+.ice .w{position:absolute;left:0;right:0;top:150px;height:6px;background:#7FA7D8;border-radius:3px}
+.ice .up{position:absolute;left:250px;width:400px;top:0;height:150px;background:#fff;border:4px solid #16202E;border-bottom:0;border-radius:24px 24px 0 0;display:flex;align-items:center;justify-content:center;font-family:G;font-weight:700;font-size:38px}
+.ice .dn{position:absolute;left:110px;right:110px;top:156px;height:400px;background:#E8F0FA;border:4px dashed #7FA7D8;border-top:0;border-radius:0 0 40px 40px;padding:44px 50px}
+.ice .dn div{font-size:38px;font-weight:800;padding:14px 0;color:#16202E}.ice .dn div span{color:#D9502A;margin-right:12px}
+.ice .lb{position:absolute;font-size:24px;font-weight:700;color:#7FA7D8;right:0;top:110px}
+/* item */
+.num{font-family:G;font-weight:700;font-size:150px;line-height:.9;color:#D9502A;margin-top:34px}
+.it{font-family:G;font-weight:700;font-size:70px;line-height:1.2;margin-top:18px}
+.why{font-size:34px;font-weight:600;line-height:1.55;margin-top:24px;color:#3B4656}.why b{color:#D9502A}
+.paper{margin-top:44px;background:#fff;border-radius:26px;padding:38px 44px;box-shadow:0 10px 30px rgba(22,32,46,.08);position:relative}
+.paper .t{font-size:24px;font-weight:700;color:#A39579;letter-spacing:0}
+.row{display:flex;gap:24px;align-items:flex-start;padding:22px 0;border-bottom:2px solid #F1EADB}.row:last-child{border-bottom:0}
+.row .k{width:56px;height:56px;flex:none;border-radius:16px;background:#16202E;color:#FFD34D;font-family:G;font-weight:700;font-size:30px;display:flex;align-items:center;justify-content:center}
+.row .v{font-size:33px;font-weight:800;line-height:1.35}.row .v small{display:block;font-size:27px;font-weight:500;color:#5B6574;margin-top:6px;line-height:1.45}
+mark{background:linear-gradient(transparent 55%,#FFD34D 55%);color:inherit;padding:0 4px}
+.where{position:absolute;left:90px;right:90px;bottom:120px;display:flex;gap:16px}
+.where div{flex:1;background:#16202E;color:#fff;border-radius:20px;padding:22px 26px;font-size:26px;font-weight:600;line-height:1.4}
+.where div b{display:block;color:#FFD34D;font-size:22px;font-weight:700;margin-bottom:4px}
+/* summary */
+.tb{width:100%;border-collapse:collapse;margin-top:44px;background:#fff;border-radius:24px;overflow:hidden}
+.tb th{background:#16202E;color:#FFD34D;font-size:30px;font-weight:700;padding:20px 18px;text-align:left}
+.tb td{font-size:32px;padding:30px 20px;border-bottom:2px solid #F1EADB;vertical-align:top;line-height:1.4;font-weight:600;color:#3B4656}
+.tb td:first-child{font-weight:900;color:#16202E;white-space:nowrap}
+.tb td.c{width:60px;text-align:center}.bx{display:inline-block;width:36px;height:36px;border:4px solid #16202E;border-radius:8px}
+/* cta */
+.big{font-family:G;font-weight:700;font-size:84px;line-height:1.25;margin-top:60px}.big em{font-style:normal;color:#FFD34D}
+.btn{margin-top:56px;background:#FFFBF2;color:#16202E;border-radius:28px;padding:36px 44px}
+.btn div{font-size:38px;font-weight:800;padding:14px 0;display:flex;gap:18px;align-items:center}
+.btn div span{font-size:44px}
+.fol{margin-top:44px;font-size:32px;line-height:1.55;color:rgba(255,255,255,.85);font-weight:500}.fol b{color:#FFD34D}
+.ph{position:relative;margin-top:34px;border-radius:20px;overflow:hidden;box-shadow:0 12px 30px rgba(22,32,46,.15);background:#fff}
+.ph img{display:block;width:900px}
+.ph .hl{position:absolute;border:5px solid #D9502A;border-radius:12px}
+.ph .tg{position:absolute;background:#D9502A;color:#fff;font-size:24px;font-weight:800;padding:6px 14px;border-radius:10px;white-space:nowrap}
+
+.sch{margin-top:44px;background:#fff;border-radius:26px;padding:16px 40px;box-shadow:0 10px 30px rgba(22,32,46,.08)}
+.sch .r{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:2px solid #F1EADB;font-size:34px;font-weight:700}
+.sch .r:last-child{border-bottom:0}.sch .r b{font-family:G;font-weight:700;font-size:38px}.sch .r.hot{color:#D9502A}.sch .r.hot b{color:#D9502A}
+.sch .r small{display:block;font-size:24px;color:#8A8F98;font-weight:600;margin-top:4px}
+.bar{margin-top:30px}.bar .it{margin-bottom:34px}.bar .nm{font-size:30px;font-weight:800;display:flex;justify-content:space-between}.bar .nm span{font-size:24px;color:#8A8F98;font-weight:600}
+.bar .tr{height:64px;background:#F1EADB;border-radius:16px;margin-top:12px;position:relative;overflow:hidden}
+.bar .f{position:absolute;left:0;top:0;bottom:0;border-radius:16px;display:flex;align-items:center;justify-content:flex-end;padding-right:22px;font-family:G;font-weight:700;font-size:32px;color:#fff}
+.note{font-size:22px;color:#A39579;margin-top:16px;line-height:1.5}
+.big170{font-family:G;font-weight:700;font-size:250px;line-height:1;color:#FFD34D;letter-spacing:-.04em}
+.calc{position:absolute;left:90px;right:90px;bottom:140px;background:rgba(255,255,255,.07);border-radius:28px;padding:34px 44px;font-size:32px;line-height:1.7;font-weight:600;color:rgba(255,255,255,.85)}
+.calc b{color:#FFD34D;font-family:G;font-weight:700}
+.chk{margin-top:40px;background:#fff;border-radius:26px;padding:20px 40px;box-shadow:0 10px 30px rgba(22,32,46,.08)}
+.chk .c{display:flex;gap:22px;align-items:flex-start;padding:26px 0;border-bottom:2px solid #F1EADB}.chk .c:last-child{border-bottom:0}
+.chk .c i{font-style:normal;flex:none;width:52px;height:52px;border-radius:14px;background:#16202E;color:#FFD34D;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900}
+.chk .c div{font-size:36px;font-weight:800;line-height:1.35}.chk .c small{display:block;font-size:26px;font-weight:500;color:#5B6574;margin-top:6px;line-height:1.45}
+.ox{display:flex;align-items:center;gap:26px;background:#fff;border-radius:24px;padding:28px 34px;margin-top:22px;box-shadow:0 10px 30px rgba(22,32,46,.08)}
+.ox .m{flex:none;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:G;font-weight:700;font-size:58px;color:#fff}
+.ox .m.o{background:#2F7DE1}.ox .m.x{background:#D9502A}
+.ox .q{font-size:33px;font-weight:800;line-height:1.35}.ox .q small{display:block;font-size:26px;font-weight:500;color:#5B6574;margin-top:6px}
 </style></head><body>
-<div class="s cover" id="c0"><div class="g"></div><div class="t"><span class="pill">📌 계약 전에 저장!</span><h1>전세 계약할 때<br>99%가 <em>그냥<br>날리는 돈</em></h1><p class="sub">KB·안심전세 앱부터 보증료 40만 원까지</p></div><div class="br">착한언니복덕방 @goodsister4080</div></div>
-<div class="s" id="c1"><div class="hd"><div class="n">1</div><div class="x">보증료, 최대 40만 원 돌려받기</div></div><img class="im" src="s1.png" style="object-fit:cover"><div class="ft"><span>착한언니복덕방</span><span><b>1</b> / 8 · 저장해 두세요 📌</span></div></div>
-<div class="s" id="c2"><div class="hd"><div class="n">2</div><div class="x">빌라 시세도 KB시세로 확인</div></div><img class="im" src="s2.png" style="object-fit:cover"><div class="ft"><span>착한언니복덕방</span><span><b>2</b> / 8 · 저장해 두세요 📌</span></div></div>
-<div class="s" id="c3"><div class="hd"><div class="n">3</div><div class="x">안심전세 앱으로 한 번 더</div></div><img class="im" src="s3.png" style="object-fit:cover"><div class="ft"><span>착한언니복덕방</span><span><b>3</b> / 8 · 저장해 두세요 📌</span></div></div>
-<div class="s" id="c4"><div class="hd"><div class="n">4</div><div class="x">집주인 얼굴 말고 기록</div></div><img class="im" src="s4.png" style="object-fit:cover"><div class="ft"><span>착한언니복덕방</span><span><b>4</b> / 8 · 저장해 두세요 📌</span></div></div>
-<div class="s" id="c5"><div class="hd"><div class="n">5</div><div class="x">전월세 신고 = 확정일자 무료</div></div><div class="inner"><span class="pill">확정일자 따로 받으러 가지 마세요!</span><h2>계약하고 30일 안에<br><em>전월세 신고</em>하면</h2>
-<div class="rows"><div class="r"><span class="k">확정일자</span><span class="v">같이 <em>자동</em>으로</span></div>
-<div class="r"><span class="k">수수료</span><span class="v"><em>무료</em> (따로 받으면 600원)</span></div>
-<div class="r"><span class="k">어디서</span><span class="v">rtms.molit.go.kr · 주민센터</span></div></div></div><div class="ft"><span>착한언니복덕방</span><span><b>5</b> / 8 · 저장해 두세요 📌</span></div></div>
-<div class="s" id="c6"><div class="hd"><div class="n">6</div><div class="x">집주인 밀린 세금, 세입자도 열람</div></div><img class="im" src="s6.png" style="object-fit:cover"><div class="ft"><span>착한언니복덕방</span><span><b>6</b> / 8 · 저장해 두세요 📌</span></div></div>
-<div class="s" id="c7"><div class="hd"><div class="n">7</div><div class="x">전입신고는 평일, 정부24로</div></div><img class="im" src="s7.png" style="object-fit:cover"><div class="ft"><span>착한언니복덕방</span><span><b>7</b> / 8 · 저장해 두세요 📌</span></div></div>
-<div class="s" id="c8"><div class="hd"><div class="n">8</div><div class="x">짐 넣기 전 빈집 사진</div></div><img class="im" src="room.jpg" style="object-fit:cover"><div class="cap">벽·바닥·창틀·욕실을 날짜 나오게 📸</div><div class="ft"><span>착한언니복덕방</span><span><b>8</b> / 8 · 저장해 두세요 📌</span></div></div>
-<div class="s cta" id="c9"><div class="big">앱 메뉴까지<br>그대로 따라 하는<br><em>전세 체크리스트</em></div>
-<div class="box">💬 댓글에 「전세」<br>남기면 DM으로 보내 드려요</div>
-<div class="sm">단톡방·강의 초대 아니에요 😉</div><div class="br">손안의 내 편 부동산 · 착한언니복덕방</div></div>
+
+<div class="s dark" id="s1" style="background:#16202E url(cover-bg.jpg) center/cover">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,34,.55) 0%,rgba(14,22,34,0) 18%,rgba(14,22,34,0) 38%,rgba(14,22,34,.85) 60%,rgba(14,22,34,.97) 100%)"></div>
+ <div class="ser" style="position:relative"><i>🔐 전세 계약</i> 계약 전 필독</div>
+ <div style="position:absolute;left:90px;right:90px;bottom:120px">
+  <div class="ct" style="font-size:86px;margin:0">전세 계약할 때<br>99%가 <em>그냥<br>날리는 돈</em></div>
+  <div class="cs" style="font-size:34px;margin-top:22px"><b>보증료 40만 원</b>부터 <b>집주인 밀린 세금</b>까지</div>
+ </div>
+ <div class="foot"><span>착한언니복덕방 @goodsister4080</span><span>📌 저장 · 1/8</span></div>
+</div>
+
+<div class="s" id="s2">
+ <div class="ser"><i>돈</i> 보증보험 들었다면 꼭</div>
+ <div class="h" style="font-size:64px">낸 보증료<br><em>최대 40만 원</em> 돌려받아요</div>
+ <div class="sch">
+  <div class="r hot"><span>청년 · 신혼부부</span><b>전액</b></div>
+  <div class="r"><span>그 외<small>전 연령</small></span><b>90%</b></div>
+  <div class="r"><span>대상<small>서울 거주 무주택 · 보증금 3억 이하</small></span><b>최대 40만 원</b></div>
+ </div>
+ <div class="paper" style="margin-top:30px;padding:24px 40px"><div class="t">서울시 기준 · 2026년</div>
+  <div style="font-size:32px;font-weight:800;line-height:1.7;margin-top:8px"><mark>1월~12월 연중 접수</mark> · 예산 떨어지면 마감<br>정부24 · 구청에서 신청</div></div>
+ <div class="foot"><span>착한언니복덕방</span><span>2/8</span></div>
+</div>
+
+<div class="s" id="s3">
+ <div class="ser"><i>시세</i> 빌라도 확인돼요</div>
+ <div class="h" style="font-size:64px">이 보증금,<br><em>너무 높은 거 아냐?</em></div>
+ <div class="chk">
+  <div class="c"><i>1</i><div>KB부동산 앱<small>단지·주소 검색 → 시세 탭 · 빌라도 KB시세 확인</small></div></div>
+  <div class="c"><i>2</i><div>안심전세 앱으로 한 번 더<small>계약 전 → 시세조회&위험성진단</small></div></div>
+  <div class="c"><i>3</i><div>내 보증금 vs <mark>경매 낙찰 예상금액</mark><small>보증금이 더 높으면 위험 신호</small></div></div>
+ </div>
+ <div class="foot"><span>착한언니복덕방</span><span>3/8</span></div>
+</div>
+
+<div class="s" id="s4">
+ <div class="ser"><i>집주인</i> 얼굴 말고 기록</div>
+ <div class="h" style="font-size:64px">집주인<br><em>보증사고 이력</em> 조회</div>
+ <div class="paper" style="margin-top:40px">
+  <div class="row"><div class="k">1</div><div class="v">안심전세 앱 → 안심 조회<small>안심임대인 조회 → 임차인이신가요?</small></div></div>
+  <div class="row"><div class="k">2</div><div class="v">휴대폰 본인인증만 하면 OK<small>회원가입 없이 · 월 3회까지</small></div></div>
+  <div class="row"><div class="k">3</div><div class="v">보증사고 · 보증금지 여부 확인<small>다음 영업일 오전 10시부터 결과 확인</small></div></div>
+ </div>
+ <div class="note">⚠️ 공인중개사가 앱에 가입하고 동의해 줘야 조회돼요 · 계약 전에 먼저 요청하세요</div>
+ <div class="foot"><span>착한언니복덕방</span><span>4/8</span></div>
+</div>
+
+<div class="s" id="s5">
+ <div class="ser"><i>계약 후</i> 30일 안에</div>
+ <div class="h" style="font-size:64px">전월세 신고하면<br>확정일자 <em>무료</em></div>
+ <div class="sch">
+  <div class="r hot"><span>확정일자</span><b>자동 · 무료</b></div>
+  <div class="r"><span>대상<small>보증금 6천만 원 초과 또는 월세 30만 원 초과</small></span><b>신고 의무</b></div>
+  <div class="r"><span>어디서<small>부동산거래관리시스템 · 주민센터</small></span><b>30일 이내</b></div>
+ </div>
+ <div class="note">확정일자만 따로 받으면 주민센터 600원 · 대법원 인터넷등기소에서 부여됐는지 꼭 확인</div>
+ <div class="foot"><span>착한언니복덕방</span><span>5/8</span></div>
+</div>
+
+<div class="s" id="s6">
+ <div class="ser"><i>OX</i> 집주인 밀린 세금</div>
+ <div class="h" style="font-size:62px">등기부엔<br><em>안 나와요</em></div>
+ <div class="ox"><div class="m x">X</div><div class="q">세입자는 못 본다?<small>계약 후 ~ 입주 전, 집주인 동의 없이 세무서에서 열람</small></div></div>
+ <div class="ox"><div class="m o">O</div><div class="q">지방세는 따로 봐야 한다?<small>주민센터 · 위택스 「미납지방세 열람」</small></div></div>
+ <div class="ox"><div class="m o">O</div><div class="q">열람하면 집주인에게 알림이 간다?<small>몰래 보는 게 아니니 미리 말해 두면 편해요</small></div></div>
+ <div class="foot"><span>착한언니복덕방</span><span>6/8</span></div>
+</div>
+
+<div class="s" id="s7">
+ <div class="ser"><i>입주 날</i> 이 2가지</div>
+ <div class="h" style="font-size:64px">잔금은 <em>평일</em>,<br>짐 넣기 전 <em>사진</em></div>
+ <div class="chk">
+  <div class="c"><i>1</i><div>잔금일을 평일로<small>그날 바로 정부24 「전입신고+」 · 대항력은 다음 날 0시부터</small></div></div>
+  <div class="c"><i>2</i><div>짐 넣기 전 빈집 사진<small>벽·바닥·창틀·욕실을 날짜 나오게 · 나갈 때 원상복구 증거</small></div></div>
+ </div>
+ <div class="paper" style="margin-top:30px;padding:24px 40px"><div class="t">보증보험은</div>
+  <div style="font-size:32px;font-weight:800;line-height:1.6;margin-top:8px">전입신고 + 확정일자 + 실거주가 돼야 가입돼요</div></div>
+ <div class="foot"><span>착한언니복덕방</span><span>7/8</span></div>
+</div>
+
+<div class="s dark" id="s8">
+ <div class="ser"><i>정리</i></div>
+ <div class="big" style="font-size:72px">전세 계약 전,<br><em>저장해 두세요</em></div>
+ <div class="btn">
+  <div><span>💰</span>보증료 최대 40만 원 돌려받기</div>
+  <div><span>🔎</span>앱으로 시세 · 집주인 기록 확인</div>
+  <div><span>🧾</span>전월세 신고 · 밀린 세금 열람</div>
+ </div>
+ <div class="fol">💬 댓글에 <b>'전세'</b> 남기시면<br>앱 메뉴까지 따라 하는 자료 DM으로 보내 드려요</div>
+ <div class="foot"><span>착한언니복덕방 @goodsister4080</span><span>8/8</span></div>
+</div>
 </body></html>
