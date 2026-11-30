@@ -1,0 +1,41 @@
+<html><head><meta charset="utf-8"><link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Pretendard;background:#000}
+#c{width:1080px;height:1080px;background:#000;position:relative;overflow:hidden}
+#wave{position:absolute;left:0;right:0;top:120px;height:200px;display:flex;align-items:center;justify-content:center;gap:10px}
+#wave i{display:block;width:10px;border-radius:6px;background:#fff}
+#sub{position:absolute;left:70px;top:560px;width:560px;color:#fff;font-weight:900;font-size:76px;line-height:1.3;letter-spacing:-1px}
+#sub div{opacity:0}
+#av{position:absolute;right:70px;top:470px;width:330px;text-align:center}
+#nm{margin-top:14px;color:#fff;font-size:44px;font-weight:800}
+#end{position:absolute;left:0;right:0;bottom:90px;text-align:center;color:#ff453a;font-size:44px;font-weight:800;opacity:0}
+</style></head><body><div id="c">
+<div id="wave"></div>
+<div id="sub"><div id="l1">저 돈 없어요.</div><div id="l2">명의만<br>빌려준 거라.</div></div>
+<div id="av"><svg viewBox="0 0 300 330" width="330">
+ <circle cx="150" cy="160" r="150" fill="#1c2430"/>
+ <path d="M40 330 C50 250 100 230 150 230 C200 230 250 250 260 330Z" fill="#5b6472"/>
+ <path d="M115 235 L150 275 L185 235" fill="none" stroke="#454d59" stroke-width="10"/>
+ <rect x="132" y="190" width="36" height="50" rx="10" fill="#e9b98e"/>
+ <ellipse cx="150" cy="140" rx="68" ry="78" fill="#f2c69c"/>
+ <path d="M80 130 C78 70 115 52 150 54 C195 52 225 78 220 132 C212 108 200 96 190 92 C175 104 140 104 112 96 C100 104 88 116 80 130Z" fill="#2b2b2b"/>
+ <path d="M98 70 L88 52 M120 58 L116 40 M200 76 L214 62" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round"/>
+ <ellipse cx="82" cy="146" rx="10" ry="16" fill="#e9b98e"/><ellipse cx="218" cy="146" rx="10" ry="16" fill="#e9b98e"/>
+ <path d="M106 140 L134 140" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round"/><path d="M166 140 L194 140" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round"/>
+ <path d="M108 148 Q120 152 132 148 M168 148 Q180 152 192 148" stroke="#2b2b2b" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M104 124 L134 128 M166 128 L196 124" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round"/>
+ <path d="M150 150 Q146 168 154 172" stroke="#d9a47a" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M130 192 Q150 186 170 192" stroke="#8a4b3a" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <g fill="#8a7a6a" opacity=".5"><circle cx="122" cy="196" r="2.5"/><circle cx="132" cy="204" r="2.5"/><circle cx="168" cy="204" r="2.5"/><circle cx="178" cy="196" r="2.5"/><circle cx="150" cy="208" r="2.5"/></g>
+</svg><div id="nm">새 집주인</div></div>
+<div id="end">📞 통화 종료</div>
+</div>
+<script>
+const N=40,w=document.getElementById('wave');for(let i=0;i<N;i++)w.appendChild(document.createElement('i'));
+const bars=[...w.children];
+function talking(t){return (t>0.3&&t<1.7)||(t>2.3&&t<4.0)}
+function f(t){const on=talking(t);bars.forEach((b,i)=>{const c=Math.exp(-Math.pow((i-N/2)/(N/5),2));
+ const a=on?(0.35+0.65*Math.abs(Math.sin(t*13+i*1.7)*Math.sin(t*7.3+i*0.9))):0.04;b.style.height=(8+180*c*a)+'px';b.style.opacity=t>4.4?0.25:1});
+ const l1=document.getElementById('l1'),l2=document.getElementById('l2');
+ l1.style.opacity=t>0.3?1:0;l2.style.opacity=t>2.3?1:0;
+ document.getElementById('end').style.opacity=t>4.4?Math.min(1,(t-4.4)/0.2):0;}
+</script></body></html>
