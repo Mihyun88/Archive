@@ -5,27 +5,27 @@
 #wave i{display:block;width:10px;border-radius:6px;background:#fff}
 #sub{position:absolute;left:70px;top:560px;width:560px;color:#fff;font-weight:900;font-size:76px;line-height:1.3;letter-spacing:-1px}
 #sub div{opacity:0}
-#av{position:absolute;right:70px;top:470px;width:330px;text-align:center}
+#av{position:absolute;right:60px;top:440px;width:360px;text-align:center}
 #nm{margin-top:14px;color:#fff;font-size:44px;font-weight:800}
 #end{position:absolute;left:0;right:0;bottom:90px;text-align:center;color:#ff453a;font-size:44px;font-weight:800;opacity:0}
 </style></head><body><div id="c">
 <div id="wave"></div>
-<div id="sub"><div id="l1">저 돈 없어요.</div><div id="l2">명의만<br>빌려준 거라.</div></div>
-<div id="av"><svg viewBox="0 0 300 330" width="330">
- <circle cx="150" cy="160" r="150" fill="#1c2430"/>
- <path d="M40 330 C50 250 100 230 150 230 C200 230 250 250 260 330Z" fill="#5b6472"/>
- <path d="M115 235 L150 275 L185 235" fill="none" stroke="#454d59" stroke-width="10"/>
- <rect x="132" y="190" width="36" height="50" rx="10" fill="#e9b98e"/>
- <ellipse cx="150" cy="140" rx="68" ry="78" fill="#f2c69c"/>
- <path d="M80 130 C78 70 115 52 150 54 C195 52 225 78 220 132 C212 108 200 96 190 92 C175 104 140 104 112 96 C100 104 88 116 80 130Z" fill="#2b2b2b"/>
- <path d="M98 70 L88 52 M120 58 L116 40 M200 76 L214 62" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round"/>
- <ellipse cx="82" cy="146" rx="10" ry="16" fill="#e9b98e"/><ellipse cx="218" cy="146" rx="10" ry="16" fill="#e9b98e"/>
- <path d="M106 140 L134 140" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round"/><path d="M166 140 L194 140" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round"/>
- <path d="M108 148 Q120 152 132 148 M168 148 Q180 152 192 148" stroke="#2b2b2b" stroke-width="5" fill="none" stroke-linecap="round"/>
- <path d="M104 124 L134 128 M166 128 L196 124" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round"/>
- <path d="M150 150 Q146 168 154 172" stroke="#d9a47a" stroke-width="5" fill="none" stroke-linecap="round"/>
- <path d="M130 192 Q150 186 170 192" stroke="#8a4b3a" stroke-width="6" fill="none" stroke-linecap="round"/>
- <g fill="#8a7a6a" opacity=".5"><circle cx="122" cy="196" r="2.5"/><circle cx="132" cy="204" r="2.5"/><circle cx="168" cy="204" r="2.5"/><circle cx="178" cy="196" r="2.5"/><circle cx="150" cy="208" r="2.5"/></g>
+
+<div id="av"><svg viewBox="0 0 300 330" width="360">
+ <path d="M30 330 C38 262 88 238 150 238 C212 238 262 262 270 330Z" fill="#3d4654"/>
+ <path d="M118 240 Q150 268 182 240" fill="none" stroke="#2c333e" stroke-width="10"/>
+ <rect x="128" y="196" width="44" height="52" rx="12" fill="#e3a97c"/>
+ <path d="M86 140 C86 92 112 70 150 70 C188 70 214 92 214 140 L214 168 C214 212 186 232 150 232 C114 232 86 212 86 168Z" fill="#f0bd92"/>
+ <path d="M82 138 C76 84 106 50 152 50 C200 50 228 84 218 138 C214 116 206 102 196 96 C176 104 134 106 104 96 C94 104 86 118 82 138Z" fill="#1f1f22"/>
+ <path d="M104 96 C120 84 150 80 172 86" stroke="#1f1f22" stroke-width="14" fill="none" stroke-linecap="round"/>
+ <ellipse cx="84" cy="156" rx="11" ry="18" fill="#e3a97c"/><ellipse cx="216" cy="156" rx="11" ry="18" fill="#e3a97c"/>
+ <path d="M104 128 L136 134" stroke="#1f1f22" stroke-width="9" stroke-linecap="round"/><path d="M196 128 L164 134" stroke="#1f1f22" stroke-width="9" stroke-linecap="round"/>
+ <ellipse cx="121" cy="153" rx="9" ry="9" fill="#1f1f22"/><ellipse cx="179" cy="153" rx="9" ry="9" fill="#1f1f22"/>
+ <circle cx="124" cy="150" r="2.6" fill="#fff"/><circle cx="182" cy="150" r="2.6" fill="#fff"/>
+ <path d="M108 146 Q121 140 134 146 M166 146 Q179 140 192 146" stroke="#c98d63" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <path d="M150 158 Q144 180 156 184" stroke="#c98d63" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M132 204 Q150 200 168 204" stroke="#7a3d2e" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <path d="M100 196 C110 226 130 232 150 232 C170 232 190 226 200 196 C196 214 180 222 150 222 C120 222 104 214 100 196Z" fill="#c9a07c" opacity=".55"/>
 </svg><div id="nm">새 집주인</div></div>
 <div id="end">📞 통화 종료</div>
 </div>
@@ -35,7 +35,5 @@ const bars=[...w.children];
 function talking(t){return (t>0.3&&t<1.7)||(t>2.3&&t<4.0)}
 function f(t){const on=talking(t);bars.forEach((b,i)=>{const c=Math.exp(-Math.pow((i-N/2)/(N/5),2));
  const a=on?(0.35+0.65*Math.abs(Math.sin(t*13+i*1.7)*Math.sin(t*7.3+i*0.9))):0.04;b.style.height=(8+180*c*a)+'px';b.style.opacity=t>4.4?0.25:1});
- const l1=document.getElementById('l1'),l2=document.getElementById('l2');
- l1.style.opacity=t>0.3?1:0;l2.style.opacity=t>2.3?1:0;
- document.getElementById('end').style.opacity=t>4.4?Math.min(1,(t-4.4)/0.2):0;}
+  document.getElementById('end').style.opacity=t>4.4?Math.min(1,(t-4.4)/0.2):0;}
 </script></body></html>
