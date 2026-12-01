@@ -1,0 +1,14 @@
+# 인스타 댓글 자동 답글 (DM 막힘 대응)
+
+대상 게시물의 **모든 새 댓글**에 "프로필 링크 → 「📥 댓글로 신청한 자료」 → '버튼'" 안내 답글을 달아요.
+- 건너뛰기: goodsister4080·unnie_mind 댓글, 📢로 시작하는 고정 댓글, 이미 답글 단 댓글
+- 이사 꿀팁(DgPT-ZUhQIb)은 API 목록에서 숨겨져 있음 → 다시 뜨면 자동 추가 (11/25 이후 밀린 댓글까지)
+
+## 토큰
+코드에 토큰 없음. 환경 설정 → Network secrets에 `graph.facebook.com` / Authorization: Bearer 로 저장하면 프록시가 넣어 줌.
+
+## 실행
+```
+cd tools/ig-autoreply && START=2026-12-01T05:02:54+0000 python3 watch.py >> watch.log 2>&1
+```
+(클라우드에선 백그라운드 최대 2시간 → 2시간마다 다시 켜기)
