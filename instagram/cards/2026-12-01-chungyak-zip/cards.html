@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff');font-weight:700}
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format('woff');font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#bbb}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFBF2;color:#16202E;padding:96px 90px 0;margin-bottom:20px;font-family:Pretendard,sans-serif;letter-spacing:-.03em}
+.dark{background:#16202E;color:#fff}
+.chip{display:inline-block;background:#D9502A;color:#fff;border-radius:10px;padding:8px 18px;font-family:G;font-weight:500;font-size:28px}
+.dark .chip{background:#FFD34D;color:#16202E}
+.chip2{font-family:G;font-weight:500;font-size:28px;color:#D9502A;margin-left:14px}
+.foot{position:absolute;left:90px;right:90px;bottom:54px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#A39579}
+.dark .foot{color:rgba(255,255,255,.6)}
+/* cover */
+.cover{background:#0E1622 url(cover-bg.jpg) center 80%/cover}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,34,.78) 0%,rgba(14,22,34,.55) 45%,rgba(14,22,34,.9) 100%)}
+.cover>*{position:relative}.cover>.foot,.cover>.badge{position:absolute}
+.ct{font-family:G;font-weight:700;font-size:104px;line-height:1.18;margin-top:44px;letter-spacing:-.02em}.ct em{font-style:normal;color:#FFD34D}
+.cs{font-size:38px;font-weight:600;line-height:1.55;margin-top:34px;color:rgba(255,255,255,.88)}.cs b{color:#FFD34D}
+.badge{position:absolute;left:90px;bottom:170px;display:flex;gap:18px}
+.badge span{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.4);border-radius:40px;padding:12px 28px;font-size:30px;font-weight:700}
+/* list */
+.h{font-family:G;font-weight:700;font-size:64px;line-height:1.25;margin-top:26px}.h em{font-style:normal;color:#D9502A}
+.sub{font-size:28px;font-weight:600;color:#8A7C60;margin-top:10px}
+.box{background:#fff;border-radius:30px;margin-top:30px;box-shadow:0 6px 24px rgba(60,40,10,.06);overflow:hidden}
+.r{display:flex;align-items:center;gap:26px;padding:0 34px;border-bottom:2px solid #F0E8D6}.r:last-child{border-bottom:0}
+.d{width:128px;flex:none;text-align:center}
+.d b{display:block;font-family:G;font-weight:700;font-size:44px;line-height:1}
+.d i{display:block;font-style:normal;font-size:22px;font-weight:700;color:#A39579;margin-top:8px}
+.d.today b{background:#FFD34D;border-radius:14px;padding:10px 0}
+.m{flex:1}
+.m b{display:block;font-size:31px;font-weight:800;line-height:1.28}
+.m span{display:block;font-size:24px;font-weight:600;color:#7B8494;margin-top:6px}
+.p{flex:none;text-align:right;font-size:25px;font-weight:700;color:#D9502A;line-height:1.35}
+.p small{display:block;font-size:20px;color:#A39579;font-weight:600}
+.grp{font-family:G;font-weight:500;font-size:28px;color:#16202E;margin:34px 0 0;display:flex;align-items:center;gap:12px}
+.grp i{font-style:normal;background:#16202E;color:#FFD34D;border-radius:8px;padding:4px 12px;font-size:24px}
+.note{font-size:23px;font-weight:600;color:#A39579;line-height:1.5;position:absolute;left:90px;right:90px;bottom:108px}
+/* last */
+.big{font-family:G;font-weight:700;font-size:86px;line-height:1.22;margin-top:40px}.big em{font-style:normal;color:#FFD34D}
+.pt{margin-top:56px;display:flex;flex-direction:column;gap:22px}
+.pt div{background:rgba(255,255,255,.08);border-radius:22px;padding:28px 34px;font-size:34px;font-weight:600;line-height:1.45}
+.pt b{color:#FFD34D}
+.cta{position:absolute;left:90px;right:90px;bottom:150px;background:#FFD34D;color:#16202E;border-radius:30px;padding:36px 40px;font-family:G;font-weight:700;font-size:48px;text-align:center;line-height:1.3}
+.cta small{display:block;font-family:Pretendard;font-weight:700;font-size:28px;margin-top:10px}
+</style></head><body>
+
+<div class="s cover dark" id="s1">
+  <div><span class="chip">📌 12/1 기준</span><span class="chip2" style="color:#FFD34D">서울 · 경기 · 인천</span></div>
+  <div class="ct">12월 수도권 청약<br><em>총정리.zip</em></div>
+  <div class="cs">12/1 기준 공고된 <b>12곳</b><br>접수일·발표일만 한 번에 모았어요</div>
+  <div class="badge"><span>아파트 6</span><span>오피스텔·도시형 2</span><span>무순위 4</span></div>
+  <div class="foot"><span>착한언니복덕방 @goodsister4080</span><span>📌 저장 · 1/4</span></div>
+</div>
+
+<div class="s" id="s2">
+  <div><span class="chip">아파트 본청약</span><span class="chip2">접수 빠른 순</span></div>
+  <div class="h">12월 <em>아파트 6곳</em></div>
+  <div class="sub">숫자는 1순위(해당지역) 접수일 · 노랑 = 오늘(12/1)</div>
+  <div class="box">
+    <div class="r" style="height:136px"><div class="d today"><b>12/01</b><i>1순위</i></div><div class="m"><b>고양 한신더휴 퍼스트원</b><span>고양 덕양구 · 102세대 · 민영</span></div><div class="p"><small>발표</small>12/09</div></div>
+    <div class="r" style="height:136px"><div class="d today"><b>12/01</b><i>1순위</i></div><div class="m"><b>소사 휴먼빌</b><span>부천 소사구 · 45세대 · 민영</span></div><div class="p"><small>발표</small>12/08</div></div>
+    <div class="r" style="height:136px"><div class="d today"><b>12/01</b><i>1순위</i></div><div class="m"><b>왕숙 한신더휴 센텀</b><span>남양주 왕숙 A-17BL · 379세대 · 공공</span></div><div class="p"><small>발표</small>12/08</div></div>
+    <div class="r" style="height:136px"><div class="d"><b>12/07</b><i>1순위</i></div><div class="m"><b>병점복합타운 주복1블록</b><span>화성 병점 · 726세대 · 공공</span></div><div class="p"><small>발표</small>12/23</div></div>
+    <div class="r" style="height:136px"><div class="d"><b>12/08</b><i>1순위</i></div><div class="m"><b>송도 대광로제비앙 모아엘가</b><span>인천 연수구 · 592세대 · 민영</span></div><div class="p"><small>발표</small>12/15</div></div>
+    <div class="r" style="height:150px"><div class="d"><b>12/09</b><i>1순위</i></div><div class="m"><b>용인반도체클러스터 동일하이빌 파크밸리 2단지</b><span>용인 처인구 · 661세대 · 민영</span></div><div class="p"><small>발표</small>12/16</div></div>
+  </div>
+  <div class="foot"><span>출처 청약홈 (2026.12.1 기준)</span><span>2/4</span></div>
+</div>
+
+<div class="s" id="s3">
+  <div><span class="chip">오피스텔·무순위</span><span class="chip2">세대 수 적어요</span></div>
+  <div class="h">오피스텔 <em>2곳</em> · 무순위 <em>4곳</em></div>
+  <div class="grp"><i>오피스텔·도시형</i></div>
+  <div class="box" style="margin-top:16px">
+    <div class="r" style="height:112px"><div class="d today"><b>12/01</b></div><div class="m"><b>더샵 퍼스트월드</b><span>서울 중랑구 상봉동 · 308세대</span></div><div class="p"><small>발표</small>12/04</div></div>
+    <div class="r" style="height:112px"><div class="d"><b>12/07</b></div><div class="m"><b>청라 아크원 푸르지오</b><span>인천 청라 · 987세대</span></div><div class="p"><small>발표</small>12/11</div></div>
+  </div>
+  <div class="grp"><i>무순위·잔여세대</i></div>
+  <div class="box" style="margin-top:16px">
+    <div class="r" style="height:112px"><div class="d today"><b>12/01</b></div><div class="m"><b>향남역 그로브 스위첸</b><span>화성 향남읍 · 2세대</span></div><div class="p"><small>발표</small>12/04</div></div>
+    <div class="r" style="height:112px"><div class="d today"><b>12/01</b></div><div class="m"><b>한화포레나 영흥숲 (4차)</b><span>수원 영통구 · 2세대</span></div><div class="p"><small>발표</small>12/04</div></div>
+    <div class="r" style="height:112px"><div class="d today"><b>12/01</b></div><div class="m"><b>이천 서희스타힐스 SKY</b><span>이천 · 3세대 · 조합원 취소분</span></div><div class="p"><small>발표</small>12/04</div></div>
+    <div class="r" style="height:112px"><div class="d"><b>12/02</b></div><div class="m"><b>청량리 롯데캐슬 하이루체</b><span>서울 동대문구 · 1세대 · 불법행위 재공급</span></div><div class="p"><small>발표</small>12/07</div></div>
+  </div>
+  <div class="note">※ 오피스텔·도시형은 분양·임대 구분이 단지마다 달라요. 공고 원문에서 꼭 확인하세요.</div>
+  <div class="foot"><span>출처 청약홈 (2026.12.1 기준)</span><span>3/4</span></div>
+</div>
+
+<div class="s dark" id="s4">
+  <div><span class="chip">저장해 두세요</span></div>
+  <div class="big">접수일에<br><em>다시 꺼내 보세요</em></div>
+  <div class="pt">
+    <div>접수는 <b>청약홈(applyhome.co.kr)</b>에서 해요</div>
+    <div>자격·일정은 단지마다 달라요<br><b>공고 원문</b>을 꼭 확인하세요</div>
+    <div>12/1 기준이에요<br>새 공고가 나오면 <b>이 카드에 추가해서</b> 올려요</div>
+  </div>
+  <div class="cta">📌 저장하고 접수일에 열어보기<small>※ 청약 권유가 아니에요 · 접수 전 청약홈 원문 확인</small></div>
+  <div class="foot"><span>착한언니복덕방 @goodsister4080</span><span>4/4</span></div>
+</div>
+</body></html>
