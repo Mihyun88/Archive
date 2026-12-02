@@ -22,6 +22,7 @@
 | 자취 | https://raw.githubusercontent.com/mihyun88/Archive/main/assets/landing/thumbs/jachwi.png | 첫 자취방 가이드 노션 (409f…6cf59b0a) |
 | 수리 | https://raw.githubusercontent.com/mihyun88/Archive/main/assets/landing/thumbs/suri.png | ✍️ 대표님께 노션 링크 받기 |
 | 잔금 | https://raw.githubusercontent.com/mihyun88/Archive/main/assets/landing/thumbs/jangeum.png | https://unnizip.kr/guide/jangeum/ (기존) |
+| 증여 ⭐NEW 12/2 (맨 앞) | https://raw.githubusercontent.com/mihyun88/Archive/main/assets/landing/thumbs/jeungyeo.png | https://www.notion.so/42af7921674681438e90c9fbeabb0b65 |
 - 이미지 alt = "○○ 자료 받기" · 각 링크에 utm_content=links_{키워드}
 - 원본 HTML: assets/landing/thumbs/make.html (새 버튼 추가 시 같은 틀)
 
@@ -104,3 +105,10 @@
 2. UTM·GA4 이벤트 심기
 3. 키워드 검색창 · 상황별 탭 · 아코디언
 4. 카톡 채널 웰컴 메시지 (대표님이 관리자센터에서)
+
+
+## 12/2 업데이트 — DM 대신 「팔로우 + 프로필 링크」
+- 「📥 댓글로 신청한 자료」 섹션 제목 아래 안내 문구를 이렇게 바꿔 주세요:
+  > 💛 팔로우해 두시면 프로필 링크에서 **언제든** 자료를 다시 볼 수 있어요
+- 소셜비즈(DM) 안내 문구가 있으면 빼기 (DM 발송이 막혀 있어서 안 씀)
+- 새 버튼 **증여** 추가 (위 표, 최신 릴스라 그리드 맨 앞) · 검색 키워드: 증여, 부모님, 결혼, 혼인
