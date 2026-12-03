@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff');font-weight:700}
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format('woff');font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#bbb}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFBF2;color:#16202E;padding:96px 90px 0;margin-bottom:20px;font-family:Pretendard,sans-serif;letter-spacing:-.03em}
+.dark{background:#16202E;color:#fff}
+.ser{display:inline-flex;align-items:center;gap:12px;font-family:G;font-weight:500;font-size:28px;color:#D9502A}
+.ser i{font-style:normal;background:#D9502A;color:#fff;border-radius:10px;padding:6px 14px;font-size:26px}
+.dark .ser{color:#FFD34D}.dark .ser i{background:#FFD34D;color:#16202E}
+.foot{position:absolute;left:90px;right:90px;bottom:54px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#A39579}
+.dark .foot{color:rgba(255,255,255,.6)}
+.save{position:absolute;right:90px;top:96px;font-size:24px;font-weight:700;color:#A39579}
+/* cover */
+.ct{font-family:G;font-weight:700;font-size:92px;line-height:1.2;margin-top:40px}.ct em{font-style:normal;color:#FFD34D}
+.cs{font-size:36px;font-weight:600;line-height:1.5;margin-top:28px;color:rgba(255,255,255,.85)}
+.cs b{color:#fff}
+.stack{position:absolute;left:90px;right:90px;bottom:150px;height:470px}
+.doc{position:absolute;width:420px;height:300px;background:#FFFBF2;border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.35);padding:34px 36px;color:#16202E}
+.doc b{font-family:G;font-weight:700;font-size:34px;display:block}
+.doc .ln{height:14px;background:#EDE3CC;border-radius:7px;margin-top:22px}
+.doc .ln.y{background:#FFD34D}
+.doc .no{position:absolute;right:28px;top:24px;font-family:G;font-weight:700;font-size:56px;color:#D9502A}
+.big5{position:absolute;right:0;bottom:-10px;font-family:G;font-weight:700;font-size:400px;line-height:.8;color:#FFD34D;opacity:.95}
+/* problem */
+.h{font-family:G;font-weight:700;font-size:72px;line-height:1.25;margin-top:30px}.h em{font-style:normal;color:#D9502A}
+.p{font-size:34px;line-height:1.6;margin-top:30px;color:#3B4656;font-weight:500}.p b{color:#16202E}
+.ice{margin-top:56px;position:relative;height:620px}
+.ice .w{position:absolute;left:0;right:0;top:150px;height:6px;background:#7FA7D8;border-radius:3px}
+.ice .up{position:absolute;left:250px;width:400px;top:0;height:150px;background:#fff;border:4px solid #16202E;border-bottom:0;border-radius:24px 24px 0 0;display:flex;align-items:center;justify-content:center;font-family:G;font-weight:700;font-size:38px}
+.ice .dn{position:absolute;left:110px;right:110px;top:156px;height:400px;background:#E8F0FA;border:4px dashed #7FA7D8;border-top:0;border-radius:0 0 40px 40px;padding:44px 50px}
+.ice .dn div{font-size:38px;font-weight:800;padding:14px 0;color:#16202E}.ice .dn div span{color:#D9502A;margin-right:12px}
+.ice .lb{position:absolute;font-size:24px;font-weight:700;color:#7FA7D8;right:0;top:110px}
+/* item */
+.num{font-family:G;font-weight:700;font-size:150px;line-height:.9;color:#D9502A;margin-top:34px}
+.it{font-family:G;font-weight:700;font-size:70px;line-height:1.2;margin-top:18px}
+.why{font-size:34px;font-weight:600;line-height:1.55;margin-top:24px;color:#3B4656}.why b{color:#D9502A}
+.paper{margin-top:44px;background:#fff;border-radius:26px;padding:38px 44px;box-shadow:0 10px 30px rgba(22,32,46,.08);position:relative}
+.paper .t{font-size:24px;font-weight:700;color:#A39579;letter-spacing:0}
+.row{display:flex;gap:24px;align-items:flex-start;padding:22px 0;border-bottom:2px solid #F1EADB}.row:last-child{border-bottom:0}
+.row .k{width:56px;height:56px;flex:none;border-radius:16px;background:#16202E;color:#FFD34D;font-family:G;font-weight:700;font-size:30px;display:flex;align-items:center;justify-content:center}
+.row .v{font-size:33px;font-weight:800;line-height:1.35}.row .v small{display:block;font-size:27px;font-weight:500;color:#5B6574;margin-top:6px;line-height:1.45}
+mark{background:linear-gradient(transparent 55%,#FFD34D 55%);color:inherit;padding:0 4px}
+.where{position:absolute;left:90px;right:90px;bottom:120px;display:flex;gap:16px}
+.where div{flex:1;background:#16202E;color:#fff;border-radius:20px;padding:22px 26px;font-size:26px;font-weight:600;line-height:1.4}
+.where div b{display:block;color:#FFD34D;font-size:22px;font-weight:700;margin-bottom:4px}
+/* summary */
+.tb{width:100%;border-collapse:collapse;margin-top:44px;background:#fff;border-radius:24px;overflow:hidden}
+.tb th{background:#16202E;color:#FFD34D;font-size:30px;font-weight:700;padding:20px 18px;text-align:left}
+.tb td{font-size:32px;padding:30px 20px;border-bottom:2px solid #F1EADB;vertical-align:top;line-height:1.4;font-weight:600;color:#3B4656}
+.tb td:first-child{font-weight:900;color:#16202E;white-space:nowrap}
+.tb td.c{width:60px;text-align:center}.bx{display:inline-block;width:36px;height:36px;border:4px solid #16202E;border-radius:8px}
+/* cta */
+.big{font-family:G;font-weight:700;font-size:84px;line-height:1.25;margin-top:60px}.big em{font-style:normal;color:#FFD34D}
+.btn{margin-top:56px;background:#FFFBF2;color:#16202E;border-radius:28px;padding:36px 44px}
+.btn div{font-size:38px;font-weight:800;padding:14px 0;display:flex;gap:18px;align-items:center}
+.btn div span{font-size:44px}
+.fol{margin-top:44px;font-size:32px;line-height:1.55;color:rgba(255,255,255,.85);font-weight:500}.fol b{color:#FFD34D}
+.ph{position:relative;margin-top:34px;border-radius:20px;overflow:hidden;box-shadow:0 12px 30px rgba(22,32,46,.15);background:#fff}
+.ph img{display:block;width:900px}
+.ph .hl{position:absolute;border:5px solid #D9502A;border-radius:12px}
+.ph .tg{position:absolute;background:#D9502A;color:#fff;font-size:24px;font-weight:800;padding:6px 14px;border-radius:10px;white-space:nowrap}
+
+.sch{margin-top:44px;background:#fff;border-radius:26px;padding:16px 40px;box-shadow:0 10px 30px rgba(22,32,46,.08)}
+.sch .r{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:2px solid #F1EADB;font-size:34px;font-weight:700}
+.sch .r:last-child{border-bottom:0}.sch .r b{font-family:G;font-weight:700;font-size:38px}.sch .r.hot{color:#D9502A}.sch .r.hot b{color:#D9502A}
+.sch .r small{display:block;font-size:24px;color:#8A8F98;font-weight:600;margin-top:4px}
+.bar{margin-top:30px}.bar .it{margin-bottom:34px}.bar .nm{font-size:30px;font-weight:800;display:flex;justify-content:space-between}.bar .nm span{font-size:24px;color:#8A8F98;font-weight:600}
+.bar .tr{height:64px;background:#F1EADB;border-radius:16px;margin-top:12px;position:relative;overflow:hidden}
+.bar .f{position:absolute;left:0;top:0;bottom:0;border-radius:16px;display:flex;align-items:center;justify-content:flex-end;padding-right:22px;font-family:G;font-weight:700;font-size:32px;color:#fff}
+.note{font-size:22px;color:#A39579;margin-top:16px;line-height:1.5}
+.big170{font-family:G;font-weight:700;font-size:250px;line-height:1;color:#FFD34D;letter-spacing:-.04em}
+.calc{position:absolute;left:90px;right:90px;bottom:140px;background:rgba(255,255,255,.07);border-radius:28px;padding:34px 44px;font-size:32px;line-height:1.7;font-weight:600;color:rgba(255,255,255,.85)}
+.calc b{color:#FFD34D;font-family:G;font-weight:700}
+.chk{margin-top:40px;background:#fff;border-radius:26px;padding:20px 40px;box-shadow:0 10px 30px rgba(22,32,46,.08)}
+.chk .c{display:flex;gap:22px;align-items:flex-start;padding:26px 0;border-bottom:2px solid #F1EADB}.chk .c:last-child{border-bottom:0}
+.chk .c i{font-style:normal;flex:none;width:52px;height:52px;border-radius:14px;background:#16202E;color:#FFD34D;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900}
+.chk .c div{font-size:36px;font-weight:800;line-height:1.35}.chk .c small{display:block;font-size:26px;font-weight:500;color:#5B6574;margin-top:6px;line-height:1.45}
+.ox{display:flex;align-items:center;gap:26px;background:#fff;border-radius:24px;padding:28px 34px;margin-top:22px;box-shadow:0 10px 30px rgba(22,32,46,.08)}
+.ox .m{flex:none;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:G;font-weight:700;font-size:58px;color:#fff}
+.ox .m.o{background:#2F7DE1}.ox .m.x{background:#D9502A}
+.ox .q{font-size:33px;font-weight:800;line-height:1.35}.ox .q small{display:block;font-size:26px;font-weight:500;color:#5B6574;margin-top:6px}
+
+.s{word-break:keep-all}
+.h{font-size:86px!important;line-height:1.22}
+.chk{margin-top:56px}.chk .c{padding:36px 0}.chk .c i{width:64px;height:64px;font-size:36px}
+.chk .c div{font-size:48px}.chk .c small{font-size:33px;margin-top:10px}
+.sch{margin-top:56px}.sch .r{font-size:44px;padding:36px 0}.sch .r b{font-size:50px}.sch .r small{font-size:30px}
+.paper .t{font-size:30px}
+.row{padding:30px 0}.row .k{width:66px;height:66px;font-size:36px}.row .v{font-size:44px}.row .v small{font-size:33px}
+.ox{padding:38px 40px;margin-top:30px}.ox .m{width:110px;height:110px;font-size:64px}.ox .q{font-size:44px}.ox .q small{font-size:32px;margin-top:10px}
+.note{font-size:30px;margin-top:26px}
+.big{font-size:92px!important}.btn div{font-size:46px;padding:20px 0}.btn div span{font-size:52px}.fol{font-size:40px}
+.ser{font-size:34px}.ser i{font-size:32px}
+.foot{font-size:28px}
+.pv{font-size:40px!important}
+#s2 .sch{margin-top:40px}#s2 .sch .r{padding:24px 0}#s2 .paper{margin-top:24px!important}#s2 .pv{font-size:36px!important}
+
+.tx{width:100%;border-collapse:separate;border-spacing:0;margin-top:48px;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(22,32,46,.08)}
+.tx th{background:#16202E;color:#FFD34D;font-size:30px;font-weight:700;padding:22px 14px}
+.tx td{font-size:36px;font-weight:800;text-align:center;padding:30px 12px;border-top:2px solid #F1EADB;color:#16202E}
+.tx tr.hot td{background:#FFF1E8;color:#D9502A}
+.tx td.k{font-size:30px;text-align:left;padding-left:30px;line-height:1.35}
+.src{position:absolute;left:90px;right:90px;bottom:110px;font-size:24px;color:#A39579;font-weight:600;line-height:1.5}
+.bul{margin-top:44px}
+.bul>div{display:flex;gap:22px;align-items:flex-start;font-size:38px;font-weight:800;line-height:1.4;padding:22px 0;border-bottom:2px solid #F1EADB}
+.bul>div>span{flex:none;width:58px;height:58px;border-radius:16px;background:#D9502A;color:#fff;font-family:G;font-size:30px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.bul small{display:block;font-size:28px;font-weight:500;color:#5B6574;margin-top:6px}
+.gap{margin-top:40px;background:#16202E;color:#fff;border-radius:26px;padding:34px 40px;font-size:34px;font-weight:700;line-height:1.5}
+.gap b{color:#FFD34D;font-family:G;font-size:52px}
+</style></head><body>
+<div class="s dark" id="s1" style="background:#16202E url(cover-bg.jpg) center/cover">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,34,.55) 0%,rgba(14,22,34,0) 18%,rgba(14,22,34,0) 34%,rgba(14,22,34,.85) 58%,rgba(14,22,34,.97) 100%)"></div>
+ <div class="ser" style="position:relative"><i>🏛️ 국회 통과</i> 집 있는 분 필독</div>
+ <div style="position:absolute;left:90px;right:90px;bottom:120px">
+  <div class="ct" style="font-size:90px;margin:0">집 한 채,<br><em>2029년에 팔면<br>손해?</em></div>
+  <div class="cs" style="font-size:34px;margin-top:24px">같은 집인데 언제 파느냐에 따라<br><b>세금 1억 4천 차이</b> 😳</div>
+ </div>
+ <div class="foot"><span>착한언니복덕방 @goodsister4080</span><span>📌 저장 · 1/7</span></div>
+</div>
+
+<div class="s" id="s2">
+ <div class="ser"><i>12월 2일 밤</i> 국회 본회의 통과</div>
+ <div class="h">부동산 세금,<br><em>'얼마나 살았나'</em>로<br>바뀌어요</div>
+ <div class="bul">
+  <div><span>1</span><div>장특공 → 장기거주 소득공제<small>2029년부터 보유 공제 폐지, 거주만 인정</small></div></div>
+  <div><span>2</span><div>다주택 양도세 중과 단계적 강화<small>2029년 3주택 이상 +30%p</small></div></div>
+  <div><span>3</span><div>실거주 1주택 종부세 공제 14억<small>비거주는 12억 그대로</small></div></div>
+ </div>
+ <div class="foot"><span>착한언니복덕방</span><span>2/7</span></div>
+</div>
+
+<div class="s" id="s3">
+ <div class="ser"><i>장특공</i> 1세대 1주택</div>
+ <div class="h">보유는 줄고<br><em>거주</em>가 전부</div>
+ <table class="tx"><tr><th>팔 때</th><th>보유</th><th>거주</th><th>공제 상한</th></tr>
+  <tr><td>~2027년</td><td>연 4%</td><td>연 4%</td><td>-</td></tr>
+  <tr><td>2028년</td><td>연 2%</td><td>연 6%</td><td>20억</td></tr>
+  <tr class="hot"><td>2029년~</td><td>폐지</td><td>연 8%</td><td>10억</td></tr></table>
+ <div class="gap">10년 이상 실거주했다면<br>지금도 2029년에도 <b>최대 80%</b></div>
+ <div class="foot"><span>착한언니복덕방</span><span>3/7</span></div>
+</div>
+
+<div class="s" id="s4">
+ <div class="ser"><i>예시</i> 10억에 사서 25억에 판다면</div>
+ <div class="h">같은 집,<br>세금 <em>1억 4천</em> 차이</div>
+ <table class="tx"><tr><th></th><th>~2027</th><th>2028</th><th>2029~</th></tr>
+  <tr><td class="k">보유 10년<br>거주 5년</td><td>1억 860만</td><td>1억 4,300만</td><td style="color:#D9502A">1억 7,700만</td></tr>
+  <tr class="hot"><td class="k">보유 10년<br>거주 10년</td><td>4,300만</td><td>4,300만</td><td>3,300만</td></tr></table>
+ <div class="gap">거주 5년짜리 집은<br>2029년에 팔면 <b>약 7천만 원</b> 더 내요</div>
+ <div class="src">착한언니 예시 계산(약) · 1세대 1주택 · 양도세+지방소득세<br>필요경비·취득세 미반영 · 실제 세액은 세무사 상담</div>
+ <div class="foot"><span>착한언니복덕방</span><span>4/7</span></div>
+</div>
+
+<div class="s" id="s5">
+ <div class="ser"><i>다주택</i> 조정대상지역</div>
+ <div class="h">2029년엔<br>3주택 <em>+30%p</em></div>
+ <table class="tx"><tr><th>팔 때</th><th>2주택</th><th>3주택 이상</th></tr>
+  <tr><td>2027년</td><td>+5%p</td><td>+10%p</td></tr>
+  <tr><td>2028년</td><td>+10%p</td><td>+15%p</td></tr>
+  <tr class="hot"><td>2029년~</td><td>+20%p</td><td>+30%p</td></tr></table>
+ <div class="gap">정리할 집이 있다면<br><b>어느 집부터</b> 팔지 순서가 중요해요</div>
+ <div class="foot"><span>착한언니복덕방</span><span>5/7</span></div>
+</div>
+
+<div class="s" id="s6">
+ <div class="ser"><i>종부세 · 기본공제</i> 실거주 혜택</div>
+ <div class="h">실거주만<br>공제 <em>14억</em></div>
+ <table class="tx"><tr><th>구분</th><th>내용</th></tr>
+  <tr class="hot"><td class="k">실거주 1주택</td><td>종부세 공제 12억 → 14억</td></tr>
+  <tr><td class="k">비거주 1주택</td><td>12억 그대로</td></tr>
+  <tr><td class="k">10년 거주<br>양도가 30억 이하</td><td>양도세 기본공제<br>250만 → 2,500만</td></tr></table>
+ <div class="src">2027년부터 적용(보도) · 세부 기준은 시행령으로 확정</div>
+ <div class="foot"><span>착한언니복덕방</span><span>6/7</span></div>
+</div>
+
+<div class="s dark" id="s7">
+ <div class="ser"><i>정리</i></div>
+ <div class="big" style="margin-top:40px">내 집,<br><em>몇 년 살았는지</em><br>먼저 확인!</div>
+ <div class="btn">
+  <div><span>🏠</span>장특공은 이제 '거주'가 전부</div>
+  <div><span>📅</span>팔 계획 있으면 2027·2028·2029 비교</div>
+  <div><span>🏢</span>다주택은 정리 순서부터</div>
+  <div><span>💸</span>실거주 1주택 종부세 14억</div>
+ </div>
+ <div class="fol" style="font-size:30px;margin-top:36px">마포 1주택 계산 전체는 <b>프로필 블로그 링크</b>에서 👆<br>착한언니복덕방 팔로우하면 살이 되고 돈이 되는 정보 계속 드려요 💛</div>
+ <div class="foot"><span>착한언니복덕방 @goodsister4080</span><span>7/7</span></div>
+</div>
+</body></html>
