@@ -12,3 +12,9 @@
 cd tools/ig-autoreply && START=2026-12-01T05:02:54+0000 python3 watch.py >> watch.log 2>&1
 ```
 (클라우드에선 백그라운드 최대 2시간 → 2시간마다 다시 켜기)
+
+## 12/3 토큰 재연결 메모
+- 메타 대시보드 사용 사례 → Instagram API → 「Instagram 로그인을 통한 API 설정」 → 토큰 생성 → **EAA…** 토큰이 나옴
+- 이 토큰은 graph.instagram.com에서는 Invalid, **graph.facebook.com + IG 사용자 ID(17841407481072802)** 로 동작 → lib.py 기본값을 fb로 변경
+- Network secrets: graph.facebook.com (Authorization / Bearer / 토큰) · 「토큰 생성」 다시 누르면 기존 토큰 무효 가능
+- 실행: `cd tools/ig-autoreply && START=2026-12-01T05:02:54+0000 nohup python3 watch.py >> watch.log 2>&1 &`

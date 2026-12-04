@@ -2,8 +2,9 @@
 # 환경 보안 키(graph.facebook.com Bearer)를 프록시가 넣어 줌. 없으면 IG_TOKEN 환경변수.
 import os,json,urllib.request,urllib.parse
 # IG_BASE=fb → graph.facebook.com(페이지 경유 토큰), 기본은 graph.instagram.com(인스타 로그인 토큰)
-BASE='https://graph.facebook.com/v24.0' if os.environ.get('IG_BASE')=='fb' else 'https://graph.instagram.com/v24.0'
-UID=os.environ.get('IG_UID','me')
+# 12/3: 대시보드 「토큰 생성」이 EAA 토큰을 줌 → graph.facebook.com에서만 동작 → 기본값을 fb로
+BASE='https://graph.instagram.com/v24.0' if os.environ.get('IG_BASE')=='ig' else 'https://graph.facebook.com/v24.0'
+UID=os.environ.get('IG_UID','17841407481072802')
 TOK=os.environ.get('IG_TOKEN','proxy-injects')
 def _req(url,data=None):
     if url.startswith('http'): u=url
