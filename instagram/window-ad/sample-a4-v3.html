@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>유리창 광고 A4 v3 (QR 포함)</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:210mm;height:297mm;overflow:hidden}
+body{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;background:#fffaf3;color:#2b2320;display:flex;flex-direction:column}
+.photo{position:relative;height:108mm;background:linear-gradient(#bfe0f5,#eaf5fb 55%,#d8e6d0);overflow:hidden}
+.photo svg{position:absolute;left:0;bottom:0;width:100%}
+.photo .ph{position:absolute;top:6mm;right:8mm;font-size:10pt;color:#5b7a8c;background:#ffffffaa;padding:1mm 3mm;border-radius:2mm}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(20,14,12,.82))}
+.title{position:absolute;left:12mm;right:12mm;bottom:8mm;z-index:2;color:#fff}
+.title small{font-size:17pt;font-weight:700;background:#ff6b57;padding:1mm 4mm;border-radius:3mm}
+.title h1{font-size:58pt;font-weight:900;line-height:1.1;margin-top:3mm}
+.title p{font-size:19pt;margin-top:1mm;opacity:.95}
+.body{padding:7mm 12mm 0;flex:1;display:flex;flex-direction:column}
+.src{font-size:16pt;color:#7a6a60;margin-bottom:3mm}
+.price{display:flex;gap:6mm}
+.box{flex:1;border-radius:5mm;padding:4mm 6mm;border:2.5px solid #ffd9cf;background:#fff}
+.box.j{border-color:#cfe0f7}
+.box .k{font-size:24pt;font-weight:900;color:#d94a36}
+.box.j .k{color:#3a7bd5}
+.box .v{font-size:68pt;font-weight:900;line-height:1.05}
+.box .v span{font-size:30pt}
+.box .d{font-size:16pt;color:#7a6a60}
+.chips{display:flex;gap:3mm;margin-top:5mm}
+.chip{flex:1;background:#fff3e8;border-radius:4mm;padding:5mm 3mm;text-align:center}
+.chip b{display:block;font-size:23pt}
+.chip span{font-size:14pt;color:#7a6a60}
+.note{font-size:12pt;color:#7a6a60;line-height:1.45;margin-top:4mm}
+.cta{margin:auto -12mm 0;background:#2b2320;color:#fff;padding:5mm 12mm;display:flex;align-items:center;justify-content:space-between;gap:8mm;text-align:left}.cta .l{flex:1}.qr{text-align:center;font-size:11pt}.qb{width:38mm;height:38mm;background:#fff;color:#2b2320;border-radius:3mm;display:flex;align-items:center;justify-content:center;font-size:16pt;font-weight:900;margin:0 auto 1.5mm}
+.cta h3{font-size:22pt}
+.cta .tel{font-size:34pt;font-weight:900;color:#ffd24d;line-height:1.2}
+.cta p{font-size:12pt;opacity:.9;line-height:1.4}
+</style></head><body>
+<div class="photo">
+<svg viewBox="0 0 210 70" preserveAspectRatio="none" height="70mm"><g fill="#8fb0c4"><rect x="8" y="22" width="28" height="48"/><rect x="40" y="10" width="32" height="60"/><rect x="76" y="26" width="26" height="44"/></g><g fill="#7a9db3"><rect x="110" y="8" width="34" height="62"/><rect x="148" y="20" width="28" height="50"/><rect x="180" y="30" width="26" height="40"/></g></svg>
+<div class="ph">📷 단지 실제 사진으로 교체</div>
+<div class="title"><small>마포구 아현·공덕 일대</small><h1>마포 그랑자이</h1><p>전용 84㎡ 최근 실거래</p></div>
+</div>
+<div class="body">
+<div class="src">국토교통부 실거래가 공개시스템 · 2026년 ○월 기준</div>
+<div class="price">
+<div class="box"><div class="k">매매</div><div class="v">○○.○<span>억</span></div><div class="d">○월 ○층 계약</div></div>
+<div class="box j"><div class="k">전세</div><div class="v">○.○<span>억</span></div><div class="d">○월 ○층 계약</div></div>
+</div>
+<div class="chips">
+<div class="chip"><b>○○○○세대</b><span>규모</span></div>
+<div class="chip"><b>20○○년</b><span>입주</span></div>
+<div class="chip"><b>○호선 ○○역</b><span>도보 ○분</span></div>
+</div>
+<p class="note">※ 실제 신고된 거래 기준 참고 정보이며 층·동·시점에 따라 다릅니다. 현재 매물 가격과 다를 수 있고, 해제·취소 거래는 제외했습니다. (샘플: ○는 게시 전 실제 값으로 교체)</p>
+<div class="cta"><div class="l"><h3>시세·전세 상담</h3><div class="tel">02-000-0000</div><p>착한언니복덕방 공인중개사사무소<br>서울 마포구 ○○로 ○○<br>등록번호 00000-0000-00000</p></div><div class="qr"><div class="qb">QR<br>(블로그)</div><span>스캔하면 단지 상세·<br>최신 시세 보기</span></div></div>
+</div>
+</body></html>
