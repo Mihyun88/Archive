@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "reels": [
     {
       "id": "h2",
@@ -588,6 +588,18 @@
     }
   ],
   "cards": [
+    {
+      "id": "c28",
+      "title": "이사 당일 순서.zip (들어가는 집 5 · 나가는 집 4)",
+      "status": "게시 완료",
+      "kind": "정보 카드",
+      "date": "2026-12-04",
+      "keyword": "이사",
+      "resource": null,
+      "insta": "https://www.instagram.com/p/Dgg7JxLCBqm/",
+      "folder": "https://github.com/Mihyun88/Archive/tree/main/instagram/cards/2026-12-04-moving-day-zip",
+      "memo": "4장 · 사진 표지(AI 실사) · 체크리스트·순서형 저장 실험 (청약 .zip 저장률 0.37% 대비 비교) · 12/4 13:11 API 게시 · 댓글 '이사' DM(소셜비즈 키워드 등록 필요) · 장기수선충당금 문구 대표님 확인 필요 · 고정 댓글은 앱에서 직접"
+    },
     {
       "id": "c27",
       "title": "12월 수도권 청약 총정리.zip (12/1 기준 12곳 접수일·발표일)",
