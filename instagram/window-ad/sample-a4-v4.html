@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>유리창 광고 A4 v4 (밝은 하단)</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:210mm;height:297mm;overflow:hidden}
+body{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;background:#fff;color:#2b2320;display:flex;flex-direction:column;padding:10mm 11mm 8mm}
+.band{background:#ff6b57;color:#fff;border-radius:3mm;padding:5mm 7mm;display:flex;justify-content:space-between;align-items:center}
+.band small{font-size:13pt;opacity:.95;display:block}
+.band h1{font-size:38pt;font-weight:900;line-height:1.1}
+.band .sz{background:#fff;color:#d94a36;font-size:19pt;font-weight:900;border-radius:3mm;padding:2mm 5mm;text-align:center;line-height:1.2}
+.band .sz span{display:block;font-size:11pt;font-weight:500}
+.grid{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:3mm;height:88mm;margin-top:4mm}
+.ph{position:relative;border-radius:2mm;overflow:hidden;background:linear-gradient(#bfe0f5,#eaf5fb 60%,#d8e6d0)}
+.ph.big{grid-row:1/3}
+.ph svg{position:absolute;left:0;bottom:0;width:100%;height:60%}
+.ph i{position:absolute;top:2mm;left:2mm;font-style:normal;font-size:9.5pt;color:#5b7a8c;background:#ffffffcc;padding:.5mm 2mm;border-radius:1.5mm}
+.src{font-size:14pt;color:#7a6a60;margin:4mm 0 2mm}
+.price{display:flex;gap:4mm}
+.box{flex:1;border-radius:3mm;border:2.5px solid #ffd0c6;background:#fff7f4;padding:3mm 6mm}
+.box.j{border-color:#c8dcf6;background:#f3f8ff}
+.box .k{font-size:20pt;font-weight:900;color:#d94a36}
+.box.j .k{color:#3a7bd5}
+.box .v{font-size:62pt;font-weight:900;line-height:1.05}
+.box .v span{font-size:28pt}
+.box .d{font-size:14pt;color:#7a6a60}
+table{width:100%;border-collapse:collapse;margin-top:4mm;font-size:15pt}
+th{width:24%;background:#ffe9e3;color:#d94a36;text-align:left;padding:2.2mm 4mm;border:1.5px solid #fff}
+td{background:#faf5f1;padding:2.2mm 4mm;font-weight:700;border:1.5px solid #fff}
+.note{font-size:10.5pt;color:#7a6a60;line-height:1.45;margin-top:3mm}
+.foot{margin-top:auto;border-top:4px solid #ff6b57;padding-top:4mm;display:flex;align-items:center;justify-content:space-between;gap:6mm}
+.foot .l{flex:1}
+.foot .nm{font-size:13pt;color:#7a6a60}
+.foot .tel{font-size:34pt;font-weight:900;color:#d94a36;line-height:1.15}
+.foot p{font-size:11.5pt;color:#5a4d46;line-height:1.4}
+.qr{text-align:center;font-size:10.5pt;color:#5a4d46}
+.qb{width:30mm;height:30mm;border:2px solid #2b2320;border-radius:2mm;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13pt;margin:0 auto 1mm}
+</style></head><body>
+<div class="band"><div><small>📍 마포구 아현·공덕 일대 · 최근 실거래</small><h1>마포 그랑자이</h1></div><div class="sz">전용 84㎡<span>2026.○월 기준</span></div></div>
+<div class="grid">
+<div class="ph big"><i>📷 단지 외관 사진</i><svg viewBox="0 0 120 60" preserveAspectRatio="none"><g fill="#8fb0c4"><rect x="4" y="14" width="22" height="46"/><rect x="30" y="4" width="26" height="56"/><rect x="60" y="18" width="20" height="42"/></g><g fill="#7a9db3"><rect x="84" y="8" width="16" height="52"/><rect x="102" y="22" width="16" height="38"/></g></svg></div>
+<div class="ph"><i>📷 사진 2</i><svg viewBox="0 0 60 60" preserveAspectRatio="none"><g fill="#8fb0c4"><rect x="6" y="18" width="20" height="42"/><rect x="30" y="8" width="24" height="52"/></g></svg></div>
+<div class="ph"><i>📷 사진 3</i><svg viewBox="0 0 60 60" preserveAspectRatio="none"><g fill="#7a9db3"><rect x="4" y="24" width="24" height="36"/><rect x="32" y="12" width="22" height="48"/></g></svg></div>
+</div>
+<div class="src">국토교통부 실거래가 공개시스템 기준</div>
+<div class="price">
+<div class="box"><div class="k">매매</div><div class="v">○○.○<span>억</span></div><div class="d">○월 ○층 계약</div></div>
+<div class="box j"><div class="k">전세</div><div class="v">○.○<span>억</span></div><div class="d">○월 ○층 계약</div></div>
+</div>
+<table>
+<tr><th>규모</th><td>○,○○○세대</td><th>입주</th><td>20○○년</td></tr>
+<tr><th>교통</th><td>○호선 ○○역 도보 ○분</td><th>위치</th><td>마포구 ○○동</td></tr>
+</table>
+<p class="note">※ 실제 신고된 거래 기준 참고 정보이며 층·동·시점에 따라 다릅니다. 현재 매물 가격과 다를 수 있고, 해제·취소 거래는 제외했습니다. (샘플: ○는 게시 전 실제 값으로 교체)</p>
+<div class="foot"><div class="l"><div class="nm">시세·전세 상담 · 착한언니복덕방 공인중개사사무소</div><div class="tel">02-000-0000</div><p>서울 마포구 ○○로 ○○ · 등록번호 00000-0000-00000</p></div><div class="qr"><div class="qb">QR</div>블로그에서 더 보기</div></div>
+</body></html>
