@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff');font-weight:700}
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format('woff');font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#bbb}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFBF2;color:#16202E;padding:96px 90px 0;margin-bottom:20px;font-family:Pretendard,sans-serif;letter-spacing:-.03em}
+.dark{background:#16202E;color:#fff}
+.chip{display:inline-block;background:#D9502A;color:#fff;border-radius:10px;padding:8px 18px;font-family:G;font-weight:500;font-size:28px}
+.dark .chip{background:#FFD34D;color:#16202E}
+.chip2{font-family:G;font-weight:500;font-size:28px;color:#D9502A;margin-left:14px}
+.foot{position:absolute;left:90px;right:90px;bottom:54px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#A39579}
+.dark .foot{color:rgba(255,255,255,.6)}
+.cover{background:#0E1622 url(cover-bg.jpg) center 55%/cover}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,34,.82) 0%,rgba(14,22,34,.6) 45%,rgba(14,22,34,.92) 100%)}
+.cover>*{position:relative}.cover>.foot,.cover>.badge{position:absolute}
+.ct{font-family:G;font-weight:700;font-size:112px;line-height:1.18;margin-top:44px;letter-spacing:-.02em}.ct em{font-style:normal;color:#FFD34D}
+.cs{font-size:38px;font-weight:600;line-height:1.55;margin-top:34px;color:rgba(255,255,255,.9)}.cs b{color:#FFD34D}
+.badge{left:90px;bottom:170px;display:flex;gap:18px}
+.badge span{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.4);border-radius:40px;padding:12px 28px;font-size:30px;font-weight:700}
+.h{font-family:G;font-weight:700;font-size:64px;line-height:1.25;margin-top:26px}.h em{font-style:normal;color:#D9502A}
+.sub{font-size:28px;font-weight:600;color:#8A7C60;margin-top:10px}
+.box{background:#fff;border-radius:30px;margin-top:30px;box-shadow:0 6px 24px rgba(60,40,10,.06);overflow:hidden}
+.r{display:flex;align-items:center;gap:26px;padding:0 34px;border-bottom:2px solid #F0E8D6}.r:last-child{border-bottom:0}
+.n{width:64px;height:64px;flex:none;border-radius:50%;background:#16202E;color:#FFD34D;font-family:G;font-weight:700;font-size:34px;display:flex;align-items:center;justify-content:center}
+.m{flex:1}
+.m small{display:inline-block;font-size:22px;font-weight:800;color:#D9502A;margin-bottom:4px}
+.m b{display:block;font-size:35px;font-weight:800;line-height:1.28}
+.m span{display:block;font-size:25px;font-weight:600;color:#7B8494;margin-top:6px;line-height:1.4}
+.warn{margin-top:28px;background:#D9502A;color:#fff;border-radius:26px;padding:28px 34px;font-size:32px;font-weight:800;line-height:1.45}
+.warn span{font-weight:600;font-size:26px;display:block;margin-top:6px;opacity:.95}
+.big{font-family:G;font-weight:700;font-size:80px;line-height:1.22;margin-top:40px}.big em{font-style:normal;color:#FFD34D}
+.pt{margin-top:44px;display:flex;flex-direction:column;gap:20px}
+.pt div{background:rgba(255,255,255,.08);border-radius:22px;padding:26px 34px;font-size:33px;font-weight:600;line-height:1.45}
+.pt b{color:#FFD34D}.pt small{display:block;font-size:24px;color:rgba(255,255,255,.65);margin-top:4px}
+.cta{position:absolute;left:90px;right:90px;bottom:130px;background:#FFD34D;color:#16202E;border-radius:30px;padding:32px 40px;font-family:G;font-weight:700;font-size:44px;text-align:center;line-height:1.3}
+.cta small{display:block;font-family:Pretendard;font-weight:700;font-size:27px;margin-top:10px}
+.note{font-size:22px;font-weight:600;color:rgba(255,255,255,.5);position:absolute;left:90px;right:90px;bottom:100px}
+</style></head><body>
+
+<div class="s cover dark" id="s1">
+  <div><span class="chip">📌 잔금일 전에 저장</span><span class="chip2" style="color:#FFD34D">12월 이사철</span></div>
+  <div class="ct">이사 당일<br><em>순서.zip</em></div>
+  <div class="cs">순서 하나 놓치면 <b>보증금 보호가 늦어져요</b><br>들어가는 집 · 나가는 집 · 이사 후 14일</div>
+  <div class="badge"><span>들어가는 집 5</span><span>나가는 집 4</span><span>14일 안 3</span></div>
+  <div class="foot"><span>착한언니복덕방 @goodsister4080</span><span>📌 저장 · 1/4</span></div>
+</div>
+
+<div class="s" id="s2">
+  <div><span class="chip">들어가는 집</span><span class="chip2">이사 당일 순서대로</span></div>
+  <div class="h">잔금 보내고 나서<br><em>이 5가지</em>를 하루 안에</div>
+  <div class="box">
+    <div class="r" style="height:152px"><div class="n">1</div><div class="m"><small>잔금 보내기 직전</small><b>등기부 한 번 더 떼 보기</b><span>계약 뒤에 근저당·가압류가 새로 생겼는지</span></div></div>
+    <div class="r" style="height:152px"><div class="n">2</div><div class="m"><small>입금 확인 후</small><b>열쇠 받고 도어락 비번 바꾸기</b><span>전 세입자가 아는 번호는 그대로 두지 않기</span></div></div>
+    <div class="r" style="height:152px"><div class="n">3</div><div class="m"><small>짐 들이기 전</small><b>집 사진·영상 찍어 문자로 남기기</b><span>기존 흠집·얼룩을 남겨 둬야 나갈 때 안 물어요</span></div></div>
+    <div class="r" style="height:152px"><div class="n">4</div><div class="m"><small>입주 당일</small><b>전기·수도·가스 계량기 숫자 찍기</b><span>내 사용 시작점이에요</span></div></div>
+    <div class="r" style="height:152px"><div class="n">5</div><div class="m"><small>이삿짐 들어온 날</small><b>전입신고 + 확정일자</b><span>전입신고 다음 날 0시부터 대항력이 생겨요</span></div></div>
+  </div>
+  <div class="foot"><span>착한언니복덕방</span><span>📌 저장 · 2/4</span></div>
+</div>
+
+<div class="s" id="s3">
+  <div><span class="chip">나가는 집</span><span class="chip2">보증금 받는 날</span></div>
+  <div class="h">나갈 때 놓치면<br><em>내 돈이 새는</em> 4가지</div>
+  <div class="box">
+    <div class="r" style="height:150px"><div class="n">1</div><div class="m"><small>나가는 날</small><b>계량기 숫자 찍고 정산 신청</b><span>다음 사람 요금이 나한테 안 나와요</span></div></div>
+    <div class="r" style="height:150px"><div class="n">2</div><div class="m"><small>관리사무소</small><b>관리비 정산 · 장기수선충당금</b><span>충당금은 집주인 몫, 내가 냈다면 돌려받을 수 있어요</span></div></div>
+    <div class="r" style="height:150px"><div class="n">3</div><div class="m"><small>집 비운 뒤</small><b>청소 끝낸 사진·영상 남기기</b><span>입주 때 찍은 것과 짝 맞춰 보관</span></div></div>
+    <div class="r" style="height:150px"><div class="n">4</div><div class="m"><small>열쇠 넘기기 전</small><b>보증금 입금 확인하고 넘기기</b><span>돈 받는 걸 보고 열쇠·비번을 건네요</span></div></div>
+  </div>
+  <div class="warn">⚠️ 보증금 받기 전에 먼저 나가거나 전입을 옮기지 마세요<span>보증금 보호(대항력·순위)를 잃을 수 있어요</span></div>
+  <div class="foot"><span>착한언니복덕방</span><span>📌 저장 · 3/4</span></div>
+</div>
+
+<div class="s dark" id="s4">
+  <div><span class="chip">이사 끝난 뒤</span></div>
+  <div class="big">이사 후 <em>14일 안에</em><br>이것까지</div>
+  <div class="pt">
+    <div><b>우편물·택배 주소</b> 바꾸기<small>우편물 전송은 지역·조건에 따라 유료일 수 있어요</small></div>
+    <div><b>은행·카드·보험</b> 주소 바꾸기<small>인터넷·도시가스 이전도 같이</small></div>
+    <div><b>확정일자 받은 계약서</b> 사진으로 백업<small>원본은 보증금 돌려받을 때까지 보관</small></div>
+  </div>
+  <div class="cta">📌 저장해 두고 이삿날 꺼내 보세요<small>📤 이사 앞둔 친구에게 공유 · 댓글 '이사' → 이사 체크리스트 DM</small></div>
+  <div class="note">※ 참고용 정보예요. 지자체·계약 조건에 따라 달라질 수 있어요.</div>
+  <div class="foot"><span>서울에서 부동산 12년, 착한언니</span><span>📌 저장 · 4/4</span></div>
+</div>
+</body></html>
