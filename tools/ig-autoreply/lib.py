@@ -12,5 +12,6 @@ def _req(url,data=None):
     rq=urllib.request.Request(u,data=data,headers={'Authorization':'Bearer '+TOK})
     try: return json.load(urllib.request.urlopen(rq,timeout=30))
     except urllib.error.HTTPError as e: return {'ERR':e.read().decode()[:300]}
+    except Exception as e: return {'ERR':'NET '+repr(e)[:200]}  # 12/4: 연결 끊김에 죽지 않게
 def g(p): return _req(p)
 def post(p,data): return _req(p,urllib.parse.urlencode(data).encode())
