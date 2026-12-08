@@ -3370,8 +3370,84 @@ def partial_guarantee():
     return a, side
 
 
+def mapo_gran_xi_84c():
+    a = Post("2026-12-mapo-gran-xi-84c", "마포그랑자이 84C 세대분리형 (원룸 떼어 월세 받는 집)",
+             "출처: 단지 내 평면 안내판(84C) 직접 촬영 · 집 안 사진 직접 촬영(2026.12) · 월세·전세는 네이버 부동산 매물(2026.11.28) · 작성 규칙 MASTER v1.2")
+    I = "img/mgx84c/"
+    a.text("{{같은 84㎡인데,\n원룸 하나를 따로 떼어\n월세를 받을 수 있다면?}}")
+    a.text("마포그랑자이 **84C**가\n바로 그런 집이에요.")
+    a.text("현관부터 따로 쓰는\n**원룸 하나가 붙어 있는\n세대분리형**이거든요.")
+    a.text("오늘은 84C 집 안을\n직접 걸어 보면서\n구조부터 짚어 볼게요.")
+    a.blank(); a.greet(); a.blank()
+    a.quote("**한 줄 요약** 마포그랑자이 84C · 87세대 · 전용 84.99㎡ · 내가 사는 **투룸** + 현관 따로 쓰는 **원룸(부분임대)** · 원룸 월세 호가 1,000/135 안팎", "기본")
+    a.image(I + "01-night-lights.jpg", "마포그랑자이 1단지 — 연말 조명이 켜진 단지 안 길\n(직접 촬영 2026.12)")
+
+    a.head(1, "84C, 어떻게 생겼나요?")
+    a.image(I + "00-floorplan.jpg", "84C 평면 — 위쪽 보라색 테두리가 '부분임대' 원룸\n(단지 내 안내판 직접 촬영)")
+    a.table(["항목", "84C"],
+            [["세대 수", "87세대"], ["전용면적", "84.99㎡"], ["공급면적", "114.40㎡"], ["계약면적", "171.19㎡ (지하주차장 포함)"],
+             ["내가 사는 공간", "**투룸** — 침실 2 · 욕실 1(안방) · 거실 · 주방/식당 · 다용도실"],
+             ["따로 떼는 공간", "**원룸(부분임대)** — 현관 · 욕실 · 방 · 발코니"]],
+            note="단지 내 평면 안내판 기준")
+    a.text("✔ 핵심은\n**현관이 두 개**라는 거예요.\n원룸 쪽은 들어가는 문부터 따로예요")
+    a.text("✔ 그래서 한 집에 살면서도\n서로 마주칠 일이 없는\n**완전히 독립된 세대**예요")
+
+    a.head(2, "내가 사는 투룸, 직접 봤어요")
+    a.image(I + "02-hallway.jpg", "현관에서 거실까지 — 긴 복도에 수납장이 이어져요\n(직접 촬영)")
+    a.text("✔ 현관에서\n**복도를 따라 거실**로 들어가요")
+    a.image(I + "03-living.jpg", "거실 — 주방과 이어지는 넓은 공간\n(직접 촬영)")
+    a.text("✔ 주방과 거실이\n한 공간으로 트여 있어요")
+    a.image(I + "04-living-windows.jpg", "거실 — 창이 두 면으로 나 있어요\n(직접 촬영)")
+    a.text("✔ 거실 창이 **두 면**이라\n답답하지 않아요")
+    a.image(I + "05-kitchen.jpg", "ㄱ자로 이어지는 주방 — 하이브리드 쿡탑 · 후드\n(직접 촬영)")
+    a.image(I + "06-fridge-kitchen.jpg", "냉장고장 + 키큰장이 벽처럼 이어져요\n(직접 촬영)")
+    a.text("✔ 냉장고 자리가\n**키큰장 안에 쏙** 들어가 있어서\n거실에서 보면 깔끔해요")
+    a.image(I + "07-master-room.jpg", "안방 — 안쪽에 화장대·붙박이장, 그 안에 욕실\n(직접 촬영)")
+    a.text("✔ 안방 안쪽으로\n**화장대·붙박이장 → 욕실**이\n이어져요")
+    a.image(I + "09-shower.jpg", "욕실 — 레인 샤워 · 코너 선반\n(직접 촬영)")
+    a.image(I + "08-room2.jpg", "작은방 — 창 위 천장에 시스템 에어컨\n(직접 촬영)")
+    a.text("✔ 방마다\n**천장형 시스템 에어컨**이\n들어가 있어요")
+
+    a.head(3, "고층이라 뷰도 있어요")
+    a.image(I + "12-view-down.jpg", "창밖 아래로 — 단지 커뮤니티(CLUB XIAN)와 단지 앞 길\n(직접 촬영)")
+    a.image(I + "13-view-city.jpg", "반대쪽 — 신촌·마포 시티뷰, 해 질 녘\n(직접 촬영)")
+
+    a.head(4, "원룸 월세, 얼마나 받을까요?")
+    a.text("11월 28일 네이버 부동산에\n올라온 84C 매물을 보면")
+    a.table(["84C 매물 (호가)", "보증금 / 월세"],
+            [["**분리형 원룸 월세**", "**1,000 / 135 · 2,000 / 130 · 5,000 / 120**"],
+             ["투룸만 전세", "8억 ~ 9억"]],
+            note="네이버 부동산 매물 (2026.11.28 기준) · 호가라 실제 계약은 달라질 수 있어요 · 금액 단위: 만 원")
+    a.text("[[내가 살면서\n원룸 월세 120~135만]]")
+    a.text("✔ 원룸을 월세로 놓으면\n**1년에 1,400만 ~ 1,600만 원** 정도가\n들어오는 구조예요 (호가 기준)")
+    a.text("✔ 이대역 초역세권이라\n**학생·직장인 원룸 수요**가\n꾸준한 자리예요")
+
+    a.head(5, "착한언니 체크 — 84C 살 때")
+    a.numbered("원룸 세입자 승계 확인", "지금 원룸에 세입자가 있다면\n**보증금·월세·만기일**을\n계약서로 확인해요")
+    a.numbered("관리비·공과금 나누기", "원룸 쪽 전기·가스·수도를\n어떻게 나누는지\n(계량기·정산 방식) 미리 확인해요")
+    a.numbered("세금은 세무사와", "주택 수 계산, 월세 소득 과세 여부는\n**계약 전에 세무사 확인**!\n공시가격 12억이 넘는 1주택은\n월세 소득이 과세될 수 있어요")
+
+    a.head(6, "정리하면")
+    a.text("✔ 마포그랑자이 **84C** · 87세대\n전용 84.99㎡")
+    a.text("✔ 내가 사는 **투룸**\n+ 현관 따로 쓰는 **원룸**")
+    a.text("✔ 원룸 월세 호가\n**1,000 / 120~135만**")
+    a.text("✔ 원룸 세입자 승계 · 공과금 정산 ·\n세금은 계약 전에 꼭 확인")
+    a.text("==84C 구조가 궁금하시면\n단지 상가 마포그랑자이점으로 오세요.==")
+    a.note()
+    a.outro("새 글 알림을 받고 싶으시다면 블로그 이웃 추가 해 두세요. 마포그랑자이 시세·관리비 전체는 「마포그랑자이 시세 2026」 글에서 보세요.",
+            "평면은 단지 내 안내판 기준 · 월세·전세는 네이버 부동산 호가(2026.11.28) · 세금은 개인 상황마다 달라 세무 상담이 필요해요 · 이 글은 투자 권유가 아니에요")
+    a.signature("grandxi")
+    side = ["**제목(BEST)**: 마포그랑자이 84C 세대분리형｜원룸 떼어 월세 받으며 사는 집 (구조·월세 시세)",
+            "**제목(대안)**: 마포그랑자이 84C 부분임대 구조｜현관 2개, 투룸+원룸 직접 가봤어요",
+            "**태그**: 마포그랑자이, 마포그랑자이84C, 세대분리형아파트, 부분임대, 세대구분형, 마포그랑자이월세, 이대역아파트, 대흥동아파트, 착한언니복덕방",
+            "**사진 12장 (12/8 촬영)**: 단지 길 행인·동 번호 사인, 거실 창에 비친 사람 가림 · 원룸(부분임대) 쪽 사진은 없음 — 있으면 2번 섹션 뒤에 추가",
+            "**현장 노트**: 84C 문의·계약하면서 느낀 점 2~3줄 (빈칸)",
+            "**확인**: 안방 욕실 사진인지 원룸 욕실 사진인지 — 캡션은 '욕실'로만 적었어요"]
+    return a, side
+
+
 SERIES = {
-    **{k: "【마포·서대문 아파트】" for k in ("2026-12-mapo-prestige-xi", "2026-12-mapo-gran-xi", "2026-11-hillstate-mapo-the-first", "2026-11-the-classy", "2026-11-maraepu", "2026-11-mapo-xi-hillstate-lachels", "2026-11-daeheung-apt")},
+    **{k: "【마포·서대문 아파트】" for k in ("2026-12-mapo-prestige-xi", "2026-12-mapo-gran-xi", "2026-12-mapo-gran-xi-84c", "2026-11-hillstate-mapo-the-first", "2026-11-the-classy", "2026-11-maraepu", "2026-11-mapo-xi-hillstate-lachels", "2026-11-daeheung-apt")},
     "2026-11-raemian-lagrande": "【착한언니 사는 동네】",
     "2026-11-imun-ipark-xi": "【동대문 아파트】",
     **{k: "【신촌·이대 오피스텔】" for k in ("2026-11-shinchon-zaiella", "2026-11-sinchon-room-guide", "2026-11-officetel-standard-price", "2026-11-sinchon2-2-officetel", "2026-11-songs8-officetel", "2026-12-ewha-room-2027")},
@@ -3392,7 +3468,7 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     drafts = []
     for fn in (the_classy, lagrande, maraepu, zaiella, sillim, min_guarantee, jaechohwan,
-               jongbuse, officetel_price, sinchon_room, lachels, bukahyeon2, imun_newtown, deal_story, public_redev_fee, registry_fee, swiss_grand, ahyeon_nogosan, nogosan, sinchon22_officetel, daeheung, gyeonghuigung_epit, define_yeonhui, imun_ipark_xi, hillstate_mapo, mapo_grancio, mapo_prestige_xi, songs8, tax_reform_2026, ewha_room, partial_guarantee, jeonse_check):
+               jongbuse, officetel_price, sinchon_room, lachels, bukahyeon2, imun_newtown, deal_story, public_redev_fee, registry_fee, swiss_grand, ahyeon_nogosan, nogosan, sinchon22_officetel, daeheung, gyeonghuigung_epit, define_yeonhui, imun_ipark_xi, hillstate_mapo, mapo_grancio, mapo_prestige_xi, songs8, tax_reform_2026, ewha_room, partial_guarantee, mapo_gran_xi_84c, jeonse_check):
         post, side = fn()
         ser = SERIES.get(post.slug, "")
         side = list(side)
