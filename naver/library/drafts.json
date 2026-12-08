@@ -469,9 +469,9 @@
   "file": "naver/paste/2026-12-mapo-gran-xi-84c.html",
   "images": 12,
   "photos": [],
-  "fills": 1,
+  "fills": 0,
   "series": "【마포·서대문 아파트】",
-  "note_todo": true
+  "note_todo": false
  },
  {
   "slug": "2026-12-mapo-top-price",
