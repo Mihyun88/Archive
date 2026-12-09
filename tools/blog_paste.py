@@ -168,6 +168,16 @@ def para(s, size=16, color=None, lim=19):
     return "".join(p(l, size, color) for l in wrap(s, lim))
 
 
+def _ver(rel):
+    """사진을 다시 만들면 주소 뒤 ?v= 값이 바뀌어 브라우저가 예전 사진을 안 보여 줘요."""
+    import hashlib, os
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "naver", "paste", rel)
+    try:
+        return "?v=" + hashlib.md5(open(f, "rb").read()).hexdigest()[:8]
+    except OSError:
+        return ""
+
+
 class Post:
     def __init__(self, slug, title, meta):
         self.slug, self.title, self.meta, self.b = slug, title, meta, []
@@ -237,7 +247,7 @@ class Post:
     def image(self, rel, desc):
         """공식 도면 등 실제 이미지: 미리보기에 표시 + 업로드 안내"""
         self.b.append(("photo",
-            f'<p style="text-align:center;margin:12px 0 4px"><img src="{rel}" alt="{esc(desc)}" style="max-width:100%;border:1px solid #ddd"></p>'
+            f'<p style="text-align:center;margin:12px 0 4px"><img src="{rel}{_ver(rel)}" alt="{esc(desc)}" style="max-width:100%;border:1px solid #ddd"></p>'
             + para(f"▲ {desc}", 13, "#999999", 26) + p()))
         self.images = getattr(self, "images", []) + [(rel, desc)]
 
