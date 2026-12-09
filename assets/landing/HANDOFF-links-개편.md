@@ -24,6 +24,7 @@
 | 잔금 | https://raw.githubusercontent.com/mihyun88/Archive/main/assets/landing/thumbs/jangeum.png | https://unnizip.kr/guide/jangeum/ (기존) |
 | 증여 ⭐NEW 12/2 (맨 앞) | https://raw.githubusercontent.com/mihyun88/Archive/main/assets/landing/thumbs/jeungyeo.png | https://www.notion.so/42af7921674681438e90c9fbeabb0b65 |
 | 급매 ⭐NEW 12/8 (맨 앞) | ✍️ 썸네일 만들기 (make.html 같은 틀, 글자 「급매」) | https://www.notion.so/430f79216746812f9870fde84b0e5903 |
+| 협상 ⭐NEW 12/9 | ✍️ 썸네일 만들기 (make.html 같은 틀, 글자 「협상」) | https://www.notion.so/431f7921674681cfb7e6cf95e3ab7e4b |
 - 이미지 alt = "○○ 자료 받기" · 각 링크에 utm_content=links_{키워드}
 - 원본 HTML: assets/landing/thumbs/make.html (새 버튼 추가 시 같은 틀)
 
