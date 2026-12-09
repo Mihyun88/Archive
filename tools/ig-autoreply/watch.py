@@ -9,6 +9,7 @@ TARGET={  # media_id: 랜딩 버튼 이름
  '17893599777469254':'전세',  # 12/2 신축빌라 전세 상황극(s6)
 }
 WAIT={'DgPT-ZUhQIb':'꿀팁'}  # 목록에서 숨겨진 이사 꿀팁: 다시 뜨면 자동 추가
+CAPKW={'급매'}  # 아직 안 올린 릴스: 캡션에 댓글에 '키워드' 있는 새 게시물이 뜨면 자동 추가 (12/8 급매)
 MSG=[
 "💛 지금 인스타 DM 발송이 원활하지 않아서요!\n프로필 링크 → 「📥 댓글로 신청한 자료」에서\n'{b}' 눌러 바로 받아 가세요 😊",
 "댓글 고마워요! 🙏 요즘 DM이 잘 안 나가서\n프로필 링크에 자료를 모아 뒀어요.\n'{b}' 버튼 누르면 바로 열려요 💛",
@@ -22,8 +23,11 @@ def log(*a): print(datetime.datetime.now().strftime('%m-%d %H:%M'),*a,flush=True
 log('start',START)
 i=0;loop=0
 while True:
-    if WAIT and loop%15==0:
-        for m in g(f'{UID}/media?fields=id,permalink&limit=30').get('data',[]):
+    if (WAIT or CAPKW) and loop%15==0:
+        for m in g(f'{UID}/media?fields=id,permalink,caption,timestamp&limit=30').get('data',[]):
+            for kw in list(CAPKW):
+                if m['id'] not in TARGET and f"댓글에 '{kw}'" in m.get('caption','') and m.get('timestamp','')>='2026-12-08':
+                    TARGET[m['id']]=kw;MSTART[m['id']]=m['timestamp'];CAPKW.discard(kw);log('FOUND',kw,m['id'])
             for sc in list(WAIT):
                 if sc in m.get('permalink',''):
                     TARGET[m['id']]=WAIT.pop(sc);MSTART[m['id']]='2026-11-25T00:00:00+0000';log('FOUND',sc,m['id'])
