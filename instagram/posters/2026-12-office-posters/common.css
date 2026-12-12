@@ -1,0 +1,10 @@
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff');font-weight:700}
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format('woff');font-weight:500}
+:root{--b:#B01F5B;--b2:#86133F;--pk:#E0457F;--lt:#FDE9F1;--cr:#FFF9FB;--ink:#2A1A22;--mut:#7C6670;--ln:#F0D6E1}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ddd;font-family:Pretendard,sans-serif;letter-spacing:-.03em;color:var(--ink)}
+.page{width:794px;height:1123px;background:var(--cr);position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:34px 48px 0}
+.logo{display:flex;align-items:center;gap:12px;font-family:G;font-weight:700;font-size:24px;color:var(--b)}
+.since{font-size:13px;font-weight:700;letter-spacing:.28em;color:var(--mut)}
+.foot{position:absolute;left:48px;right:48px;bottom:30px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:600}
