@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff');font-weight:700}
+@font-face{font-family:G;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format('woff');font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#bbb}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFBF2;color:#16202E;padding:96px 90px 0;margin-bottom:20px;font-family:Pretendard,sans-serif;letter-spacing:-.03em}
+.dark{background:#16202E;color:#fff}
+.chip{display:inline-block;background:#D9502A;color:#fff;border-radius:10px;padding:8px 18px;font-family:G;font-weight:500;font-size:28px}
+.dark .chip{background:#FFD34D;color:#16202E}
+.chip2{font-family:G;font-weight:500;font-size:28px;color:#D9502A;margin-left:14px}
+.foot{position:absolute;left:90px;right:90px;bottom:54px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#A39579}
+.dark .foot{color:rgba(255,255,255,.6)}
+.cover{background:#0E1622 url(cover-bg.jpg) center 40%/cover}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,34,.7) 0%,rgba(14,22,34,.55) 45%,rgba(14,22,34,.93) 100%)}
+.cover>*{position:relative}.cover>.foot,.cover>.badge{position:absolute}
+.ct{font-family:G;font-weight:700;font-size:96px;line-height:1.2;margin-top:44px;letter-spacing:-.02em}.ct em{font-style:normal;color:#FFD34D}
+.cs{font-size:38px;font-weight:600;line-height:1.55;margin-top:34px;color:rgba(255,255,255,.92)}.cs b{color:#FFD34D}
+.badge{left:90px;bottom:170px;display:flex;gap:18px}
+.badge span{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.4);border-radius:40px;padding:12px 28px;font-size:30px;font-weight:700}
+.h{font-family:G;font-weight:700;font-size:62px;line-height:1.25;margin-top:26px}.h em{font-style:normal;color:#D9502A}
+.who{margin-top:34px;background:#16202E;color:#fff;border-radius:26px;padding:28px 36px;font-size:34px;font-weight:700;line-height:1.45}
+.who small{display:block;font-size:24px;font-weight:600;color:#FFD34D;margin-bottom:6px}
+.cmp{margin-top:26px;display:flex;flex-direction:column;gap:20px}
+.c{border-radius:28px;padding:30px 36px}
+.c small{display:block;font-family:G;font-weight:500;font-size:26px;margin-bottom:10px}
+.c b{display:block;font-size:37px;font-weight:800;line-height:1.4}
+.c span{display:block;font-size:27px;font-weight:600;margin-top:10px;line-height:1.45}
+.now{background:#F3E6E0;color:#7A2E1A}.now small{color:#B2452A}
+.nw{background:#fff;border:3px solid #FFD34D;box-shadow:0 6px 24px rgba(60,40,10,.06)}.nw small{color:#B88A00}.nw span{color:#7B8494}
+.tip{margin-top:26px;background:#FFF1B8;border-radius:22px;padding:24px 32px;font-size:29px;font-weight:700;line-height:1.5}
+.tip small{display:block;font-size:23px;font-weight:600;color:#8A7C60;margin-top:6px}
+.big{font-family:G;font-weight:700;font-size:78px;line-height:1.22;margin-top:40px}.big em{font-style:normal;color:#FFD34D}
+.pt{margin-top:40px;display:flex;flex-direction:column;gap:18px}
+.pt div{background:rgba(255,255,255,.08);border-radius:22px;padding:24px 34px;font-size:32px;font-weight:600;line-height:1.45}
+.pt b{color:#FFD34D}.pt small{display:block;font-size:23px;color:rgba(255,255,255,.65);margin-top:4px}
+.cta{position:absolute;left:90px;right:90px;bottom:150px;background:#FFD34D;color:#16202E;border-radius:30px;padding:30px 40px;font-family:G;font-weight:700;font-size:42px;text-align:center;line-height:1.3}
+.cta small{display:block;font-family:Pretendard;font-weight:700;font-size:26px;margin-top:10px}
+.note{font-size:22px;font-weight:600;color:rgba(255,255,255,.5);position:absolute;left:90px;right:90px;bottom:104px;line-height:1.4}
+.snote{font-size:22px;font-weight:600;color:#A39579;position:absolute;left:90px;right:90px;bottom:100px;line-height:1.4}
+</style></head><body>
+
+<div class="s cover dark" id="s1">
+  <div><span class="chip">📢 12/11 정부 발표</span><span class="chip2" style="color:#FFD34D">결혼 친화형 2차</span></div>
+  <div class="ct">결혼하면<br>손해였던<br><em>청약·취득세 3가지</em></div>
+  <div class="cs">어제 정부가 <b>손보겠다</b>고 했어요<br>우리 부부는 해당될까요?</div>
+  <div class="badge"><span>취득세</span><span>청약 무주택</span><span>특별공급</span></div>
+  <div class="foot"><span>착한언니복덕방 @goodsister4080</span><span>📌 저장 · 1/5</span></div>
+</div>
+
+<div class="s" id="s2">
+  <div><span class="chip">① 생애최초 취득세</span></div>
+  <div class="h">내 명의 집이 없어도<br><em>감면 못 받던</em> 이유</div>
+  <div class="who"><small>이런 분이요</small>배우자가 결혼 전에 집을 갖고 있었어요</div>
+  <div class="cmp">
+    <div class="c now"><small>지금</small><b>나는 집이 없어도<br>배우자의 혼전 소유 이력 때문에<br>감면 제외</b></div>
+    <div class="c nw"><small>바뀌면</small><b>내가 첫 집을 사기 전에<br>배우자 집을 팔았다면<br>감면 가능</b><span>핵심은 순서예요: 사기 전에 팔기</span></div>
+  </div>
+  <div class="snote">※ 12/11 관계부처 합동 발표 보도 기준 · 아직 시행 전이에요</div>
+  <div class="foot"><span>착한언니복덕방</span><span>📌 저장 · 2/5</span></div>
+</div>
+
+<div class="s" id="s3">
+  <div><span class="chip">② 청약 무주택 간주</span></div>
+  <div class="h">결혼 전에 작은 집이<br>있었는데 <em>청약은?</em></div>
+  <div class="who"><small>이런 분이요</small>둘 다 결혼 전에 소형주택을 갖고 있었어요</div>
+  <div class="cmp">
+    <div class="c now"><small>지금</small><b>집이 있으니 유주택으로 봐서<br>청약에서 불리해요</b></div>
+    <div class="c nw"><small>바뀌면</small><b>기준 이하 소형주택이면<br>청약 때 무주택으로 간주</b><span>보도 기준 예시: 아파트 전용 60㎡ 이하 · 공시가 1억 이하 (수도권 1.6억 이하)</span></div>
+  </div>
+  <div class="tip">⚠️ 당첨 주택을 취득하기 전에 기존 집 1채 이상은 팔아야 해요<small>안 팔면 당첨이 취소될 수 있어요</small></div>
+  <div class="snote">※ 소형주택 기준은 규칙 개정 때 확정돼요 · 12/11 발표 보도 기준</div>
+  <div class="foot"><span>착한언니복덕방</span><span>📌 저장 · 3/5</span></div>
+</div>
+
+<div class="s" id="s4">
+  <div><span class="chip">③ 특별공급</span></div>
+  <div class="h">특공 당첨됐는데<br><em>아이를 또</em> 낳으면?</div>
+  <div class="who"><small>이런 분이요</small>출산으로 특별공급에 당첨된 적 있어요</div>
+  <div class="cmp">
+    <div class="c now"><small>지금</small><b>한 번 당첨되면<br>다음 기회는 없어요</b></div>
+    <div class="c nw"><small>바뀌면</small><b>추가로 출산하면<br>특별공급 기회 1회 더</b></div>
+  </div>
+  <div class="tip">⚠️ 비수도권의 비규제지역만 해당돼요<small>서울·수도권은 이번 대상이 아니에요</small></div>
+  <div class="snote">※ 12/11 관계부처 합동 발표 보도 기준</div>
+  <div class="foot"><span>착한언니복덕방</span><span>📌 저장 · 4/5</span></div>
+</div>
+
+<div class="s dark" id="s5">
+  <div><span class="chip">그래서 언제부터?</span></div>
+  <div class="big">아직 <em>시행 전</em>이에요</div>
+  <div class="pt">
+    <div><b>발표된 방향</b>이에요<small>청약 규칙(주택공급에 관한 규칙) 개정은 내년 상반기 추진 예정으로 보도됐어요</small></div>
+    <div><b>지금 바로</b> 할 일은 없어요<small>다만 집을 사거나 팔 순서를 정하는 중이라면 미리 알아 두세요</small></div>
+    <div><b>최종 조건</b>은 개정안에서 확정<small>소형주택 기준, 처분 기한 등 세부는 달라질 수 있어요</small></div>
+  </div>
+  <div class="cta">📌 저장해 두고 확정되면 꺼내 보세요<small>📤 결혼 준비 중인 친구에게 공유 · 댓글로 궁금한 상황 남겨 주세요</small></div>
+  <div class="note">※ 12/11 관계부처 합동 '결혼 친화형 제도개선 방안(2차)' 보도 기준 · 참고용 정보예요</div>
+  <div class="foot"><span>서울에서 부동산 12년, 착한언니</span><span>📌 저장 · 5/5</span></div>
+</div>
+</body></html>
