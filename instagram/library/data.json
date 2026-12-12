@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-12",
   "reels": [
     {
       "id": "h2",
@@ -588,6 +588,18 @@
     }
   ],
   "cards": [
+    {
+      "id": "c29",
+      "title": "결혼하면 손해였던 청약·취득세 3가지 (12/11 결혼 친화형 2차)",
+      "status": "게시 완료",
+      "kind": "청약·뉴스",
+      "date": "2026-12-12",
+      "keyword": null,
+      "resource": null,
+      "insta": "https://www.instagram.com/p/Dg1SBJeiLjv/",
+      "folder": "https://github.com/Mihyun88/Archive/tree/main/instagram/cards/2026-12-12-marriage-penalty",
+      "memo": "5장 · 사진 표지 · '이런 분이요→지금 vs 바뀌면' 상황 판정형 (뉴스 요약 X) · 12/11 관계부처 합동 발표 보도 기준(공식 원문 미확인) · 소형주택 기준은 보도 예시 · 아직 시행 전(규칙 개정 내년 상반기 추진 보도) · 12/12 11:56 API 게시 · 고정 댓글은 앱에서 직접 · 저장률 청약·뉴스 평균 0.35% 대비 확인"
+    },
     {
       "id": "c28",
       "title": "이사 당일 순서.zip (들어가는 집 5 · 나가는 집 4)",
