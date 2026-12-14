@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="common.css">
+<style>
+.hero{margin:20px 40px 0;border-radius:30px;background:linear-gradient(135deg,#B01F5B 0%,#86133F 100%);color:#fff;padding:34px 40px 38px;text-align:center;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:-60px;bottom:-90px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero .k{display:inline-block;background:rgba(255,255,255,.18);border-radius:30px;padding:8px 20px;font-size:19px;font-weight:800}
+.hero .m{font-size:24px;font-weight:600;margin-top:18px;opacity:.95}
+.hero h1{font-family:G;font-weight:700;font-size:64px;line-height:1.18;margin-top:8px;letter-spacing:-.02em;position:relative;z-index:1}
+.hero h1 em{font-style:normal;color:#FFD84D}
+.hero .s{font-size:26px;font-weight:700;margin-top:10px}
+.team{margin:20px 40px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.p{border-radius:22px;overflow:hidden;background:#fff;border:2px solid var(--ln);text-align:center;box-shadow:0 6px 18px rgba(176,31,91,.08)}
+.p .im{height:250px;position:relative;background:radial-gradient(120% 90% at 50% 30%,#FFFFFF 0%,#FFF4F2 65%,#FBE6E6 100%)}.p .im i{position:absolute;inset:0;background:center bottom/cover no-repeat}
+.p .nm{padding:12px 6px 14px}.p b{display:block;font-size:22px;font-weight:800}
+.p span{display:inline-block;margin-top:5px;background:var(--lt);color:var(--b);font-size:14px;font-weight:800;border-radius:20px;padding:3px 12px}
+.cmp{margin:22px 40px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.on{background:linear-gradient(135deg,#B01F5B,#86133F);color:#fff;border-radius:26px;padding:24px 28px}
+.off{background:#F1EBEE;color:var(--ink);border-radius:26px;padding:24px 28px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.hd b{font-family:G;font-weight:700;font-size:28px}.hd small{font-size:15px;font-weight:700;opacity:.8}
+.on li,.off li{list-style:none;font-size:20px;font-weight:700;line-height:1.5;display:flex;gap:10px;align-items:center;margin-top:8px}
+.on li:before{content:"✓";font-weight:900;color:#FFD84D;font-size:22px}
+.off li:before{content:"–";color:var(--mut);font-weight:900}
+.off .no{margin-top:16px;padding-top:14px;border-top:1px solid #D9CDD3;font-size:19px;font-weight:800;color:var(--b)}
+.foot .q{font-family:G;font-weight:500;font-size:21px;color:var(--b)}
+.foot .n{font-size:16px;color:var(--ink);font-weight:700}
+
+.page{background:#fff}
+.hero{background:none!important;color:var(--ink)!important;border-radius:0;border-bottom:2px solid #EBDCE3;margin:10px 40px 0!important;padding:14px 0 20px!important}.hero:after{display:none}
+.hero em{color:var(--b)!important}
+
+.hero .k{background:transparent;border:2px solid var(--b);color:var(--b);font-size:17px}
+.hero .m{color:#5a4a50;opacity:1}.hero h1{color:var(--ink);font-size:62px}.hero .s{color:var(--b)}
+.p{box-shadow:none;border:1px solid #E6DAD2}.p span{background:#F6E7EC}
+.p .im{height:290px}.cmp{margin-top:26px}
+.on{background:#fff;color:var(--ink);border:2px solid var(--b)}.on .hd b{color:var(--b)}.on li:before{color:var(--b)}
+.off{background:#F4EFEC}
+
+/* 띠 디자인 */
+.top{background:var(--b);padding:20px 48px 18px;margin:0}
+.top .logo{color:#fff}.top .logo svg{stroke:#fff}.top .logo svg path:last-child{fill:#fff}
+.top .since{color:rgba(255,255,255,.85)}
+.foot{left:0!important;right:0!important;bottom:0!important;height:62px;padding:0 48px;background:var(--b)}
+.foot,.foot .q,.foot .n,.foot .q b{color:#fff!important}
+.foot .q b{font-size:21px}
+.page:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--b2);z-index:3}
+
+.hero .k{background:var(--b)!important;color:#fff!important;border:none!important}
+.hero{border-bottom:none!important}
+.hero h1 em{background:none;color:var(--b)!important;padding:0}
+.team{background:#FDF3F7;margin:6px 0 0;padding:20px 40px;border-top:2px solid #F0C9DA;border-bottom:2px solid #F0C9DA}
+.on{background:#FDF3F7}.on .hd{background:var(--b);margin:-24px -28px 14px;padding:14px 28px;border-radius:24px 24px 0 0}
+.on .hd b,.on .hd small{color:#fff}
+.off .hd{background:#6B5A62;margin:-24px -28px 14px;padding:14px 28px;border-radius:24px 24px 0 0}
+.off .hd b,.off .hd small{color:#fff}
+
+/* ---- D: 따뜻한 크림 + 차콜 + 골드 ---- */
+:root{--b:#8A6A3A;--b2:#6B4F26;--ink:#1F1B18;--mut:#7A6F63;--lt:#F1E7D2;--ln:#E6DAC6;--gold:#C79A4A;--gold2:#E3BE78;--char:#231E1B}
+.page{background:linear-gradient(180deg,#EDDFC2 0%,#F7F0E1 28%,#FFFDF9 62%)!important}
+.page:before{display:none}
+.top{background:none!important;padding:34px 48px 0!important}
+.top .logo{color:var(--ink)!important}.top .logo svg{stroke:var(--gold)!important}.top .logo svg path:last-child{fill:var(--gold)!important}
+.top .since{color:var(--mut)!important}
+.foot{left:48px!important;right:48px!important;bottom:28px!important;height:auto!important;padding:14px 0 0!important;background:none!important;border-top:1.5px solid var(--ln)}
+.foot,.foot .q,.foot .n,.foot .q b{color:var(--ink)!important}
+.foot .q b{color:var(--gold)!important}
+.foot .n{font-weight:800}
+.hero{background:none!important;border:none!important}
+.kick,.hero .k{background:#fff!important;color:var(--b)!important;border:1.5px solid var(--gold)!important}
+.hero h1{color:var(--ink)!important}
+.hero h1 em{background:none!important;color:#B8893A!important;padding:0!important}
+.hero .m{color:var(--mut)!important}.hero .s{color:var(--b)!important}
+.lab{background:var(--char)!important;color:var(--gold2)!important}
+.card{background:#fff!important;border:1.5px solid var(--ln)!important;box-shadow:0 2px 0 rgba(0,0,0,.02)}
+.big em,.card .big em{color:var(--b)!important}
+.chips span{background:var(--lt)!important;color:var(--b2)!important}
+.loc div{background:var(--lt)!important}
+.url{color:var(--b)!important}
+.days{background:var(--char)!important;color:var(--gold2)!important}.days b,.days small{color:var(--gold2)!important}
+.perk{background:var(--lt)!important}.perk .t{color:var(--b)!important}.perk .v em{color:var(--b)!important;background:#fff!important}
+.next{background:#fff!important;border:1.5px solid var(--gold)!important}.next .t{background:var(--char)!important;color:var(--gold2)!important}
+.next .it b,.next .it u{color:var(--b)!important}
+.fine{background:var(--char)!important;color:#fff!important;border:none!important}
+.fine .h{color:var(--gold2)!important}.fine .h small{color:rgba(255,255,255,.6)!important}
+.fine .c{border-left:1px solid rgba(255,255,255,.2)!important}.fine .c small{color:rgba(255,255,255,.7)!important}.fine .c b{color:#fff}
+/* poster2 */
+.team{background:none!important;border:none!important;padding:0!important;margin:20px 40px 0!important}
+.p{background:#fff!important;border:1.5px solid var(--ln)!important}
+.p .im{background:radial-gradient(120% 90% at 50% 30%,#FFFFFF 0%,#F6EEDD 70%,#EADCBF 100%)!important}
+.p span{background:var(--char)!important;color:var(--gold2)!important}
+.on{background:var(--char)!important;color:#fff!important;border:none!important}
+.on .hd{background:none!important;margin:0 0 12px!important;padding:0!important;border-radius:0!important}
+.on .hd b{color:var(--gold2)!important}.on .hd small{color:rgba(255,255,255,.7)!important}
+.on li:before{color:var(--gold2)!important}
+.off{background:#fff!important;border:1.5px solid var(--ln)!important;color:var(--ink)!important}
+.off .hd{background:none!important;margin:0 0 12px!important;padding:0!important;border-radius:0!important}
+.off .hd b{color:var(--ink)!important}.off .hd small{color:var(--mut)!important}
+.off .no{color:var(--b)!important;border-top:1px solid var(--ln)!important}
+</style></head><body>
+<div class="page" id="p">
+  <div class="top"><div class="logo"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#E0457F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 19 20 5l16 14"/><path d="M9 16v19h22V16"/><path d="M20 30s-6-3.6-6-7.6a3.4 3.4 0 0 1 6-2 3.4 3.4 0 0 1 6 2c0 4-6 7.6-6 7.6z" fill="#E0457F" stroke="none"/></svg>착한언니복덕방</div><div class="since">SINCE 2014</div></div>
+  <div class="hero"><span class="k">착한언니복덕방에는 중개보조원이 없습니다</span>
+    <div class="m">모든 중개업무는 자격증을 보유한</div>
+    <h1>국가공인중개사<em>가</em></h1>
+    <div class="s">직접 진행합니다</div></div>
+  <div class="team">
+    <div class="p"><div class="im"><i style="background-image:url(img/hyeseon_cut.png)"></i></div><div class="nm"><b>신혜선</b><span>공인중개사</span></div></div>
+    <div class="p"><div class="im"><i style="background-image:url(img/sujin_cut.png)"></i></div><div class="nm"><b>신수진</b><span>공인중개사</span></div></div>
+    <div class="p"><div class="im"><i style="background-image:url(img/sugyeong_cut.png)"></i></div><div class="nm"><b>신수경</b><span>공인중개사</span></div></div>
+    <div class="p"><div class="im"><i style="background-image:url(img/mihyeon_cut.png)"></i></div><div class="nm"><b>윤미현</b><span>공인중개사</span></div></div>
+  </div>
+  <div class="cmp">
+    <div class="on"><div class="hd"><b>공인중개사</b><small>계약 업무 가능</small></div><ul><li>계약서·확인설명서 작성</li><li>계약서 서명·날인</li><li>중개대상물 확인·설명</li><li>부동산 거래신고 대리</li></ul></div>
+    <div class="off"><div class="hd"><b>중개보조원</b><small>보조 업무만</small></div><ul><li>현장 안내</li><li>단순 사무 보조</li></ul><div class="no">계약 관련 업무는 절대 불가</div></div>
+  </div>
+  <div class="foot"><div class="q">똘똘한 내 집마련의 징검다리</div><div class="n">신촌자이엘라부동산 · 마포그랑자이부동산</div></div>
+</div></body></html>

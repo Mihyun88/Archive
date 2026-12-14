@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="common.css">
+<style>
+.hero{margin:20px 40px 0;border-radius:30px;background:linear-gradient(135deg,#B01F5B 0%,#86133F 100%);color:#fff;padding:20px 38px 22px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-70px;top:-70px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.07)}
+.kick{display:inline-block;background:rgba(255,255,255,.18);border-radius:30px;padding:7px 18px;font-size:17px;font-weight:700}
+.hero h1{font-family:G;font-weight:700;font-size:46px;line-height:1.2;margin-top:10px;letter-spacing:-.02em;position:relative;z-index:1}
+.hero h1 em{font-style:normal;color:#FFD84D}
+.days{position:absolute;right:38px;top:32px;width:132px;height:132px;border-radius:50%;background:#fff;color:var(--b);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.days small{font-size:15px;font-weight:800}
+.days b{font-family:G;font-weight:700;font-size:50px;line-height:1.05}
+.grid{margin:12px 40px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#fff;border:2px solid var(--ln);border-radius:18px;padding:9px 18px}
+.card.w{grid-column:1/3}
+.card.two{display:grid;grid-template-columns:.75fr 1.5fr;gap:22px;align-items:start}
+.lab{display:inline-block;font-size:14px;font-weight:800;color:#fff;background:var(--b);border-radius:8px;padding:4px 12px;margin-bottom:8px}
+.big{font-size:22px;font-weight:800;line-height:1.3}
+.big em{font-style:normal;color:var(--b)}
+.sub{font-size:15px;font-weight:600;color:var(--mut);margin-top:5px;line-height:1.45}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chips span{background:var(--lt);color:var(--b2);border-radius:30px;padding:6px 14px;font-size:15px;font-weight:700}
+.url{font-family:G;font-weight:500;font-size:22px;color:var(--b);margin-top:4px}
+.loc{display:flex;flex-direction:column;gap:6px;margin-top:2px}
+.loc div{background:var(--lt);border-radius:12px;padding:6px 14px;font-size:14px;line-height:1.3;white-space:nowrap}
+.loc b{display:block;font-size:15.5px;font-weight:800}
+.loc span{color:var(--mut);font-weight:600;font-size:14px}
+.perk{margin:12px 40px 0;border-radius:18px;background:var(--lt);padding:8px 24px;display:flex;align-items:center;gap:18px}
+.perk .t{font-family:G;font-weight:500;font-size:20px;color:var(--b);white-space:nowrap}
+.perk .v{font-size:20px;font-weight:800;line-height:1.35}
+.perk .v em{font-style:normal;color:var(--b);background:#fff;border-radius:8px;padding:2px 10px}
+.fine{margin:12px 40px 0;border-radius:20px;background:#2A1A22;color:#fff;padding:11px 26px;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:0;align-items:center}
+.fine .h{font-family:G;font-weight:700;font-size:28px;color:#FF9DBF}
+.fine .h small{display:block;font-family:Pretendard;font-size:13px;font-weight:600;color:rgba(255,255,255,.65);margin-top:4px}
+.fine .c{border-left:1px solid rgba(255,255,255,.2);padding-left:24px}
+.fine .c small{display:block;font-size:15px;font-weight:600;color:rgba(255,255,255,.7)}
+.fine .c b{display:block;font-size:27px;font-weight:800;margin-top:4px}
+.foot .q{color:var(--ink)}.foot .q b{color:var(--b);font-size:20px}.foot .n{color:var(--b);font-weight:800;font-size:17px}
+.next{margin:12px 40px 0;display:flex;align-items:center;gap:14px;background:#fff;border:2px solid var(--b);border-radius:16px;padding:14px 20px}
+.next .t{background:var(--b);color:#fff;font-weight:800;font-size:14px;border-radius:8px;padding:4px 10px;white-space:nowrap}
+.next .it{font-size:17px;font-weight:700;line-height:1.35;flex:1}.next .it b{color:var(--b);font-weight:800}.next .it u{text-decoration:none;font-family:G;color:var(--b);font-size:18px}.next small{color:var(--mut);font-weight:600;font-size:13.5px;display:block;margin-top:2px}
+
+.page{background:#fff}
+.hero{background:none!important;color:var(--ink)!important;border-radius:0;border-bottom:2px solid #EBDCE3;margin:10px 40px 0!important;padding:14px 0 20px!important}.hero:after{display:none}
+.hero em{color:var(--b)!important}
+
+.kick{background:transparent;border:2px solid var(--b);color:var(--b)}
+.hero h1{color:var(--ink)}
+.days{background:var(--b);color:#fff;box-shadow:none;right:6px;top:22px}
+.days b,.days small{color:#fff}
+.card{border:1.5px solid #EBDCE3}
+.perk{background:#FBEFF4}
+.fine{background:#fff;color:var(--ink);border:2px solid var(--b)}
+.fine .h{color:var(--b)}.fine .h small{color:var(--mut)}.fine .c{border-left:1px solid #EBDCE3}.fine .c small{color:var(--mut)}
+
+/* 띠 디자인 */
+.top{background:var(--b);padding:20px 48px 18px;margin:0}
+.top .logo{color:#fff}.top .logo svg{stroke:#fff}.top .logo svg path:last-child{fill:#fff}
+.top .since{color:rgba(255,255,255,.85)}
+.foot{left:0!important;right:0!important;bottom:0!important;height:62px;padding:0 48px;background:var(--b)}
+.foot,.foot .q,.foot .n,.foot .q b{color:#fff!important}
+.foot .q b{font-size:21px}
+.page:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--b2);z-index:3}
+
+.card{background:#FDF3F7;border:1.5px solid #F0C9DA}
+.loc div{background:#fff}
+.kick{background:var(--b)!important;color:#fff!important;border:none!important}
+.hero{border-bottom:none!important}
+.hero h1 em{background:none;color:var(--b)!important;padding:0}
+.perk{background:#FFE9F1}
+.fine{background:#FDF3F7}
+.next{background:#FFF8E3;border-color:#E9B949}
+.next .t{background:#B01F5B}
+
+/* ---- D: 따뜻한 크림 + 차콜 + 골드 ---- */
+:root{--b:#8A6A3A;--b2:#6B4F26;--ink:#1F1B18;--mut:#7A6F63;--lt:#F1E7D2;--ln:#E6DAC6;--gold:#C79A4A;--gold2:#E3BE78;--char:#231E1B}
+.page{background:linear-gradient(180deg,#EDDFC2 0%,#F7F0E1 28%,#FFFDF9 62%)!important}
+.page:before{display:none}
+.top{background:none!important;padding:34px 48px 0!important}
+.top .logo{color:var(--ink)!important}.top .logo svg{stroke:var(--gold)!important}.top .logo svg path:last-child{fill:var(--gold)!important}
+.top .since{color:var(--mut)!important}
+.foot{left:48px!important;right:48px!important;bottom:28px!important;height:auto!important;padding:14px 0 0!important;background:none!important;border-top:1.5px solid var(--ln)}
+.foot,.foot .q,.foot .n,.foot .q b{color:var(--ink)!important}
+.foot .q b{color:var(--gold)!important}
+.foot .n{font-weight:800}
+.hero{background:none!important;border:none!important}
+.kick,.hero .k{background:#fff!important;color:var(--b)!important;border:1.5px solid var(--gold)!important}
+.hero h1{color:var(--ink)!important}
+.hero h1 em{background:none!important;color:#B8893A!important;padding:0!important}
+.hero .m{color:var(--mut)!important}.hero .s{color:var(--b)!important}
+.lab{background:var(--char)!important;color:var(--gold2)!important}
+.card{background:#fff!important;border:1.5px solid var(--ln)!important;box-shadow:0 2px 0 rgba(0,0,0,.02)}
+.big em,.card .big em{color:var(--b)!important}
+.chips span{background:var(--lt)!important;color:var(--b2)!important}
+.loc div{background:var(--lt)!important}
+.url{color:var(--b)!important}
+.days{background:var(--char)!important;color:var(--gold2)!important}.days b,.days small{color:var(--gold2)!important}
+.perk{background:var(--lt)!important}.perk .t{color:var(--b)!important}.perk .v em{color:var(--b)!important;background:#fff!important}
+.next{background:#fff!important;border:1.5px solid var(--gold)!important}.next .t{background:var(--char)!important;color:var(--gold2)!important}
+.next .it b,.next .it u{color:var(--b)!important}
+.fine{background:var(--char)!important;color:#fff!important;border:none!important}
+.fine .h{color:var(--gold2)!important}.fine .h small{color:rgba(255,255,255,.6)!important}
+.fine .c{border-left:1px solid rgba(255,255,255,.2)!important}.fine .c small{color:rgba(255,255,255,.7)!important}.fine .c b{color:#fff}
+/* poster2 */
+.team{background:none!important;border:none!important;padding:0!important;margin:20px 40px 0!important}
+.p{background:#fff!important;border:1.5px solid var(--ln)!important}
+.p .im{background:radial-gradient(120% 90% at 50% 30%,#FFFFFF 0%,#F6EEDD 70%,#EADCBF 100%)!important}
+.p span{background:var(--char)!important;color:var(--gold2)!important}
+.on{background:var(--char)!important;color:#fff!important;border:none!important}
+.on .hd{background:none!important;margin:0 0 12px!important;padding:0!important;border-radius:0!important}
+.on .hd b{color:var(--gold2)!important}.on .hd small{color:rgba(255,255,255,.7)!important}
+.on li:before{color:var(--gold2)!important}
+.off{background:#fff!important;border:1.5px solid var(--ln)!important;color:var(--ink)!important}
+.off .hd{background:none!important;margin:0 0 12px!important;padding:0!important;border-radius:0!important}
+.off .hd b{color:var(--ink)!important}.off .hd small{color:var(--mut)!important}
+.off .no{color:var(--b)!important;border-top:1px solid var(--ln)!important}
+</style></head><body>
+<div class="page" id="p">
+  <div class="top"><div class="logo"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#E0457F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 19 20 5l16 14"/><path d="M9 16v19h22V16"/><path d="M20 30s-6-3.6-6-7.6a3.4 3.4 0 0 1 6-2 3.4 3.4 0 0 1 6 2c0 4-6 7.6-6 7.6z" fill="#E0457F" stroke="none"/></svg>착한언니복덕방</div><div class="since">SINCE 2014</div></div>
+  <div class="hero">
+    <span class="kick">전·월세 계약하셨나요?</span>
+    <h1>주택임대차계약<br>신고는 <em>의무</em>입니다</h1>
+    <div class="days"><small>계약일로부터</small><b>30일</b><small>이내</small></div>
+  </div>
+  <div class="grid">
+    <div class="card w"><span class="lab">신고 대상</span>
+      <div class="big">보증금 <em>6천만원 초과</em> 또는 월세 <em>30만원 초과</em></div>
+      <div class="chips"><span>서울·인천·경기 전역</span><span>광역시·세종·제주</span><span>도의 시 지역 (군 제외)</span></div>
+      <div class="sub">신규 계약 + 금액이 바뀐 갱신 계약</div></div>
+    <div class="card"><span class="lab">신고인</span><div class="big">임대인·임차인<br><em>공동신고</em></div><div class="sub">계약서 제출 시 한 명만 신고해도<br>공동신고 (위임 가능)</div></div>
+    <div class="card"><span class="lab">준비 서류</span><div class="big">신고서 ·<br>임대차계약서</div><div class="sub">확정일자 받을 때 필요해요</div></div>
+    <div class="card w two"><div><span class="lab">온라인 신고</span><div class="sub" style="margin-top:0">부동산거래관리시스템</div><div class="url">rtms.molit.go.kr</div></div>
+      <div><span class="lab">방문 신고 · 주택 소재지 동 주민센터</span>
+      <div class="loc"><div><b>서대문 신촌동주민센터 (대현동)</b><span>서대문 이화여대길 92-8</span></div><div><b>마포 대흥동주민센터</b><span>마포 신촌로26길 10</span></div></div></div></div>
+  </div>
+  <div class="perk"><div class="t">신고 혜택</div><div class="v">확정일자 <em>자동 부여</em> · 수수료 600원 <em>무료</em></div></div>
+  <div class="next"><div class="t">입주 후 이것도!</div><div class="it"><b>전입신고</b> 정부24 <u>gov.kr</u> <small>이사 후 14일 이내</small></div><div class="it"><b>확정일자</b> 인터넷등기소 <u>iros.go.kr</u> <small>온라인 수수료 500원 · 주민센터 방문도 가능</small></div></div>
+  <div class="fine"><div class="h">과태료<small>2025.6.1 이후 계약부터</small></div>
+    <div class="c"><small>미신고 · 지연신고</small><b>2만~30만원</b></div>
+    <div class="c"><small>거짓신고</small><b>100만원 이하</b></div></div>
+  <div class="foot"><div class="q">신고 문의 · 주택임대차 신고 콜센터 <b>1533-2949</b></div><div class="n">착한언니복덕방</div></div>
+</div></body></html>
