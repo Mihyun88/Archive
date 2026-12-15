@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+*{margin:0;padding:0;box-sizing:border-box}body{background:#999;font-family:Pretendard,sans-serif;letter-spacing:-.035em}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:20px;color:#231E1B;
+ background:linear-gradient(180deg,#EDDFC2 0%,#F7F0E1 45%,#FFFDF9 100%)}
+.top{position:absolute;left:84px;top:84px;display:flex;align-items:center;gap:20px}
+.num{width:64px;height:64px;border-radius:50%;background:#231E1B;color:#E3BE78;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center}
+.lab{font-size:30px;font-weight:700;color:#8A6A32}
+.h{position:absolute;left:84px;right:84px;top:196px;font-size:78px;font-weight:800;line-height:1.3;letter-spacing:-.045em}
+.h span{background:linear-gradient(transparent 62%,#EBDCB8 62%);padding-right:6px}
+.body{position:absolute;left:84px;right:84px;top:500px}
+.cards{display:flex;gap:22px}
+.c{flex:1;background:#FFFDF9;border:2px solid #E5D6B5;border-radius:30px;padding:70px 14px;text-align:center}
+.c b{display:block;font-size:56px;font-weight:800;color:#8A6A32;line-height:1.2}
+.c small{display:block;font-size:30px;font-weight:600;color:#6F6558;margin-top:14px;line-height:1.35}
+.c.dk{background:#231E1B;border-color:#231E1B}.c.dk b{color:#E3BE78}.c.dk small{color:#d8cdb8}
+.arrow{align-self:center;font-size:44px;color:#C79A4A;font-weight:800;margin:0 -6px}
+.list .it{padding:30px 0;border-bottom:2px solid #E2D4B2;display:flex;gap:26px;align-items:flex-start}
+.list .it:last-child{border:0}
+.dot{width:26px;height:26px;border-radius:50%;background:#C79A4A;flex:none;margin-top:16px}
+.it b{display:block;font-size:46px;font-weight:800;line-height:1.3}
+.it small{display:block;font-size:29px;font-weight:600;color:#7A6F60;margin-top:8px;line-height:1.4}
+.tl{position:relative;padding-left:60px}.tl:before{content:"";position:absolute;left:12px;top:30px;bottom:50px;width:3px;background:#DCCBA3}
+.tl .it{position:relative;border:0;padding:20px 0}.tl .dot{position:absolute;left:-60px;top:34px;margin:0;width:28px;height:28px}
+.row{border-radius:24px;padding:40px 44px;display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:44px;font-weight:800}
+.row.k{background:#231E1B;color:#fff}.row.k i{font-style:normal;color:#E3BE78}
+.row.l{background:#FFFDF9;border:2px solid #E5D6B5}.row.l i{font-style:normal;color:#8A6A32}
+.row span{font-size:34px;font-weight:700}
+.dark{background:#231E1B;border-radius:30px;padding:56px 54px}
+.dark b{display:block;font-size:52px;font-weight:800;color:#fff;line-height:1.35}
+.dark em{display:block;font-style:normal;font-size:34px;font-weight:700;color:#E3BE78;margin-top:22px;line-height:1.5}
+.tk{position:absolute;left:84px;right:84px;bottom:136px;font-size:42px;font-weight:800;color:#3a2f22}
+.src{position:absolute;left:84px;right:84px;bottom:76px;font-size:25px;font-weight:600;color:#9B9080}
+.chk{display:flex;align-items:center;gap:26px;padding:20px 0;font-size:43px;font-weight:800}
+.chk i{width:48px;height:48px;border:4px solid #C79A4A;border-radius:12px;flex:none;background:#FFFDF9}
+/* cover */
+.cover{background:#231E1B}
+.photo{position:absolute;left:0;right:0;top:0;height:760px;background-size:cover;background-position:center 78%}
+.photo:after{content:"";position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(180deg,rgba(35,30,27,0),#231E1B)}
+.band{position:absolute;left:0;right:0;bottom:0;height:660px;background:#231E1B;padding:0 84px}
+.chip{position:absolute;left:84px;top:588px;z-index:3;display:inline-block;border:3px solid #E9DEC4;border-radius:40px;padding:14px 34px;font-size:32px;font-weight:700;color:#F2E8D0;background:rgba(35,30,27,.55)}
+.ct{position:absolute;left:84px;right:84px;top:690px;font-size:70px;font-weight:800;line-height:1.3;color:#fff;letter-spacing:-.045em;z-index:3}
+.ct em{font-style:normal;color:#E3BE78}
+.cl{position:absolute;left:84px;right:84px;bottom:150px;height:2px;background:rgba(227,190,120,.45);z-index:3}
+.cf{position:absolute;left:84px;right:84px;bottom:78px;display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:#E9DEC4;z-index:3}
+</style></head><body><div class='s cover' id='s1'><div class='photo' style="background-image:url(cover-bg.jpg)"></div><div class='band'></div><div class='chip'>연말정산 · 월세</div><div class='ct'>월세 연말정산,<br><em>이 서류 하나</em> 빠지면<br>환급 못 받는다</div><div class='cl'></div><div class='cf'><span>@goodsister4080</span><span>넘겨서 확인하기 →</span></div></div><div class='s' id='s2'><div class='top'><div class='num'>01</div><div class='lab'>얼마나</div></div><div class='h'>월세도 세금으로<br><span>돌려받는다, 최대 170만원</span></div><div class='body'><div class='cards'><div class='c'><b style="font-size:40px">연 1,000만원</b><small>월세 한도</small></div><div class='c'><b style="font-size:46px">15~17%</b><small>공제율</small></div><div class='c'><b style="font-size:40px">최대 170만원</b><small>돌려받는 금액</small></div></div></div><div class='tk'>조건이 맞으면 놓치지 말아요</div><div class='src'>국세청 안내 기준 · 2026.12</div></div><div class='s' id='s3'><div class='top'><div class='num'>02</div><div class='lab'>대상</div></div><div class='h'>대상은<br><span>3초면 판가름</span></div><div class='body' style='top:470px'><div class='list'><div class='it'><div class='dot'></div><div><b>총급여 8천만원 이하</b><small>근로자 기준</small></div></div><div class='it'><div class='dot'></div><div><b>무주택 세대주</b><small>세대원은 홈택스에서 확인</small></div></div><div class='it'><div class='dot'></div><div><b>국민주택규모 이하 또는 기준시가 4억 이하</b><small>주택 요건</small></div></div></div></div><div class='tk'>12월 31일 기준으로 봐요</div><div class='src'>국세청 안내 기준 · 세부 요건은 홈택스에서 확인하세요</div></div><div class='s' id='s4'><div class='top'><div class='num'>03</div><div class='lab'>한도</div></div><div class='h'>월세 한도는 연 1,000만원,<br><span>월 약 83만원</span></div><div class='body'><div class='cards'><div class='c'><b style="font-size:40px">연 1,000만원</b><small>공제 한도</small></div><div class='c'><b style="font-size:40px">월 약 83만원</b><small>한도를 12개월로 나눈 금액</small></div><div class='c'><b style="font-size:56px">초과분</b><small>공제 밖</small></div></div></div><div class='tk'>월 83만원 넘는 부분은 한도 밖이에요</div><div class='src'>1,000만원 ÷ 12 계산 · 2026.12</div></div><div class='s' id='s5'><div class='top'><div class='num'>04</div><div class='lab'>증빙</div></div><div class='h'>현금으로 낸 월세,<br><span>증빙이 막힌다</span></div><div class='body'><div class='row k'><i>계좌이체</i><span>날짜·금액 기록 남음</span></div><div class='row l'><i>현금</i><span>이체 기록 없음</span></div></div><div class='tk'>기록이 있어야 공제도 돼요</div><div class='src'>현금 월세 소명은 세무서에 확인하세요</div></div><div class='s' id='s6'><div class='top'><div class='num'>05</div><div class='lab'>주소</div></div><div class='h'>전입신고 안 한 집은<br><span>공제가 막힌다</span></div><div class='body'><div class='cards'><div class='c'><b style="font-size:56px">계약서</b><small>주소</small></div><div class='c'><b style="font-size:46px">주민등록등본</b><small>주소</small></div><div class='c'><b style="font-size:46px">둘이 같아야</b><small>공제 가능</small></div></div></div><div class='tk'>주소가 다르면 공제가 어려울 수 있어요</div><div class='src'>국세청 안내 기준 · 2026.12</div></div><div class='s' id='s7'><div class='top'><div class='num'>06</div><div class='lab'>서류</div></div><div class='h'>12월에 모을<br><span>서류 3개</span></div><div class='body'><div class='cards'><div class='c'><b style="font-size:46px">주민등록등본</b><small>주소 확인</small></div><div class='c'><b style="font-size:46px">임대차계약서</b><small>사본</small></div><div class='c'><b style="font-size:40px">월세 이체 내역</b><small>지급 증빙</small></div></div></div><div class='tk'>12월에 미리 모아 두면 편해요</div><div class='src'>국세청 안내 기준 · 2026.12</div></div><div class='s' id='s8'><div class='top'><div class='num'>07</div><div class='lab'>지금 할 일</div></div><div class='h'>이체 내역은<br><span>지금 캡처</span></div><div class='body'><div class='list'><div class='it'><div class='dot'></div><div><b>월별 이체 날짜·금액 정리</b><small>1월에 몰리기 전에</small></div></div><div class='it'><div class='dot'></div><div><b>계약서 주소와 전입 주소 확인</b><small>다르면 먼저 정리</small></div></div><div class='it'><div class='dot'></div><div><b>회사 제출 일정 확인</b><small>회사마다 달라요</small></div></div></div></div><div class='tk'>1월에 몰리기 전에 끝내 둬요</div><div class='src'>착한언니 정리 · 2026.12</div></div><div class='s' id='s9'><div class='top'><div class='num'>✓</div><div class='lab'>저장</div></div><div class='h'><span>저장해 두고</span><br><span>1월에 꺼내 쓰세요</span></div><div class='body' style='top:450px'><div><div class='chk'><i></i>소득 · 무주택 · 주택 요건 확인</div><div class='chk'><i></i>계약서 주소 = 전입 주소</div><div class='chk'><i></i>주민등록등본 준비</div><div class='chk'><i></i>임대차계약서 사본 준비</div><div class='chk'><i></i>월세 이체 내역 준비</div></div><div class='dark' style='margin-top:26px;padding:40px 48px'><b style='font-size:44px'>월세 사는 친구에게 알려주세요</b><em style='font-size:30px'>댓글에 '월세' 남겨주시면 서류 체크리스트 DM으로 보내드려요</em></div></div><div class='src'>@goodsister4080 · 국세청 안내 기준 · 2026.12 · 세부 요건은 홈택스에서 확인하세요</div></div></body></html>
