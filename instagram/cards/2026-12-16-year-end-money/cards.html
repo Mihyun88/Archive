@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+*{margin:0;padding:0;box-sizing:border-box}body{background:#999;font-family:Pretendard,sans-serif;letter-spacing:-.035em}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:20px;color:#231E1B;
+ background:linear-gradient(180deg,#EDDFC2 0%,#F7F0E1 45%,#FFFDF9 100%)}
+.top{position:absolute;left:84px;top:84px;display:flex;align-items:center;gap:20px}
+.num{width:64px;height:64px;border-radius:50%;background:#231E1B;color:#E3BE78;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center}
+.lab{font-size:30px;font-weight:700;color:#8A6A32}
+.h{position:absolute;left:84px;right:84px;top:196px;font-size:78px;font-weight:800;line-height:1.3;letter-spacing:-.045em}
+.h span{background:linear-gradient(transparent 62%,#EBDCB8 62%);padding-right:6px}
+.body{position:absolute;left:84px;right:84px;top:500px}
+.cards{display:flex;gap:22px}
+.c{flex:1;background:#FFFDF9;border:2px solid #E5D6B5;border-radius:30px;padding:70px 14px;text-align:center}
+.c b{display:block;font-size:56px;font-weight:800;color:#8A6A32;line-height:1.2}
+.c small{display:block;font-size:30px;font-weight:600;color:#6F6558;margin-top:14px;line-height:1.35}
+.c.dk{background:#231E1B;border-color:#231E1B}.c.dk b{color:#E3BE78}.c.dk small{color:#d8cdb8}
+.arrow{align-self:center;font-size:44px;color:#C79A4A;font-weight:800;margin:0 -6px}
+.list .it{padding:30px 0;border-bottom:2px solid #E2D4B2;display:flex;gap:26px;align-items:flex-start}
+.list .it:last-child{border:0}
+.dot{width:26px;height:26px;border-radius:50%;background:#C79A4A;flex:none;margin-top:16px}
+.it b{display:block;font-size:46px;font-weight:800;line-height:1.3}
+.it small{display:block;font-size:29px;font-weight:600;color:#7A6F60;margin-top:8px;line-height:1.4}
+.tl{position:relative;padding-left:60px}.tl:before{content:"";position:absolute;left:12px;top:30px;bottom:50px;width:3px;background:#DCCBA3}
+.tl .it{position:relative;border:0;padding:20px 0}.tl .dot{position:absolute;left:-60px;top:34px;margin:0;width:28px;height:28px}
+.row{border-radius:24px;padding:40px 44px;display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:44px;font-weight:800}
+.row.k{background:#231E1B;color:#fff}.row.k i{font-style:normal;color:#E3BE78}
+.row.l{background:#FFFDF9;border:2px solid #E5D6B5}.row.l i{font-style:normal;color:#8A6A32}
+.row span{font-size:34px;font-weight:700}
+.dark{background:#231E1B;border-radius:30px;padding:56px 54px}
+.dark b{display:block;font-size:52px;font-weight:800;color:#fff;line-height:1.35}
+.dark em{display:block;font-style:normal;font-size:34px;font-weight:700;color:#E3BE78;margin-top:22px;line-height:1.5}
+.tk{position:absolute;left:84px;right:84px;bottom:136px;font-size:42px;font-weight:800;color:#3a2f22}
+.src{position:absolute;left:84px;right:84px;bottom:76px;font-size:25px;font-weight:600;color:#9B9080}
+.chk{display:flex;align-items:center;gap:26px;padding:20px 0;font-size:43px;font-weight:800}
+.chk i{width:48px;height:48px;border:4px solid #C79A4A;border-radius:12px;flex:none;background:#FFFDF9}
+/* cover */
+.cover{background:#231E1B}
+.photo{position:absolute;left:0;right:0;top:0;height:760px;background-size:cover;background-position:center 22%}
+.photo:after{content:"";position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(180deg,rgba(35,30,27,0),#231E1B)}
+.band{position:absolute;left:0;right:0;bottom:0;height:660px;background:#231E1B;padding:0 84px}
+.chip{position:absolute;left:84px;top:588px;z-index:3;display:inline-block;border:3px solid #E9DEC4;border-radius:40px;padding:14px 34px;font-size:32px;font-weight:700;color:#F2E8D0;background:rgba(35,30,27,.55)}
+.ct{position:absolute;left:84px;right:84px;top:690px;font-size:84px;font-weight:800;line-height:1.3;color:#fff;letter-spacing:-.045em;z-index:3}
+.ct em{font-style:normal;color:#E3BE78}
+.cl{position:absolute;left:84px;right:84px;bottom:150px;height:2px;background:rgba(227,190,120,.45);z-index:3}
+.cf{position:absolute;left:84px;right:84px;bottom:78px;display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:#E9DEC4;z-index:3}
+</style></head><body><div class='s cover' id='s1'><div class='photo' style="background-image:url(cover-bg.jpg)"></div><div class='band'></div><div class='chip'>부동산 · 연말 마감 체크</div><div class='ct'>12월 지나면 사라지는<br><em>부동산 돈 5가지</em></div><div class='cl'></div><div class='cf'><span>@goodsister4080</span><span>넘겨서 확인하기 →</span></div></div><div class='s' id='s2'><div class='top'><div class='num'>01</div><div class='lab'>청약저축</div></div><div class='h'>12/31까지 넣은 만큼만<br><span>공제돼요</span></div><div class='body'><div class='cards'><div class='c'><b style="font-size:40px">최대 120만원</b><small>연 300만원<br>납입의 40%</small></div><div class='c'><b style="font-size:56px">7천만원</b><small>총급여<br>이하</small></div><div class='c'><b style="font-size:56px">무주택</b><small>세대주·<br>배우자</small></div></div></div><div class='tk'>중도해지하면 그해 공제가 없어요</div><div class='src'>조세특례제한법 제87조 · 국세청 안내 기준 · 2026.12</div></div><div class='s' id='s3'><div class='top'><div class='num'>02</div><div class='lab'>월세</div></div><div class='h'>월세 세액공제,<br><span>최대 약 170만원</span></div><div class='body' style='top:470px'><div class='list'><div class='it'><div class='dot'></div><div><b>공제율 17% · 15%</b><small>총급여 5,500만원 이하 17% · 8천만원 이하 15%</small></div></div><div class='it'><div class='dot'></div><div><b>연 한도 1,000만원</b><small>세대주·배우자 합산</small></div></div><div class='it'><div class='dot'></div><div><b>85㎡ 이하 또는 기준시가 4억 이하</b><small>관리비는 공제 대상이 아니에요</small></div></div></div></div><div class='tk'>올해 낸 월세, 증빙부터 챙겨요</div><div class='src'>국세청 월세액 세액공제 안내 · 2026.12 · 최대 금액 기준</div></div><div class='s' id='s4'><div class='top'><div class='num'>03</div><div class='lab'>전세대출</div></div><div class='h'>전세대출 갚은 돈,<br><span>40% 소득공제</span></div><div class='body' style='top:470px'><div class='list'><div class='it'><div class='dot'></div><div><b>원리금 상환액의 40%</b><small>청약저축과 합산 연 400만원 한도</small></div></div><div class='it'><div class='dot'></div><div><b>무주택 세대주</b><small>85㎡ 이하 주택을 빌린 경우</small></div></div><div class='it'><div class='dot'></div><div><b>대출금은 집주인 계좌로</b><small>직접 입금됐는지 은행에서 확인해요</small></div></div></div></div><div class='tk'>상환 증명서는 은행에서 받아요</div><div class='src'>소득세법 기준 · 세부 요건은 은행·홈택스에서 확인하세요</div></div><div class='s' id='s5'><div class='top'><div class='num'>04</div><div class='lab'>상생임대</div></div><div class='h'>집주인이라면<br><span>12/31이 마지막이에요</span></div><div class='body' style='top:470px'><div class='list tl'><div class='it'><div class='dot'></div><div><b>직전 임대 1년 6개월 이상</b><small>1주택 집주인이 대상이에요</small></div></div><div class='it'><div class='dot'></div><div><b>상생임대차 2년 이상</b><small>직전보다 임대료 5% 이내</small></div></div><div class='it'><div class='dot'></div><div><b>계약 체결은 12/31까지</b><small>1/1부터 새 계약은 대상이 아니에요</small></div></div></div></div><div class='tk'>양도세 거주요건 면제 특례예요</div><div class='src'>정부 발표·세무 칼럼 기준 · 2026.12 · 요건은 세무사와 확인하세요</div></div><div class='s' id='s6'><div class='top'><div class='num'>05</div><div class='lab'>토지거래허가</div></div><div class='h'>토허구역 지정,<br><span>12/31에 만료돼요</span></div><div class='body' style='top:470px'><div class='list'><div class='it'><div class='dot'></div><div><b>지정기간 2025.10.20~12.31</b><small>서울 아파트 전체</small></div></div><div class='it'><div class='dot'></div><div><b>연장 여부는 이달 중 결정</b><small>국토부가 이달 중 결정할 방침이에요</small></div></div><div class='it'><div class='dot'></div><div><b>재지정 보도는 있지만</b><small>공고가 나오기 전엔 확정이 아니에요</small></div></div></div></div><div class='tk'>공고 나오면 바로 알려드릴게요</div><div class='src'>국토교통부공고 제2025-1219호 · 2026.12.16 기준</div></div><div class='s' id='s7'><div class='top'><div class='num'>✓</div><div class='lab'>저장</div></div><div class='h'><span>저장해 두고</span><br><span>12월 안에 체크하세요</span></div><div class='body' style='top:470px'><div><div class='chk'><i></i>청약저축 납입 한도 채우기</div><div class='chk'><i></i>월세 계약서·이체 내역 챙기기</div><div class='chk'><i></i>전세대출 상환 증명서 확인</div><div class='chk'><i></i>상생임대 계약 기한(12/31)</div><div class='chk'><i></i>토허 재지정 공고 확인</div></div><div class='dark' style='margin-top:26px;padding:40px 48px'><b style='font-size:44px'>연말 전에 친구에게 보내주세요</b><em style='font-size:30px'>댓글에 '연말' 남겨주시면 체크리스트 보내드려요</em></div></div><div class='src'>@goodsister4080 · 2026.12 기준 · 개별 사례는 전문가와 확인하세요</div></div></body></html>
