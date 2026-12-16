@@ -6,3 +6,4 @@
 - B5-4 정리 화면 (CTA 직전 1.5초 · 저장용)
 - B5-5 계약서+이체내역 (2번 고수 "계약서랑 이체 내역만으로 받아" · 예시 표시)
 수정은 inserts.html → scratchpad shot2.js (omitBackground)
+- B5-5-anim-계약서+이체-2.5초: 투명.mov(ProRes 4444 · 캡컷 PC/프리미어 그대로 얹기) / 그린.mp4(폰 캡컷 → 크로마키로 초록 빼기) · 만들기 anim.html

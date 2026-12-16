@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard;color:#231C1E;width:1080px}
+.c{width:1080px;height:1920px;position:relative;overflow:hidden;padding:120px 80px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:transparent}
+html,body{background:transparent}
+.tag{align-self:flex-start;margin:0 0 26px 10px;border:5px solid #fff;background:#231C1E;color:#FFE15A;border-radius:16px;padding:12px 28px;font-size:38px;font-weight:800}
+.box{width:100%;background:#fff;border:6px solid #231C1E;border-radius:40px;box-shadow:16px 16px 0 #231C1E;padding:70px 56px;text-align:center}
+.hl{background:#FFE15A;padding:0 12px;border-radius:12px}
+.pk{background:#FFD3E1;padding:0 12px;border-radius:12px}
+.pink{color:#D0416E}
+.sm{font-size:44px;font-weight:700;color:#555;line-height:1.5}
+.mid{font-size:64px;font-weight:900;letter-spacing:-2px;line-height:1.35}
+.huge{font-size:150px;font-weight:900;letter-spacing:-5px;line-height:1.1;color:#D0416E}
+.eq{display:flex;flex-direction:column;gap:26px;align-items:center}
+.row{display:flex;align-items:center;gap:22px;font-size:66px;font-weight:900;letter-spacing:-2px}
+.op{width:84px;height:84px;border-radius:50%;background:#231C1E;color:#FFE15A;display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:900}
+.res{margin-top:20px;background:#FFE15A;border:6px solid #231C1E;border-radius:30px;padding:24px 46px;font-size:96px;font-weight:900;letter-spacing:-3px}
+.li{display:flex;align-items:center;gap:30px;text-align:left;font-size:54px;font-weight:800;letter-spacing:-1.5px;padding:30px 0;border-bottom:4px dashed #e5dde0}
+.li:last-child{border:none}
+.ck{flex:none;width:92px;height:92px;border-radius:26px;background:#FFF0F4;display:flex;align-items:center;justify-content:center;font-size:52px}
+.li small{display:block;font-size:36px;color:#888;font-weight:600;margin-top:6px}
+.note{margin-top:34px;font-size:32px;color:#8a7d82;font-weight:600;text-align:center;line-height:1.5}
+.wm{display:none}
+.n{flex:none;width:92px;height:92px;border-radius:50%;background:#D0416E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:50px;font-weight:900}
+</style></head><body><style>
+.paper{width:440px;background:#fff;border:6px solid #231C1E;border-radius:22px;box-shadow:14px 14px 0 #231C1E;padding:38px 32px;transform:rotate(-3deg);position:relative}
+.paper h3{font-size:36px;font-weight:900;text-align:center;letter-spacing:-1px;border-bottom:4px solid #231C1E;padding-bottom:16px;margin-bottom:18px}
+.pf{display:flex;justify-content:space-between;font-size:26px;padding:12px 0;border-bottom:2px solid #eee}
+.pf span{color:#888;font-weight:600}.pf b{font-weight:800}
+.ln{height:12px;background:#eee;border-radius:6px;margin:14px 0}
+.stamp{position:absolute;right:28px;bottom:26px;width:96px;height:96px;border:5px solid #E0262F;border-radius:50%;color:#E0262F;font-size:24px;font-weight:900;display:flex;align-items:center;justify-content:center;transform:rotate(-12deg);opacity:.85}
+.ex{position:absolute;top:-22px;left:-14px;background:#E0262F;color:#fff;font-size:24px;font-weight:900;padding:6px 16px;border-radius:10px;transform:rotate(-6deg)}
+.ph{width:470px;background:#111;border-radius:60px;padding:16px;box-shadow:14px 14px 0 #231C1E;transform:rotate(3deg)}
+.ps{background:#fff;border-radius:46px;overflow:hidden;padding:28px 0 18px}
+.ps .hd{font-size:28px;font-weight:800;padding:0 28px 18px;border-bottom:2px solid #eee}
+.tr{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:2px solid #f2f2f2;font-size:26px}
+.tr b{font-weight:800}.tr .m{color:#2F6BFF;font-weight:900}
+.ps .ft{font-size:22px;color:#888;text-align:center;padding-top:14px}
+.duo{display:flex;align-items:center;gap:30px;margin:10px 0 0}
+.plus{font-size:80px;font-weight:900;color:#D0416E}
+</style>
+<style>
+.c{background:transparent!important}
+@keyframes inL{0%{transform:translateX(-900px) rotate(-14deg);opacity:0}70%{transform:translateX(30px) rotate(-2deg);opacity:1}100%{transform:translateX(0) rotate(-3deg)}}
+@keyframes inR{0%{transform:translateX(900px) rotate(14deg);opacity:0}70%{transform:translateX(-30px) rotate(4deg);opacity:1}100%{transform:translateX(0) rotate(3deg)}}
+@keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.08);opacity:1}100%{transform:scale(1);opacity:1}}
+@keyframes row{0%{transform:translateY(20px);opacity:0}100%{transform:none;opacity:1}}
+@keyframes stamp{0%{transform:scale(3) rotate(-30deg);opacity:0}60%{transform:scale(.9) rotate(-12deg);opacity:.9}100%{transform:scale(1) rotate(-12deg);opacity:.85}}
+@keyframes tag{0%{transform:translateY(-40px);opacity:0}100%{transform:none;opacity:1}}
+#i5 .tag{animation:tag .3s ease-out both}
+#i5 .paper{animation:inL .45s cubic-bezier(.2,.8,.3,1) .05s both}
+#i5 .ph{animation:inR .45s cubic-bezier(.2,.8,.3,1) .25s both}
+#i5 .tr{animation:row .18s ease-out both}
+#i5 .tr:nth-of-type(2){animation-delay:.6s}#i5 .tr:nth-of-type(3){animation-delay:.72s}#i5 .tr:nth-of-type(4){animation-delay:.84s}#i5 .tr:nth-of-type(5){animation-delay:.96s}#i5 .tr:nth-of-type(6){animation-delay:1.08s}
+#i5 .stamp{animation:stamp .3s ease-out 1.2s both}
+#i5 .box{animation:pop .4s cubic-bezier(.2,.8,.3,1) 1.4s both}
+</style><div class="c" id="i5">
+ <div class="tag">월세 고수 · 2번 증빙</div>
+ <div class="duo">
+  <div class="paper"><div class="ex">예시</div>
+   <h3>주택 임대차 계약서</h3>
+   <div class="pf"><span>소재지</span><b>서울 ○○구 ○○동</b></div>
+   <div class="pf"><span>보증금</span><b>1,000만 원</b></div>
+   <div class="pf"><span>월세</span><b style="background:#FFE15A;padding:0 8px;border-radius:8px">50만 원</b></div>
+   <div class="pf"><span>기간</span><b>2026.01 ~ 2027.12</b></div>
+   <div class="ln" style="width:90%"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:55%"></div>
+   <div class="stamp">임대인</div>
+  </div>
+  <div class="ph"><div class="ps">
+   <div class="hd">이체 내역 · 받는 분: 집주인</div>
+   <div class="tr"><b>12.01 월세</b><span class="m">-500,000원</span></div>
+   <div class="tr"><b>11.01 월세</b><span class="m">-500,000원</span></div>
+   <div class="tr"><b>10.01 월세</b><span class="m">-500,000원</span></div>
+   <div class="tr"><b>09.01 월세</b><span class="m">-500,000원</span></div>
+   <div class="tr"><b>08.01 월세</b><span class="m">-500,000원</span></div>
+   <div class="ft">매달 계좌이체 ✅ (예시)</div>
+  </div></div>
+ </div>
+ <div class="box" style="margin-top:60px;padding:36px 40px">
+  <div class="mid" style="font-size:58px">계약서 <span class="plus" style="font-size:58px">+</span> 이체 내역<br><span class="hl">이 두 개면 끝</span> 🙆</div>
+  <div class="note" style="margin-top:20px">집주인 동의 필요 없음 · 회사 제출 땐 등본도 같이</div>
+ </div>
+</div>
+</body></html>
