@@ -546,6 +546,76 @@ def classy_auction():
     return a, side
 
 
+def toheo_extension():
+    a = Post("2026-12-toheo-extension", "서울 토지거래허가구역 6개월 연장 (2027.6.30까지) — 마포·서대문 집 살 때 체크",
+             "데이터: 국토교통부 2026.12.18 발표 (언론 보도 기준, 보도자료 원문 대조 전) · 국토교통부 아파트 매매 실거래 (마포구·서대문구, 해제 제외, 2026.12.18 조회) · 작성 규칙 MASTER v1.2")
+    a.text("{{서울 토지거래허가구역,\n12월 31일에 안 끝나요.}}")
+    a.text("12월 18일 국토교통부가", "**서울 전역 토지거래허가구역을 2027년 6월 30일까지 6개월 연장**한다고 발표했어요.", "연말에 풀릴지 기다리던 분들이 많았는데,", "결론은 **내년 상반기까지 지금 규칙 그대로**예요.")
+    a.blank(); a.greet(); a.blank()
+    a.quote("**한 줄 요약** 서울 25개 구 + 경기 12곳 토허 **2027.6.30까지 연장** · 투기과열지구·조정대상지역도 유지 · 집 사면 **허가 + 4개월 안 입주 + 2년 실거주** 그대로 · 전세 끼고 사기(갭투자) 여전히 안 돼요", "기본")
+
+    a.head(1, "한눈에 정리")
+    a.table(["항목", "내용"],
+            [["기간", "2027년 1월 1일 ~ **6월 30일** (6개월)"],
+             ["지역", "**서울 25개 구 전체** + 경기 12곳"],
+             ["경기 12곳", "수원 장안·팔달·영통 · 성남 분당·수정·중원 · 용인 수지 · 안양 동안 · 광명 · 과천 · 의왕 · 하남"],
+             ["같이 유지", "투기과열지구 · 조정대상지역"],
+             ["결정", "주거정책심의위원회·중앙도시계획위원회 의결 → 12.18 발표"]],
+            note="2025년 10·15 대책으로 지정된 구역을 그대로 연장 · 화성 동탄·용인 기흥·구리는 별도로 2027.12.31까지 지정돼 있어요")
+
+    a.head(2, "집 살 때, 그대로인 것")
+    a.numbered("① 허가 먼저", "계약 전에 **구청 허가**를 받아야 해요", "허가 없이 맺은 계약은 효력이 없어요")
+    a.numbered("② 4개월 안에 입주, 2년 실거주", "산 사람이 **직접 들어가 2년** 살아야 해요")
+    a.numbered("③ 전세 끼고 사기(갭투자)는 안 돼요", "세입자가 있는 집은 **만기가 맞아야** 살 수 있어요")
+    a.text("✔ 대상은 **아파트**예요 (같은 단지 안에 아파트가 있는 연립·다세대 포함 — 10·15 대책 기준)", "✔ 대지지분이 아주 작은 평형은 허가 대상이 아닐 수 있어요 — **단지·평형별로 확인**하세요")
+
+    a.head(3, "마포구 아파트, 거래는 이렇게 줄었어요")
+    a.table(["기간", "매매 거래", "한 달 평균"],
+            [["토허 전 1년 (2024.10~2025.9)", "3,766건", "약 314건"],
+             ["2025년 10월 (10.20 지정)", "419건", "—"],
+             ["**토허 후 1년 (2025.11~2026.10)**", "**1,802건**", "[[약 150건]]"],
+             ["2026년 11월", "95건", "신고 기한 남아 늘 수 있어요"]],
+            note="국토부 실거래 · 마포구 아파트 매매 · 계약일 기준 · 해제 거래 제외 · 2026.12.18 조회")
+    a.text("토허 전후 1년을 비교하면 거래가 **약 절반(52%↓)**으로 줄었어요.",
+           "✔ 지정 직후 2025년 11월엔 **90건**까지 떨어졌고,",
+           "✔ 2026년 4~5월에 224·273건으로 잠깐 늘었다가",
+           "✔ 9월엔 다시 **85건**이었어요.",
+           "다만 토허 전 1년엔 2025년 상반기 거래가 특히 많았던 시기가 들어 있어요.")
+    a.text("가격이 어떻게 될지는 토허 하나로 단정할 수 없어요.", "다만 **사고팔 수 있는 사람이 줄어든 건** 숫자로 보여요.")
+
+    a.head(4, "상황별로 이렇게 보세요")
+    a.numbered("🏠 집을 사려는 분", "‘6월에 풀리면 사자’는 계획은 위험해요 — **재연장 여부는 아직 몰라요**",
+               "지금 살 거라면 허가·입주 날짜부터 거꾸로 계산하세요")
+    a.numbered("🔑 집을 팔려는 분", "사는 사람이 **실거주할 수 있는 집**이어야 거래가 쉬워요",
+               "세입자가 있다면 **전세 만기·갱신 여부**부터 정리하세요")
+    a.numbered("📋 세입자 있는 집을 사고 싶은 분", "만기에 맞춰 **4개월 안에 입주**가 가능한지가 핵심이에요")
+    a.numbered("⚖️ 경매는 예외", "법원 경매로 사면 **토지거래허가 대상이 아니에요** (부동산거래신고법 제14조)",
+               "그래서 요즘 마포 아파트 경매에 사람이 몰려요 — 마포더클래시 59㎡ 경매에 **34명**이 들어왔어요")
+
+    a.note()
+
+    a.head(5, "6월 30일 이후는?")
+    a.text("이번엔 1년이 아니라 **6개월**만 연장됐어요.", "6월 말 전에 다시 연장할지, 풀지, 바꿀지 결정이 나와요.", "{{그때 시장 상황을 보고 정한다는 뜻이라, 미리 단정하지 않는 게 좋아요.}}", "결정이 나오면 바로 정리해 드릴게요.")
+
+    a.head(6, "정리하면")
+    a.text("✔ 서울 전역 토허 **2027년 6월 30일까지 연장**",
+           "✔ 허가 + 4개월 안 입주 + 2년 실거주 · 갭투자 불가 **그대로**",
+           "✔ 투기과열지구·조정대상지역(대출·세금 규제)도 유지",
+           "✔ 경매는 허가 예외",
+           "==‘언제 풀릴까’보다 ‘내 일정에 실거주가 되나’부터 확인하세요.==")
+    a.outro("새 글 알림을 받고 싶으시다면 블로그 이웃 추가 해 두세요. 6월 재연장 결정이 나오면 바로 정리할게요.",
+            "국토교통부 2026.12.18 발표(언론 보도) · 국토교통부 실거래가 공개시스템(2026.12.18 조회) 기준이에요 · 허가 대상·예외는 단지·면적마다 달라 계약 전 구청 확인이 필요해요")
+    a.signature("grandxi")
+    side = ["**제목(BEST)**: 서울 토지거래허가구역 6개월 연장｜2027년 6월까지, 마포·서대문 집 살 때 그대로인 3가지",
+            "**제목(대안)**: 토허 연말에 안 풀린다 — 2027.6.30까지 연장, 실거주 2년·갭투자 금지 그대로",
+            "**태그**: 토지거래허가구역, 토지거래허가구역연장, 서울토허, 토허제, 마포아파트, 서대문아파트, 실거주의무, 갭투자",
+            "**썸네일**: 「토허 6개월 연장」 / 「2027.6.30까지」 (마포 아파트 단지 사진 배경)",
+            "**⚠️ 올리기 전 확인**: 국토부 보도자료 원문 미대조 — 기간·지역은 5개 언론 일치 · '4개월 안 입주'는 디지털타임스 보도 기준 · 아파트 대상 범위는 10·15 대책 기준",
+            "**데이터**: 마포구(11440) 아파트 매매 2024.10~2026.11 월별 · 해제 제외 · 토허 전 12개월 3,766건 vs 후 12개월 1,802건 · 서대문구는 API 오류로 2025.4까지만 받아 본문에서 뺌 (필요하면 다시 조회)",
+            "**함께 링크**: 「마포더클래시 59㎡ 경매 결과」 · 「대흥동 아파트 — 토허 이후 매매 뚝」 · 「재건축 법령 체크」"]
+    return a, side
+
+
 def lagrande():
     a = Post("2026-11-raemian-lagrande", "래미안라그란데 입주 2년 차 실거주 후기",
              "데이터: 국토교통부 아파트 매매·전월세 실거래 (2025.1~2026.11 계약분, 해제 제외, 2026.11.17 조회) · 계약 만기는 전월세 신고의 계약기간 기준 · 단지 규모는 언론 보도 기준 · 작성 규칙 MASTER v1.2 (11-1 생활 전문지역)")
@@ -3962,7 +4032,7 @@ SERIES = {
                                    "2026-11-define-yeonhui", "2026-11-swiss-grand-hotel", "2026-11-sillim")},
     "2026-11-gyeonghuigung-epit": "【청약·분양】",
     **{k: "【착한언니 체크】" for k in ("2026-11-jaechohwan", "2026-11-jongbuse-notice", "2026-11-jeonse-fraud-minimum", "2026-11-registry-fee",
-                                    "2026-11-public-redevelopment-fee", "2026-12-tax-reform-jangteukgong", "2026-12-officetel-partial-guarantee")},
+                                    "2026-11-public-redevelopment-fee", "2026-12-tax-reform-jangteukgong", "2026-12-officetel-partial-guarantee", "2026-12-toheo-extension")},
     "2026-11-deal-story-template": "【거래 후기】",
 }
 BASE_TAGS = {
@@ -3975,7 +4045,7 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     drafts = []
     for fn in (the_classy, lagrande, maraepu, zaiella, sillim, min_guarantee, jaechohwan,
-               jongbuse, officetel_price, sinchon_room, lachels, bukahyeon2, imun_newtown, deal_story, public_redev_fee, registry_fee, swiss_grand, ahyeon_nogosan, nogosan, sinchon22_officetel, daeheung, gyeonghuigung_epit, define_yeonhui, imun_ipark_xi, hillstate_mapo, mapo_grancio, mapo_prestige_xi, songs8, tax_reform_2026, ewha_room, partial_guarantee, mapo_gran_xi_84c, mapo_top_price, jeonse_check, sw373, epu, lucky_doosan, classy_auction):
+               jongbuse, officetel_price, sinchon_room, lachels, bukahyeon2, imun_newtown, deal_story, public_redev_fee, registry_fee, swiss_grand, ahyeon_nogosan, nogosan, sinchon22_officetel, daeheung, gyeonghuigung_epit, define_yeonhui, imun_ipark_xi, hillstate_mapo, mapo_grancio, mapo_prestige_xi, songs8, tax_reform_2026, ewha_room, partial_guarantee, mapo_gran_xi_84c, mapo_top_price, jeonse_check, sw373, epu, lucky_doosan, classy_auction, toheo_extension):
         post, side = fn()
         ser = SERIES.get(post.slug, "")
         side = list(side)
