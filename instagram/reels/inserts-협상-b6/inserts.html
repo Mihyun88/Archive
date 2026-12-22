@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent}
+body{word-break:keep-all;font-family:Pretendard;color:#231C1E;width:1080px}
+.c{width:1080px;height:1920px;position:relative;overflow:hidden;padding:380px 80px 440px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:transparent}
+.tag{align-self:flex-start;margin:0 0 26px 10px;border:5px solid #fff;background:#231C1E;color:#FFE15A;border-radius:16px;padding:12px 28px;font-size:38px;font-weight:800}
+.box{width:100%;background:#fff;border:6px solid #231C1E;border-radius:40px;box-shadow:16px 16px 0 #231C1E;padding:56px 50px;text-align:center;position:relative}
+.hl{background:#FFE15A;padding:0 12px;border-radius:12px}
+.pk{background:#FFD3E1;padding:0 12px;border-radius:12px}
+.pink{color:#D0416E}
+.note{margin-top:30px;font-size:30px;color:#8a7d82;font-weight:600;text-align:center;line-height:1.5}
+/* chat */
+.chat{background:#B2C7DA;border-radius:28px;padding:34px 28px 40px;text-align:left}
+.who{display:flex;align-items:center;gap:16px;font-size:34px;font-weight:800;margin-bottom:12px}
+.av{width:78px;height:78px;border-radius:26px;background:#231C1E;color:#FFE15A;display:flex;align-items:center;justify-content:center;font-size:40px}
+.b{display:inline-block;max-width:84%;font-size:44px;font-weight:700;line-height:1.42;letter-spacing:-1px;padding:22px 30px;border-radius:30px;background:#fff;margin:6px 0 18px 94px}
+.me{display:flex;justify-content:flex-end}
+.me .b{background:#FEE500;margin:6px 0 18px 0}
+.stamp{position:absolute;right:-30px;bottom:-70px;transform:rotate(-12deg);border:10px solid #E0303A;color:#E0303A;background:rgba(255,255,255,.92);border-radius:26px;padding:10px 34px;font-size:104px;font-weight:900;letter-spacing:-4px}
+.stamp small{display:block;font-size:34px;letter-spacing:0;text-align:center;margin-top:-6px}
+/* compare */
+.cols{display:flex;gap:26px}
+.col{flex:1;border:5px solid #231C1E;border-radius:30px;padding:30px 18px 26px}
+.col h3{font-size:42px;font-weight:900;letter-spacing:-1.5px;margin-bottom:18px}
+.col .r{font-size:38px;font-weight:700;padding:14px 0;border-bottom:3px dashed #e5dde0;letter-spacing:-1px}
+.col .r b{display:block;font-size:52px;font-weight:900;letter-spacing:-2px}
+.col .t{margin-top:18px;border-radius:22px;padding:16px 6px;font-size:36px;font-weight:800}
+.col .t b{display:block;font-size:64px;font-weight:900;letter-spacing:-2px}
+.bad .t{background:#FFE3E6;color:#D0303A}
+.good{border-color:#231C1E;background:#FFFBE0}
+.good .t{background:#FFE15A}
+.res{margin-top:34px;font-size:60px;font-weight:900;letter-spacing:-2px;line-height:1.3}
+</style></head><body>
+
+<div class="c" id="n1">
+ <div class="tag">매수 고수 · 1번</div>
+ <div class="box" style="padding:44px 40px 36px">
+  <div class="chat" style="padding-bottom:190px">
+   <div class="me"><div class="b">소장님, 매도인분 원하시는 <b>중도금 날짜</b> 제가 맞춰 드릴게요 🙏</div></div>
+   <div class="who"><div class="av">🏠</div>소장님</div>
+   <div class="b">매도인분이 날짜 맞춰 주면<br><b>가격 조정</b>해 주신대요!</div>
+  </div>
+  <div class="stamp" style="bottom:120px;right:30px;font-size:92px">−3,000만<small>실제 사례</small></div>
+  <div class="note" style="margin-top:96px">예시 화면 · 3천 조정은 실제 사례 · 거래마다 달라요</div>
+ </div>
+</div>
+
+<div class="c" id="n2">
+ <div class="tag">매수 고수 · 2번 · 총액 비교</div>
+ <div class="box" style="padding:46px 34px">
+  <div class="cols">
+   <div class="col bad">
+    <h3>😵 수리 안 된 구축</h3>
+    <div class="r">집값<b>시세 −2천</b></div>
+    <div class="r">올수리비<b>+ 약 7천</b></div>
+    <div class="t">총액<b>시세 +5천</b></div>
+   </div>
+   <div class="col good">
+    <h3>😎 올수리 로열동</h3>
+    <div class="r">집값<b>시세 +2천</b></div>
+    <div class="r">수리비<b>거의 0</b></div>
+    <div class="t">총액<b>시세 +2천</b></div>
+   </div>
+  </div>
+  <div class="res">싸 보이는 집이<br><span class="hl">3천 더 비쌀 수도</span></div>
+  <div class="note">30평대 예시 · 올수리 약 6천~1억 · 범위·자재·업체마다 달라요</div>
+ </div>
+</div>
+
+<div class="c" id="n3">
+ <div class="tag">매수 고수 · 3번</div>
+ <div class="box" style="padding:44px 40px">
+  <div class="chat">
+   <div class="me"><div class="b">소장님, 저 <b>대출 상담 끝났고</b> 오늘 계약금 바로 보낼 수 있어요</div></div>
+   <div class="who"><div class="av">🏠</div>소장님</div>
+   <div class="b">아 그러시면…<br><span class="hl">광고 안 올린 매물</span><br>하나 있는데 보실래요? 👀</div>
+  </div>
+  <div class="note">예시 화면 · 좋은 매물은 '바로 살 사람'한테 먼저 가요</div>
+ </div>
+</div>
+</body></html>
