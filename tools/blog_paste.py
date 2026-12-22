@@ -3830,6 +3830,123 @@ def sw373():
     return a, side
 
 
+def arium2():
+    a = Post("2026-12-yonsei-arium2", "연세 아리움2차 오피스텔 — 신촌기차역 바로 앞, 연대·이대생 도보권 풀옵션 원룸",
+             "출처: 건물·호실 사진 직접 촬영(2026.12) · 준공·건축주는 건물 머릿돌 · 주차대수는 건축물대장 · 역·정류장 거리는 직선거리 기준 · 평수·옵션·주차비·보안은 착한언니 현장 확인 · 작성 규칙 MASTER v1.2")
+    I = "img/arium2/"
+    a.text("{{연대·이대 둘 다 걸어 다니는\n신촌기차역 바로 앞 오피스텔}}")
+    a.text("신촌에서 자취방 찾을 때\n**연대생도, 이대생도** 같이 보는 자리가 있어요.\n두 학교 **딱 중간, 신촌기차역 바로 앞**이에요.")
+    a.text("오늘은 그 자리에 있는\n**연세 아리움2차**를 보여 드릴게요.\n방 안 옵션부터 창밖 뷰까지\n**하나하나 직접 찍어 왔어요.**")
+    a.blank(); a.greet(); a.blank()
+    a.quote("**한 줄 요약** 연세 아리움2차(외벽 간판 「아리움 II」) · **신촌기차역(경의중앙선) 바로 앞** · **2021년 12월 준공** · 엘리베이터 2대 · **공동현관 보안 + 복도 CCTV** · 건물 앞 **경찰 지구대** · 약 5.3평 원룸 · **TV까지 기본 옵션** · 천장형 시스템에어컨 · 기계식 주차(입주민 월 8만 원 · SUV 불가)", "기본")
+    a.text("※ 보증금·월세는 호실·시기마다 달라요.\n문의 주시면 그날 기준으로 바로 안내해 드려요.", size=14, color="#888888")
+    a.image(I + "01-exterior.jpg", "연세 아리움2차 — 외벽에 세로로 「아리움 II」\n(직접 촬영)")
+
+    a.head(1, "어디에 있나요?")
+    a.image(I + "02-aerial.jpg", "위에서 본 모습 — 바로 옆으로 경의중앙선 철길과 큰길\n(직접 촬영)")
+    a.text("**신촌기차역(경의중앙선) 바로 앞**이에요.\n연대 쪽으로도, 이대 쪽으로도\n**걸어서 다니는 자리**예요.")
+    a.table(["어디까지", "거리"],
+            [["🚌 신촌기차역 버스정류장", "**직선 27m · 도보 약 1분**"], ["🚇 신촌역 (경의중앙선)", "**직선 119m · 도보 약 3분**"],
+             ["🚇 이대역 (2호선)", "직선 420m"], ["🚇 신촌역 (2호선)", "직선 598m"],
+             ["🏫 연세대 정문", "[직접 채우기 — 네이버 지도 도보 길찾기]"], ["🏫 이화여대 정문", "[직접 채우기 — 네이버 지도 도보 길찾기]"]],
+            note="역·정류장은 직선거리 기준이라 실제 걷는 거리는 조금 더 길 수 있어요")
+    a.text("✔ **2호선 두 역(이대·신촌)** 모두 걸어갈 수 있고\n✔ 경의중앙선 신촌역은 **3분**이라\n홍대·공덕·서울역 쪽도 편해요")
+    a.image(I + "30-view-sinchon.jpg", "높은 층 창밖 — 왼쪽이 신촌기차역, 아래가 신촌 청년푸드스토어 거리\n(직접 촬영)")
+    a.text("✔ 주변이 **신촌 먹자골목·청년푸드스토어**라\n밥 먹을 곳, 편의점 걱정이 없어요")
+
+    a.head(2, "건물 기본 정보")
+    a.image(I + "03-plaque.jpg", "건물 머릿돌 — 연세 아리움2차 · 2021년 12월 준공\n(직접 촬영)")
+    a.table(["항목", "내용"],
+            [["건물명", "**연세 아리움2차** (외벽 간판 「아리움 II」)"], ["위치", "서대문구 · **신촌기차역 바로 앞**"],
+             ["준공", "**2021년 12월** (건물 머릿돌 기준)"], ["건축주 · 시공사", "(주)연세종합건설"],
+             ["엘리베이터", "**2대**"], ["평수", "**약 5.3평** 원룸"],
+             ["보안", "**공동현관 보안** · **복도 CCTV** · 엘리베이터 홀 CCTV · 세대별 도어락"],
+             ["주차", "**기계식** · 대장상 75대 · **입주민 월 8만 원 별도** · **SUV 불가**"],
+             ["1층", "식당 등 상가"], ["관리비", "[직접 채우기]"],
+             ["임대 조건", "**문의** — 보증금·월세는 연락 주시면 안내해 드려요"]],
+            note="준공·건축주는 건물 머릿돌 · 주차대수는 건축물대장 · 평수·보안·주차비는 착한언니 현장 확인")
+    a.text("✔ 2021년 말 준공이라\n**아직 5년이 안 된 깨끗한 건물**이에요\n✔ 신촌기차역 앞에서 이 정도 연식, 흔치 않아요")
+
+    a.head(3, "보안 — 혼자 사는 학생도 안심")
+    a.image(I + "04-police.jpg", "건물 앞 — 길 건너 바로 경찰 지구대\n(직접 촬영 · 행인·차량 가림)")
+    a.text("길 하나만 건너면\n**경찰 지구대**가 있어요.\n밤늦게 귀가하는 학생에겐\n이게 은근 든든해요.")
+    a.image(I + "08-entrance.jpg", "공동현관 — 비밀번호를 눌러야 들어갈 수 있어요\n(직접 촬영)")
+    a.image(I + "09-elev-hall.jpg", "엘리베이터 홀 — 엘리베이터 2대\n(직접 촬영 · 층 표시 가림)")
+    a.image(I + "10-cctv-hall.jpg", "엘리베이터 앞에도 CCTV\n(직접 촬영)")
+    a.image(I + "12-corridor.jpg", "호실 복도 — 깔끔한 바닥, 복도 끝까지 환해요\n(직접 촬영 · 호수 가림)")
+    a.image(I + "11-cctv-door.jpg", "복도 천장 CCTV\n(직접 촬영 · 호수 가림)")
+    a.text("✔ **공동현관 보안** — 외부인이 그냥 못 들어와요\n✔ **복도·엘리베이터 앞 CCTV**\n✔ 세대별 **도어락**\n✔ 건물 앞 **경찰 지구대**")
+    a.text("[[부모님이 제일 먼저 묻는 게 보안이에요]]")
+    a.text("신촌은 밤에도 사람이 많은 동네라\n**건물 입구에서 한 번 걸러 주는지**가 중요해요.\n여기는 공동현관 + CCTV + 지구대까지\n**삼중으로 든든한 편**이에요.")
+
+    a.head(4, "방 안 — 약 5.3평 풀옵션")
+    a.image(I + "13-entry.jpg", "현관에서 본 모습 — 주방을 지나 창까지 쭉\n(직접 촬영)")
+    a.image(I + "15-room-wide.jpg", "방 전체 — 한쪽은 TV장, 한쪽은 책상·수납 벽\n(직접 촬영)")
+    a.image(I + "14-room-long.jpg", "창 쪽에서 현관 방향 — 양쪽 벽이 전부 수납\n(직접 촬영)")
+    a.text("약 5.3평인데\n**양쪽 벽을 통째로 수납장**으로 짜 놔서\n짐이 바닥에 안 나와요.\n그래서 실제보다 **넓어 보여요.**")
+    a.text("**들어가 있는 옵션**")
+    a.text("✅ **TV (기본 옵션)** ✅ 빌트인 냉장고\n✅ 드럼세탁기 ✅ 하이라이트 2구 + 후드\n✅ 천장형 시스템에어컨 ✅ 천장 환기 장치\n✅ 붙박이장 ✅ 책상 + 바퀴 달린 보조 테이블\n✅ 서랍장 ✅ 신발장 겸 수납장 ✅ 비디오폰")
+    a.image(I + "16-room-window.jpg", "큰 창과 TV장 — TV는 기본 옵션이에요\n(직접 촬영)")
+    a.image(I + "20-tv-wall.jpg", "TV장 문을 다 열면 — 옷 거는 칸 + 선반 + 아래 수납\n(직접 촬영)")
+    a.text("✔ **TV가 기본**이라\n따로 사거나 들고 올 필요가 없어요\n✔ TV장 옆이 바로 **옷장**이에요")
+    a.image(I + "18-wall-open.jpg", "반대쪽 벽을 다 열면 — 서랍장 · 냉장고 · 책상 · 옷장이 한 벽에\n(직접 촬영)")
+    a.text("[[한 벽에 냉장고·책상·옷장이 다 들어가요]]")
+    a.text("문을 닫으면 그냥 깔끔한 벽인데,\n열면 **서랍 3칸 · 냉장고 · 책상 · 옷장**이\n줄지어 나와요.\n책상 아래 **보조 테이블은 바퀴가 달려 있어서**\n빼면 책상이 넓어져요.")
+    a.image(I + "19-fridge.jpg", "빌트인 냉장고 — 위 냉장, 아래 냉동 3칸\n(직접 촬영)")
+    a.image(I + "17-corner.jpg", "코너 호실 — 창이 두 면이라 밝아요\n(직접 촬영)")
+    a.text("✔ 양 끝 **코너 호실**은 창이 두 면이에요\n✔ 호실마다 창 방향이 달라서\n**보러 가실 때 같이 비교**해 드려요")
+
+    a.head(5, "주방 · 세탁")
+    a.image(I + "22-kitchen.jpg", "주방 — 상부장, 식기건조대, 싱크 아래 수납, 옆에 드럼세탁기\n(직접 촬영)")
+    a.image(I + "23-cooktop.jpg", "하이라이트 2구와 싱크대\n(직접 촬영)")
+    a.image(I + "24-washer.jpg", "삼성 드럼세탁기\n(직접 촬영)")
+    a.text("✔ 하이라이트 위에 **레인지 후드**가 있어서\n요리 냄새가 덜 퍼져요\n✔ 세탁기는 **현관 옆 주방**에 있어요")
+    a.image(I + "21-storage.jpg", "현관 옆 키 큰 수납장 — 신발·청소도구·생필품까지\n(직접 촬영)")
+    a.image(I + "25-aircon.jpg", "천장형 시스템에어컨(삼성 무풍)과 환기 장치\n(직접 촬영)")
+    a.text("✔ 에어컨이 **천장형**이라\n벽걸이처럼 자리를 안 차지해요\n✔ 옆에 **환기 장치**도 천장에 같이 있어요")
+
+    a.head(6, "욕실")
+    a.image(I + "26-shower.jpg", "샤워 공간 — 골드 수전, 레인샤워 + 핸드샤워, 선반\n(직접 촬영)")
+    a.image(I + "27-bath-sink.jpg", "세면대와 팔각 거울, 변기 위 수납장\n(직접 촬영)")
+    a.image(I + "28-toilet.jpg", "욕실 정면 — 세면대 · 변기 · 샤워가 한 줄로\n(직접 촬영)")
+    a.text("화이트 타일에 **골드 포인트**라\n작은 욕실인데도 **호텔 느낌**이 나요.\n✔ **레인샤워 + 핸드샤워** 둘 다\n✔ 변기 위 **수납장**에 휴지·세면도구 정리")
+
+    a.head(7, "창밖 뷰")
+    a.image(I + "29-view-ewha.jpg", "높은 층 창밖 — 이화여대 캠퍼스가 한눈에\n(직접 촬영)")
+    a.text("높은 층 일부 호실은\n창밖으로 **이화여대 캠퍼스**가 보여요.\n신촌 한복판인데 **시야가 트여 있어요.**")
+    a.text("✔ 뷰가 나오는 **층·라인은\n문의 주시면 직접 알려 드릴게요**")
+
+    a.head(8, "주차 · 분리수거")
+    a.image(I + "05-parking.jpg", "주차장 입구 — 기계식 주차\n(직접 촬영 · 차량 번호 가림)")
+    a.image(I + "06-parking-sign.jpg", "주차 가능 차량 — 폭 1,900mm · 길이 5,050mm · 높이 1,550mm · 1,850kg 이하\n(직접 촬영)")
+    a.text("✔ **기계식 주차**예요 (건축물대장상 75대)\n✔ 입주민 주차비는 **월 8만 원 별도**\n✔ **SUV는 안 돼요** — 높이 1,550mm 넘는 차는 못 들어가요")
+    a.text("차 있으신 분은\n**차 높이부터 꼭 확인**하고 오세요.\n세단은 괜찮은데 SUV·RV는 안 돼요.")
+    a.image(I + "07-recycle.jpg", "건물 옆 분리수거 공간 — 종류별로 나눠 버려요\n(직접 촬영 · 차량 번호 가림)")
+
+    a.head(9, "정리하면")
+    a.text("✔ **연세 아리움2차** · 2021년 12월 준공\n**신촌기차역 바로 앞** · 연대·이대 도보권")
+    a.text("✔ 버스정류장 1분 · 경의중앙선 신촌역 3분\n· 2호선 이대역·신촌역도 걸어서")
+    a.text("✔ **공동현관 보안 · 복도 CCTV**\n· 엘리베이터 2대 · 건물 앞 경찰 지구대")
+    a.text("✔ 약 5.3평 · **TV까지 기본 옵션**\n빌트인 냉장고 · 드럼세탁기 · 시스템에어컨")
+    a.text("✔ 양쪽 벽 통수납 · 바퀴 달린 보조 책상\n· 골드 포인트 욕실")
+    a.text("✔ 기계식 주차 **월 8만 원 · SUV 불가**")
+    a.text("==보증금·월세·호실은\n이대 앞 착한언니 자이엘라점으로\n편하게 문의 주세요.==")
+    a.note("[직접 채우기 — 현장에서 느낀 점: 예) 학생들이 이 건물을 찾는 이유, 실제 방 보러 온 학생 반응]")
+    a.outro("새 글 알림을 받고 싶으시다면 블로그 이웃 추가 해 두세요. 이대 앞 월세 시세는 「이대 자취방 구하기 2027」 글에서 보세요.",
+            "평수·옵션·주차비는 현장 확인 기준이며 호실마다 다를 수 있어요 · 역·정류장 거리는 직선거리 기준이에요")
+    a.signature("zaiella")
+    side = ["**제목(BEST)**: 연세 아리움2차 오피스텔｜신촌기차역 바로 앞, 연대·이대생 도보권 풀옵션 원룸",
+            "**제목(대안)**: 신촌 원룸 찾는 연대·이대생이라면｜연세 아리움2차, TV까지 기본 옵션",
+            "**태그**: 연세아리움2차, 아리움2차, 신촌오피스텔, 이대오피스텔, 연대오피스텔, 신촌원룸, 이대원룸, 연대자취방, 이대자취방, 신촌기차역, 신촌월세, 착한언니복덕방",
+            "**더시우373(가칭)과 다른 건물**: 이 글은 2021년 준공 연세 아리움2차 — 신축 가칭 건물 글과 섞지 않기",
+            "**사진 30장 (12월 촬영)**: 수평·수직·밝기 보정 · 깨끗한 로고 · 가린 것: 호수(복도·현관문) · 엘리베이터 홀 층 표시 · 차량 번호판 · 행인 · 공동현관 유리 안 사람 · 엘리베이터 문에 비친 촬영자 · 간판 전화번호",
+            "**채울 것**: 연대·이대 정문 도보 시간(네이버 길찾기) · 관리비 · 📝 현장 노트",
+            "**확인**: 정확한 주소(번지) · 전용면적(㎡) — 실거래 공공데이터 서버가 오늘 응답이 없어서 못 넣었어요 · 세탁기 건조 기능(패널에 '건조추가' 표시) — 건조 겸용이면 옵션에 「건조 기능」 추가",
+            "**이대 뷰 호실**: 층·라인은 글에 안 적고 '문의 시 안내'로만 둠 — 사진 캡션에도 층수 안 넣었어요",
+            "**표시·광고**: 지금은 '임대조건 문의'라 건물 소개 글이에요 · 특정 호실의 보증금·월세를 적으면 중개대상물 표시·광고 명시사항 표를 꼭 넣어야 해요(송스8 글 형식)"]
+    return a, side
+
+
 def epu():
     a = Post("2026-12-ewha-prugio-city", "이대역 푸르지오시티 오피스텔 — 이대역 2분, 관리 잘 되는 학부모님 선호 건물",
              "출처: 건물·호실 사진 직접 촬영(2026.12, 19층 남향 호실) · 건물 정보 건축물대장 표제부(2026.12.9 조회) · 전용면적은 국토부 오피스텔 전월세 신고(28.8㎡) · 보안·엘리베이터·주차는 착한언니 현장 확인 · 작성 규칙 MASTER v1.2")
@@ -4028,7 +4145,7 @@ SERIES = {
     **{k: "【마포·서대문 아파트】" for k in ("2026-12-mapo-prestige-xi", "2026-12-sinchon-lucky-doosan", "2026-12-the-classy-auction", "2026-12-mapo-gran-xi", "2026-12-mapo-gran-xi-84c", "2026-12-mapo-top-price", "2026-11-hillstate-mapo-the-first", "2026-11-the-classy", "2026-11-maraepu", "2026-11-mapo-xi-hillstate-lachels", "2026-11-daeheung-apt")},
     "2026-11-raemian-lagrande": "【착한언니 사는 동네】",
     "2026-11-imun-ipark-xi": "【동대문 아파트】",
-    **{k: "【신촌·이대 오피스텔】" for k in ("2026-11-shinchon-zaiella", "2026-11-sinchon-room-guide", "2026-11-officetel-standard-price", "2026-11-sinchon2-2-officetel", "2026-11-songs8-officetel", "2026-12-ewha-room-2027", "2026-12-sw373-officetel", "2026-12-ewha-prugio-city")},
+    **{k: "【신촌·이대 오피스텔】" for k in ("2026-11-shinchon-zaiella", "2026-11-sinchon-room-guide", "2026-11-officetel-standard-price", "2026-11-sinchon2-2-officetel", "2026-11-songs8-officetel", "2026-12-ewha-room-2027", "2026-12-sw373-officetel", "2026-12-ewha-prugio-city", "2026-12-yonsei-arium2")},
     **{k: "【재개발 현장】" for k in ("2026-11-nogosan-redevelopment", "2026-11-ahyeon1-nogosan", "2026-11-imun-hwigyeong-newtown", "2026-11-bukahyeon2-relocation",
                                    "2026-11-define-yeonhui", "2026-11-swiss-grand-hotel", "2026-11-sillim")},
     "2026-11-gyeonghuigung-epit": "【청약·분양】",
@@ -4046,7 +4163,7 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     drafts = []
     for fn in (the_classy, lagrande, maraepu, zaiella, sillim, min_guarantee, jaechohwan,
-               jongbuse, officetel_price, sinchon_room, lachels, bukahyeon2, imun_newtown, deal_story, public_redev_fee, registry_fee, swiss_grand, ahyeon_nogosan, nogosan, sinchon22_officetel, daeheung, gyeonghuigung_epit, define_yeonhui, imun_ipark_xi, hillstate_mapo, mapo_grancio, mapo_prestige_xi, songs8, tax_reform_2026, ewha_room, partial_guarantee, mapo_gran_xi_84c, mapo_top_price, jeonse_check, sw373, epu, lucky_doosan, classy_auction, toheo_extension):
+               jongbuse, officetel_price, sinchon_room, lachels, bukahyeon2, imun_newtown, deal_story, public_redev_fee, registry_fee, swiss_grand, ahyeon_nogosan, nogosan, sinchon22_officetel, daeheung, gyeonghuigung_epit, define_yeonhui, imun_ipark_xi, hillstate_mapo, mapo_grancio, mapo_prestige_xi, songs8, tax_reform_2026, ewha_room, partial_guarantee, mapo_gran_xi_84c, mapo_top_price, jeonse_check, sw373, epu, lucky_doosan, classy_auction, toheo_extension, arium2):
         post, side = fn()
         ser = SERIES.get(post.slug, "")
         side = list(side)
