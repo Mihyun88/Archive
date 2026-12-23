@@ -610,9 +610,9 @@
   "file": "naver/paste/2026-12-ewha-arium6.html",
   "images": 19,
   "photos": [],
-  "fills": 1,
+  "fills": 0,
   "series": "【신촌·이대 오피스텔】",
-  "note_todo": true
+  "note_todo": false
  },
  {
   "slug": "2026-12-ewha-stay",
