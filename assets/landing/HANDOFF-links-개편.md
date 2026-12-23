@@ -115,3 +115,17 @@
   > 💛 팔로우해 두시면 프로필 링크에서 **언제든** 자료를 다시 볼 수 있어요
 - 소셜비즈(DM) 안내 문구가 있으면 빼기 (DM 발송이 막혀 있어서 안 씀)
 - 새 버튼 **증여** 추가 (위 표, 최신 릴스라 그리드 맨 앞) · 검색 키워드: 증여, 부모님, 결혼, 혼인
+
+---
+
+# 12/23 업데이트 요청 (인스타 세션 → 홈페이지 세션)
+
+## 지금 /links 「댓글로 신청한 자료」에 없는 것
+| 버튼 | 썸네일 | 링크 | 위치 |
+|---|---|---|---|
+| **2027** ⭐NEW (12/23 카드뉴스, '2027' 댓글) | https://raw.githubusercontent.com/mihyun88/Archive/main/assets/landing/thumbs/2027.png | https://www.notion.so/43ff79216746813e9f70e1375e93e0a9 | 맨 앞 (왼쪽 위) |
+| **협상** ⭐NEW (12/22 릴스, '협상' 댓글) | https://raw.githubusercontent.com/mihyun88/Archive/main/assets/landing/thumbs/hyeopsang.png | https://www.notion.so/43df79216746817fbb5df6d98618422b | 두 번째 |
+- ⚠️ 협상 링크는 **43df (최신)** — 위 표의 431f(12/9 옛날 페이지) 말고 이걸로
+- utm_content=links_2027 / links_hyeopsang
+- NEW 배지: 증여 → 2027·협상으로 이동 (증여는 배지 빼기)
+- 검색창 키워드에 「2027」「협상」「네고」 추가
