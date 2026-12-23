@@ -178,6 +178,23 @@ def _ver(rel):
         return ""
 
 
+
+def _no_selfshot(desc):
+    """사진 설명에서 '(직접 촬영)' 표기 빼기 — 대표님 요청(12/23): 블로그 글에 '직접 촬영'은 쓰지 않음"""
+    import re
+    def f(m):
+        t = re.sub(r"직접 ?촬영", "", m.group(1))
+        t = re.sub(r"\s{2,}", " ", t)
+        t = re.sub(r"^[\s·,—-]+|[\s·,—-]+$", "", t)
+        t = re.sub(r"\s*·\s*·\s*", " · ", t).strip()
+        if not t or re.fullmatch(r"\d{4}\.\d{1,2}", t):
+            return ""
+        return "(" + t + ")"
+    out = re.sub(r"\(([^()]*직접 ?촬영[^()]*)\)", f, desc)
+    out = re.sub(r"\s*[—-]\s*직접 ?촬영(\s*\d{4}\.\d{1,2})?", "", out)
+    return re.sub(r"[ \t]*\n\s*$", "", out).strip()
+
+
 class Post:
     def __init__(self, slug, title, meta):
         self.slug, self.title, self.meta, self.b = slug, title, meta, []
@@ -246,6 +263,7 @@ class Post:
 
     def image(self, rel, desc):
         """공식 도면 등 실제 이미지: 미리보기에 표시 + 업로드 안내"""
+        desc = _no_selfshot(desc)
         self.b.append(("photo",
             f'<p style="text-align:center;margin:12px 0 4px"><img src="{rel}{_ver(rel)}" alt="{esc(desc)}" style="max-width:100%;border:1px solid #ddd"></p>'
             + para(f"▲ {desc}", 13, "#999999", 26) + p()))
