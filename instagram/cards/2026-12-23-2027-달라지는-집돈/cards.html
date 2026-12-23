@@ -20,6 +20,37 @@ body{font-family:Pretendard;word-break:keep-all;width:1080px}
 .chips{display:flex;gap:14px;margin-top:36px}
 .chip{background:#FFF7E8;color:#3a2a1a;border-radius:999px;padding:12px 20px;font-size:31px;font-weight:800;letter-spacing:-1px}
 .hand{position:absolute;left:72px;top:72px;color:#fff;font-size:30px;font-weight:800;background:rgba(58,42,26,.55);padding:10px 20px;border-radius:999px}
+
+.in{background:#FFF8EC;padding:96px 80px 0;color:#3a2a1a}
+.in .top{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:800;color:#a08a74}
+.tag{display:inline-block;border-radius:999px;padding:12px 28px;font-size:36px;font-weight:800;margin-top:44px}
+.h{font-family:'Gaegu',Pretendard;font-weight:700;font-size:100px;line-height:1.02;letter-spacing:-10px;word-spacing:-4px;margin-top:26px}
+.h em{font-style:normal;position:relative;display:inline-block;z-index:1}
+.h em:after{content:"";position:absolute;left:-4px;right:-4px;bottom:6px;height:22px;border-radius:12px;z-index:-1;opacity:.85}
+.box{background:#fff;border-radius:36px;padding:44px 48px;margin-top:44px;box-shadow:0 10px 0 rgba(58,42,26,.07)}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:40px;font-weight:700;padding:16px 0;border-bottom:3px dashed #eadfce;letter-spacing:-1px}
+.row:last-child{border-bottom:0}
+.row b{font-weight:900}
+.li{font-size:40px;font-weight:700;line-height:1.5;letter-spacing:-1px;padding:10px 0}
+.li b{font-weight:900}
+.tip{margin-top:30px;background:#FFE9A8;border-radius:24px;padding:24px 32px;font-size:36px;font-weight:800;letter-spacing:-1px;line-height:1.45}
+.warn{background:#FFE0E7}
+.foot{position:absolute;left:80px;right:80px;bottom:52px;font-size:24px;color:#b3a08a;font-weight:600;display:flex;justify-content:space-between}
+.y{background:#FFE15A}.p{background:#FFB4C6}.g{background:#BFE6C6}.b{background:#BFDDF5}.o{background:#FFD3A8}
+.yu:after{background:#FFE15A}.pu:after{background:#FFB4C6}.gu:after{background:#BFE6C6}.bu:after{background:#BFDDF5}
+.sum{display:flex;align-items:center;gap:28px;background:#fff;border-radius:32px;padding:34px 40px;margin-top:24px;box-shadow:0 8px 0 rgba(58,42,26,.07)}
+.sum .ic{width:110px;height:110px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:58px;flex:none}
+.sum .who{font-size:32px;font-weight:800;color:#8a7560}
+.sum .what{font-size:44px;font-weight:900;letter-spacing:-1.5px;margin-top:4px}
+.rc{background:#fff;margin-top:40px;padding:48px 56px 40px;border-radius:12px;box-shadow:0 10px 0 rgba(58,42,26,.07);position:relative}
+.rc:after{content:"";position:absolute;left:0;right:0;bottom:-22px;height:24px;background:radial-gradient(circle at 18px -2px,transparent 18px,#fff 19px) 0 0/36px 24px}
+.rc .rt{text-align:center;font-size:44px;font-weight:900;letter-spacing:2px;padding-bottom:20px;border-bottom:4px dashed #3a2a1a}
+.rc .tot{display:flex;justify-content:space-between;font-size:50px;font-weight:900;padding-top:22px;border-top:4px dashed #3a2a1a;margin-top:8px}
+.rc .tot span{color:#E8507A}
+.end{background:#FFF8EC;text-align:center}
+.big{font-family:'Gaegu',Pretendard;font-weight:700;font-size:108px;letter-spacing:-10px;line-height:1.1}
+.btn{display:inline-block;border-radius:30px;padding:30px 48px;font-size:46px;font-weight:900;margin-top:22px;letter-spacing:-1px}
+.tight .row{padding:10px 0;font-size:38px}.tight .box{padding:34px 48px;margin-top:34px}.tight .tip{margin-top:24px}.tight .tag{margin-top:34px}
 </style></head><body>
 <div class="card" id="c1">
  <div class="shade"></div>
@@ -31,5 +62,79 @@ body{font-family:Pretendard;word-break:keep-all;width:1080px}
   <div class="sub">월세 환급만 <span>최대 238만 원</span> 차이 나요</div>
   <div class="chips"><div class="chip">🏠 월세 사는</div><div class="chip">🔑 첫 집 준비</div><div class="chip">🧳 집 두고 전세</div><div class="chip">🏡 실거주</div></div>
  </div>
+</div>
+
+<div class="card in" id="c2"><div class="top"><span>착한언니복덕방 ✔</span><span>2027 · 1월 1일부터</span></div>
+ <div class="tag y">📌 한 판 정리 · 저장해 두세요</div>
+ <div class="h">우리 집은<br><em class="yu">어디에 해당돼요?</em></div>
+ <div class="sum"><div class="ic y">🏠</div><div><div class="who">월세 사는 부부</div><div class="what">월세 환급 최대 238만 원</div></div></div>
+ <div class="sum"><div class="ic p">🔑</div><div><div class="who">첫 집 준비하는 30대</div><div class="what">청년 전용 대출 신설 (예정)</div></div></div>
+ <div class="sum"><div class="ic b">🧳</div><div><div class="who">집 사 두고 전세 사는 부부</div><div class="what">전세대출 신규·연장 제한</div></div></div>
+ <div class="sum"><div class="ic g">🏡</div><div><div class="who">내 집에 사는 1주택자</div><div class="what">종부세 공제 12억 → 14억</div></div></div>
+ <div class="foot"><span>@goodsister4080 · 손안의 내 편 부동산</span><span>2 / 7</span></div>
+</div>
+<div class="card in" id="c3"><div class="top"><span>착한언니복덕방 ✔</span><span>2027 · 1월 1일부터</span></div>
+ <div class="tag y">🏠 월세 사는 부부</div>
+ <div class="h">월세 돌려받는 돈<br><em class="yu">이만큼 늘어요</em></div>
+ <div class="rc">
+  <div class="rt">🧾 2027 월세 환급 영수증</div>
+  <div class="row"><span>월세 100만 원 × 12달</span><b>1,200만 원</b></div>
+  <div class="row"><span>공제 한도</span><b>1,000 → 1,400만</b></div>
+  <div class="row"><span>공제율 (총급여 5,500만↓)</span><b>17%</b></div>
+  <div class="tot"><span style="color:#3a2a1a">돌려받는 돈</span><span>170 → 204만 원</span></div>
+ </div>
+ <div class="tip" style="margin-top:54px">💡 한도 꽉 채우면 <b>최대 238만 원</b><br>2027년 1월부터 낸 월세부터 · 이체 내역 챙기기</div>
+ <div class="foot"><span>@goodsister4080 · 손안의 내 편 부동산</span><span>3 / 7 · 예시: 총급여 5,500만 원 이하 기준</span></div>
+</div>
+<div class="card in" id="c4"><div class="top"><span>착한언니복덕방 ✔</span><span>2027 · 1월 1일부터</span></div>
+ <div class="tag p">🔑 첫 집 준비하는 30대</div>
+ <div class="h">39세까지 쓰는<br><em class="pu">청년 전용 대출</em> 생겨요</div>
+ <div class="box">
+  <div class="li">📛 <b>청년미래보금자리론</b></div>
+  <div class="li">🎂 만 39세 이하</div>
+  <div class="li">💰 연소득 7,000만 원 이하</div>
+  <div class="li">🏠 생애최초 내 집 마련</div>
+  <div class="li">📈 4억 이하 비아파트 LTV <b>최대 80%</b></div>
+ </div>
+ <div class="tip warn">⚠️ 2027년 1월 출시 <b>예정</b> · 조건은 출시 때 확정<br>지금은 내 소득·예산부터 정리해 두기</div>
+ <div class="foot"><span>@goodsister4080 · 손안의 내 편 부동산</span><span>4 / 7 · 금융당국 발표 기준</span></div>
+</div>
+<div class="card in" id="c5"><div class="top"><span>착한언니복덕방 ✔</span><span>2027 · 1월 1일부터</span></div>
+ <div class="tag b">🧳 집 사 두고 전세 사는 부부</div>
+ <div class="h">전세 연장할 때<br><em class="bu">대출이 막힐 수 있어요</em></div>
+ <div class="box">
+  <div class="li">🏢 수도권·규제지역 <b>아파트 1채</b> 있고</div>
+  <div class="li">🚪 그 집이 아닌 <b>남의 집 전세</b>에 살고</div>
+  <div class="li">🙅 그 집에 <b>산 적이 없다면</b></div>
+  <div class="li" style="margin-top:14px;font-size:44px">👉 <b>2027.1.1부터 전세대출<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;신규·연장 원칙적 제한</b></div>
+ </div>
+ <div class="tip">💡 전세 만기 6개월 전에<br>은행에 내 경우 먼저 물어보기</div>
+ <div class="foot"><span>@goodsister4080 · 손안의 내 편 부동산</span><span>5 / 7 · 금융당국 발표 기준 · 예외는 은행 확인</span></div>
+</div>
+<div class="card in tight" id="c6"><div class="top"><span>착한언니복덕방 ✔</span><span>2027 · 1월 1일부터</span></div>
+ <div class="tag g">🏡 내 집에 사는 1주택자</div>
+ <div class="h">세금은 이제<br><em class="gu">'살았느냐'</em>로 갈려요</div>
+ <div class="box">
+  <div class="li">🏛️ <b>종부세 기본공제</b> (2027년분)</div>
+  <div class="row"><span>실거주 1주택</span><b>12억 → 14억</b></div>
+  <div class="row"><span>안 사는 1주택</span><b>12억 그대로</b></div>
+  <div class="li" style="margin-top:18px">💸 <b>팔 때 공제</b> (예: 10년 보유·4년 거주)</div>
+  <div class="row"><span>2027년까지 팔면</span><b>56%</b></div>
+  <div class="row"><span>2028년</span><b>44%</b></div>
+  <div class="row"><span>2029년부터</span><b>32%</b></div>
+ </div>
+ <div class="tip">💡 오래 '살수록' 공제가 커지는 구조로 바뀌어요</div>
+ <div class="foot"><span>@goodsister4080 · 손안의 내 편 부동산</span><span>6 / 7 · 2026.12.22 공포 세법 기준</span></div>
+</div>
+<div class="card in end" id="c7"><div class="top"><span>착한언니복덕방 ✔</span><span>2027 · 1월 1일부터</span></div>
+ <div class="big" style="margin-top:120px">우리 집 얘기였다면</div>
+ <div class="btn y">🔖 저장해 두기</div>
+ <div class="big" style="margin-top:60px">짝꿍 얘기였다면</div>
+ <div class="btn p">💌 짝꿍에게 공유</div>
+ <div class="box" style="margin-top:80px;text-align:center">
+  <div style="font-size:44px;font-weight:900;letter-spacing:-1px">💬 '2027' 댓글 남기면</div>
+  <div style="font-size:38px;font-weight:700;margin-top:14px;color:#6b5844">우리 집 상황별 체크리스트<br>DM으로 보내 드려요 📩</div>
+ </div>
+ <div class="foot"><span>@goodsister4080 · 손안의 내 편 부동산</span><span>7 / 7 · 세부 조건은 시행령·공고로 확인</span></div>
 </div>
 </body></html>
