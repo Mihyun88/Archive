@@ -199,9 +199,9 @@ class Post:
 
     def greet(self):
         self.b.append(("body",
-            f'<p style="text-align:center;font-size:16px;line-height:1.8;margin:0;{FONT}">안녕하세요. '
-            f'<b><span style="color:#ffffff;background-color:#ff2d8a">착한언니복덕방</span></b> '
-            f'신촌자이엘라&amp;마포그랑자이 (착한언니) 부동산입니다.</p>'
+            f'<p style="text-align:center;font-size:16px;line-height:1.8;margin:0;{FONT}">안녕하세요, '
+            f'<b><span style="color:#ffffff;background-color:#ff2d8a">착한언니복덕방</span></b><br>'
+            f'신촌자이엘라 &amp; 마포그랑자이 부동산입니다.</p>'
             f'<p style="text-align:center;font-size:15px;line-height:1.8;margin:0;color:#666666;{FONT}">'
             f'2014년 겨울부터 신촌 한 자리, <b>12년째</b> 마포·서대문만 보고 있어요.</p>'))
 
