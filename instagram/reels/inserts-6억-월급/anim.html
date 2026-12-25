@@ -41,11 +41,11 @@ body{width:1080px;height:1920px;background:transparent;font-family:Pretendard;co
 </div>
 <script>
 const items=[
- {t:3.5,n:'집값 중 내 돈',v:18000,s:'1억 8,000만',tip:'대출 70% (생애최초) 빼고',c:'#F48FB1',h:340},
- {t:9.5,n:'취득세',v:660,s:'660만',tip:'💡 카드 무이자로 나눠 내기',c:'#F6C344',h:52},
- {t:15.5,n:'중개보수',v:264,s:'최대 264만',tip:'💡 상한 먼저 확인',c:'#7CCFA6',h:52},
- {t:21.5,n:'등기 비용',v:150,s:'약 150만',tip:'💡 법무사 견적 2~3곳 비교',c:'#7FB7E8',h:52},
- {t:28.5,n:'이사',v:200,s:'약 200만',tip:'💡 평일 중순 · 견적 3곳',c:'#F4A46A',h:52},
+ {t:1.0,n:'집값 중 내 돈',v:18000,s:'1억 8,000만',tip:'대출 70% (생애최초) 빼고',c:'#F48FB1',h:340},
+ {t:3.5,n:'취득세',v:460,s:'460만',tip:'💡 생애최초 200만 감면',c:'#F6C344',h:52},
+ {t:8.5,n:'중개보수',v:264,s:'최대 264만',tip:'💡 상한 먼저 확인',c:'#7CCFA6',h:52},
+ {t:12.5,n:'등기 비용',v:150,s:'약 150만',tip:'💡 법무사 견적 비교',c:'#7FB7E8',h:52},
+ {t:17.5,n:'이사',v:200,s:'약 200만',tip:'💡 평일 중순 · 견적 3곳',c:'#F4A46A',h:52},
 ];
 const T=document.getElementById('tower'),R=document.getElementById('rows');
 items.forEach((it,i)=>{const b=document.createElement('div');b.className='blk';b.style.background=it.c;b.style.height=it.h+'px';b.textContent=i==0?'1.8억':'';T.appendChild(b);it.b=b;
@@ -54,19 +54,19 @@ const ease=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);
 const back=x=>{if(x<=0)return 0;if(x>=1)return 1;const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 function fmt(man){man=Math.round(man);const e=Math.floor(man/10000),r=man%10000;return (e?e+'억 ':'')+(r?r.toLocaleString()+'만':'')||'0';}
 window.draw=function(t){
- const cardIn=ease((t-0.3)/0.6);const c=document.getElementById('card');c.style.opacity=cardIn;c.style.transform=`translateY(${(1-cardIn)*60}px)`;
+ const cardIn=ease((t-0.1)/0.5);const c=document.getElementById('card');c.style.opacity=cardIn;c.style.transform=`translateY(${(1-cardIn)*60}px)`;
  let total=0;
  items.forEach(it=>{const p=ease((t-it.t)/0.7);it.b.style.transform=`scaleY(${back((t-it.t)/0.6)})`;it.b.style.opacity=p>0?1:0;
   it.r.style.opacity=p;it.r.style.transform=`translateX(${(1-p)*80}px)`;total+=it.v*ease((t-it.t-0.1)/0.9);});
  document.getElementById('tot').innerHTML=(total<1?'0':fmt(total))+'<small>원</small>';
- const sp=(t-32)/0.35;const s=document.getElementById('stamp');s.style.opacity=sp>0?1:0;s.style.transform=`rotate(-8deg) scale(${sp<=0?2:sp>=1?1:2-sp})`;
+ const sp=(t-21.5)/0.35;const s=document.getElementById('stamp');s.style.opacity=sp>0?1:0;s.style.transform=`rotate(-8deg) scale(${sp<=0?2:sp>=1?1:2-sp})`;
  document.getElementById('stamp').textContent='합계 ✔';
- if(t>=32){const e=document.getElementById('tot');e.innerHTML='약 1억 9,300만<small>원</small>';e.style.color='#e8507a';}else document.getElementById('tot').style.color='#2b2623';
- const c2=ease((t-33.5)/0.6);const k=document.getElementById('card2');k.style.opacity=c2;k.style.transform=`translateY(${(1-c2)*60}px)`;
- const m2=ease((t-36.5)/0.5);document.getElementById('m2').style.opacity=m2;
- const m3=(t-39.5);const e3=document.getElementById('m3');e3.style.opacity=m3>0?1:0;e3.style.transform=`scale(${back(m3/0.5)})`;e3.style.transformOrigin='left center';
+ if(t>=21.5){const e=document.getElementById('tot');e.innerHTML='약 1억 9,100만<small>원</small>';e.style.color='#e8507a';}else document.getElementById('tot').style.color='#2b2623';
+ const c2=ease((t-22.5)/0.6);const k=document.getElementById('card2');k.style.opacity=c2;k.style.transform=`translateY(${(1-c2)*60}px)`;
+ const m2=ease((t-27)/0.5);document.getElementById('m2').style.opacity=m2;
+ const m3=(t-29);const e3=document.getElementById('m3');e3.style.opacity=m3>0?1:0;e3.style.transform=`scale(${back(m3/0.5)})`;e3.style.transformOrigin='left center';
  const v=Math.round(750*ease(m3/0.6));e3.textContent='약 '+(m3>0?v:0)+'만';
- const m4=ease((t-40.6)/0.5);const e4=document.getElementById('m4');e4.style.opacity=m4;e4.style.transform=`translateY(${(1-m4)*30}px)`;
+ const m4=ease((t-30.1)/0.5);const e4=document.getElementById('m4');e4.style.opacity=m4;e4.style.transform=`translateY(${(1-m4)*30}px)`;
 };
 draw(0);
 </script></body></html>
