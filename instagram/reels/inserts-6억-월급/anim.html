@@ -33,10 +33,10 @@ body{width:1080px;height:1920px;background:transparent;font-family:Pretendard;co
  <div class="rows" id="rows"></div>
 </div>
 <div class="card2" id="card2">
- <div class="m1" id="m1">매달 대출 갚는 돈 <b>약 213만</b> <span style="font-size:28px">(30년·4.5% 예시)</span></div>
+ <div class="m1" id="m1">매달 대출 갚는 돈 <b>약 226만</b> <span style="font-size:28px">(30년·5% 예시)</span></div>
  <div class="m2" id="m2">월급의 30% 이내라면, 필요한 월급은</div>
- <div class="m3" id="m3">약 710만</div>
- <div class="m4" id="m4">맞벌이 355만 × 2 👫</div>
+ <div class="m3" id="m3">약 750만</div>
+ <div class="m4" id="m4">맞벌이 375만 × 2 👫</div>
 </div>
 </div>
 <script>
@@ -65,7 +65,7 @@ window.draw=function(t){
  const c2=ease((t-33.5)/0.6);const k=document.getElementById('card2');k.style.opacity=c2;k.style.transform=`translateY(${(1-c2)*60}px)`;
  const m2=ease((t-36.5)/0.5);document.getElementById('m2').style.opacity=m2;
  const m3=(t-39.5);const e3=document.getElementById('m3');e3.style.opacity=m3>0?1:0;e3.style.transform=`scale(${back(m3/0.5)})`;e3.style.transformOrigin='left center';
- const v=Math.round(710*ease(m3/0.6));e3.textContent='약 '+(m3>0?v:0)+'만';
+ const v=Math.round(750*ease(m3/0.6));e3.textContent='약 '+(m3>0?v:0)+'만';
  const m4=ease((t-40.6)/0.5);const e4=document.getElementById('m4');e4.style.opacity=m4;e4.style.transform=`translateY(${(1-m4)*30}px)`;
 };
 draw(0);
