@@ -26,6 +26,11 @@ body{width:1080px;height:1920px;background:transparent;font-family:Pretendard;wo
 #s2 .bar .r{position:absolute;right:20px;top:0;bottom:0;display:flex;align-items:center;font-size:28px;font-weight:700;color:#55555a}
 #s2 .row2{display:flex;justify-content:space-between;align-items:flex-end}
 #s3{display:flex;flex-direction:column;justify-content:center}
+#s0{display:flex;flex-direction:column;justify-content:center}
+#s0 .two{display:flex}#s0 .two>div{flex:1;text-align:center}#s0 .two>div+div{border-left:2px solid #eee}
+#s0 .v{font-size:76px;font-weight:800;letter-spacing:-3px;margin-top:8px;white-space:nowrap}
+#s0 .blur{filter:blur(16px);color:#E8507A}
+#s0 .lock{font-size:52px;margin-top:-92px;position:relative}
 #s3 .two{display:flex}
 #s3 .two>div{flex:1;text-align:center}
 #s3 .two>div+div{border-left:2px solid #eee}
@@ -34,6 +39,12 @@ body{width:1080px;height:1920px;background:transparent;font-family:Pretendard;wo
 #s3 .cta b{color:#FFD15C}
 </style></head><body>
 <div class="card" id="card">
+ <div class="sc" id="s0">
+  <div class="two">
+   <div id="z1"><div class="cap">6억 아파트 · 내 돈</div><div class="v">1억 9천</div></div>
+   <div id="z2"><div class="cap">필요한 월급</div><div class="v blur">750만</div><div class="lock">🔒</div></div>
+  </div>
+ </div>
  <div class="sc" id="s1">
   <div class="left"><div class="cap">필요한 현금</div><div class="tot" id="tot">0원</div><canvas id="d" width="500" height="500"></canvas></div>
   <div class="right" id="rows"></div>
@@ -77,7 +88,7 @@ window.draw=function(t){
  const cin=ease((t-0.2)/0.5);$('card').style.opacity=cin;$('card').style.transform=`translateY(${(1-cin)*50}px) scale(${.96+.04*cin})`;
  // scene switch
  const o1=1-ease((t-21.8)/0.4),i2=ease((t-22.2)/0.4),o2=1-ease((t-32.6)/0.4),i3=ease((t-33.0)/0.4);
- $('s1').style.opacity=o1;$('s2').style.opacity=i2*o2;$('s3').style.opacity=i3;
+ const o0=1-ease((t-3.0)/0.4),i1=ease((t-3.3)/0.4);$('s0').style.opacity=o0;show($('z1'),ease((t-0.4)/0.5));show($('z2'),ease((t-1.6)/0.5));$('s1').style.opacity=o1*i1;$('s2').style.opacity=i2*o2;$('s3').style.opacity=i3;
  // s1
  items.forEach(it=>show(it.r,ease((t-it.t)/0.5),30));
  let total=0;items.forEach(it=>{total+=it.v*ease((t-it.t-0.1)/0.9)});
