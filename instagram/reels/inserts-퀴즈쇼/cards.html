@@ -35,14 +35,26 @@
 .chart{border-bottom:4px solid rgba(255,255,255,.8)}.col .v{font-size:42px}.col.top .v{color:#FF6F9B;font-size:54px;-webkit-text-stroke:6px #fff}
 .lab div{font-size:38px;font-weight:800}
 .col b{box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.cmpw{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:90px;margin-top:20px;height:560px}
+.tw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.tw svg{display:block;transform-origin:50% 100%;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+.lv{font:900 54px Pretendard;color:#fff;text-shadow:0 0 2px #000,0 3px 0 rgba(0,0,0,.85),0 0 18px rgba(0,0,0,.7);margin-bottom:8px}
+.lv.pk{color:#FF6F9B;-webkit-text-stroke:5px #fff;paint-order:stroke fill;font-size:66px}
+.nm{font:800 42px Pretendard;color:#fff;margin-top:10px;text-shadow:0 0 2px #000,0 3px 0 rgba(0,0,0,.85)}
+/*d*/.diff{position:relative;white-space:nowrap;text-align:center;margin-top:14px;font:400 60px 'Black Han Sans';color:#FFE36B;line-height:1.1;-webkit-text-stroke:6px #d62a50;paint-order:stroke fill;text-shadow:0 6px 0 #8f1532;}
+.gap{position:absolute;left:225px;width:410px;height:0;border-top:5px dashed #FFE36B;filter:drop-shadow(0 0 6px rgba(0,0,0,.8))}
+.ch,.big,.diff,.lv,.nm{will-change:transform,opacity}
 </style></head><body>
 <iframe id="studio" frameborder="0" style="width:1080px;height:1920px;border:0"></iframe>
 <div class="card" id="c1">
  <div class="ttl">부산 해운대 엘시티 더샵</div>
- <div class="photo"></div>
- <div style="display:flex;align-items:flex-end;justify-content:center;gap:50px">
-  <div class="big" style="white-space:nowrap">339m<small>85층</small></div>
-  </div>
+ <div class="photo" id="ph" style="height:380px"></div>
+ <div class="cmpw">
+  <div class="tw" id="t63"><div class="lv">약 250m</div><svg viewBox="0 0 100 265" width="190" height="330" preserveAspectRatio="none" id="s63"><defs><linearGradient id="gd" x1="0" x2="1"><stop offset="0" stop-color="#b8862b"/><stop offset=".5" stop-color="#ffd977"/><stop offset="1" stop-color="#9a6d1f"/></linearGradient></defs><path d="M10 265 L22 20 Q50 0 78 20 L90 265 Z" fill="url(#gd)" stroke="#fff" stroke-width="3"/></svg><div class="nm">63빌딩</div></div>
+  <div class="tw" id="tlct"><div class="lv pk">339m</div><svg viewBox="0 0 100 360" width="190" height="448" preserveAspectRatio="none" id="slct"><defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#2a2f55"/><stop offset=".5" stop-color="#5d6ab0"/><stop offset="1" stop-color="#1c2040"/></linearGradient><pattern id="win" width="12" height="14" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="6" height="7" fill="#ffe9a8" opacity=".75"/></pattern></defs><path d="M14 360 L14 30 L50 8 L86 22 L86 360 Z" fill="url(#gl)" stroke="#fff" stroke-width="3"/><path d="M14 360 L14 30 L50 8 L86 22 L86 360 Z" fill="url(#win)"/><path d="M14 30 L50 8 L86 22 L86 34 L50 20 L14 42Z" fill="#7ed957"/></svg><div class="nm">엘시티</div></div>
+  <div class="gap" id="gp"></div>
+ </div>
+ <div class="diff" id="df">63빌딩보다 약 90m 더 높아요!</div>
 </div>
 <div class="card" id="c2">
  <div class="big">25글자</div>
@@ -66,4 +78,18 @@ n.forEach((c,i)=>{const d=document.createElement('div');d.className='ch'+(i>=23?
 const q=new URLSearchParams(location.search),c=q.get('c')||'1';
 ['1','2','3'].forEach(k=>{if(k!=c)document.getElementById('c'+k).remove()});
 if(q.get('studio'))document.getElementById('studio').src='studio.html?layer=all&n='+c;else document.getElementById('studio').remove();
+
+const cl=(x)=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),pop=x=>{x=cl(x);return x<1?1+Math.sin(x*Math.PI)*.25*(1-x)+ (x-1)*0:1};
+window.setT=function(t){
+ if(c=='1'){const ph=document.getElementById('ph');ph.style.opacity=eo(t/0.3);ph.style.transform='scale('+(0.9+0.1*eo(t/0.3))+')';
+  const a=eo((t-0.5)/0.7),b=eo((t-1.0)/0.9);
+  document.getElementById('s63').style.transform='scaleY('+a+')';document.getElementById('slct').style.transform='scaleY('+b+')';
+  const v=(e,x)=>{e.style.opacity=cl(x)};document.querySelectorAll('#t63 .lv,#t63 .nm').forEach(e=>v(e,(t-1.1)/0.2));document.querySelectorAll('#tlct .lv,#tlct .nm').forEach(e=>v(e,(t-1.8)/0.2));
+  document.getElementById('gp').style.opacity=cl((t-1.9)/0.2);const d=document.getElementById('df');const k=cl((t-2.1)/0.25);d.style.opacity=k;d.style.transform='scale('+(k<1?0.4+0.8*k:1+0.15*Math.max(0,1-(t-2.35)/0.2))+')';}
+ if(c=='1'){const g=document.getElementById('gp'),a=document.getElementById('s63'),b=document.getElementById('slct');const P=g.parentElement.getBoundingClientRect(),A=(a.style.transform='scaleY(1)',a.getBoundingClientRect()),B=b.getBoundingClientRect(),_=(a.style.transform='scaleY('+eo((t-0.5)/0.7)+')'),k=.74;g.style.top=((A.top-P.top)/k)+'px';g.style.left=((A.left-P.left)/k)+'px';g.style.width=((B.right-A.left)/k)+'px';}
+ if(c=='2'){const ch=document.querySelectorAll('.ch');ch.forEach((e,i)=>{const s=0.25+i*0.11,k=cl((t-s)/0.12);e.style.opacity=k;e.style.transform='scale('+(k<1?0.3+0.9*k:1+0.2*Math.max(0,1-(t-s-0.12)/0.12))+')'});
+  const big=document.querySelector('#c2 .big');const s=0.25+25*0.11+0.1,k=cl((t-s)/0.2);big.style.opacity=k;big.style.transform='scale('+(k<1?0.4+0.8*k:1+0.15*Math.max(0,1-(t-s-0.2)/0.25))+')';
+  document.querySelector('#c2 .ttl').style.opacity=cl(t/0.2);}
+};
+if(q.get('t')!=null)setT(+q.get('t'));
 </script></body></html>
