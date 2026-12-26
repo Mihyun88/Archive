@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Orbitron:wght@800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:transparent;position:relative}
+#bg{position:absolute;inset:0;background:url(src-bg.png) center/cover}
+#person{position:absolute;left:290px;top:620px;width:500px;height:900px;border-radius:250px 250px 40px 40px;background:linear-gradient(180deg,#c9a99a,#7a5a52);opacity:.85;color:#fff;font:700 44px Pretendard;display:flex;align-items:center;justify-content:center}
+/* desk 1274x1023 scaled 0.70 => 892x716 */
+#desk{position:absolute;left:94px;top:1230px;width:892px;height:716px}
+#desk img{position:absolute;inset:0;width:100%;height:100%}
+.scr{position:absolute;left:206px;top:214px;width:487px;height:139px;display:flex;align-items:center;justify-content:center;gap:26px}
+.scr .lb{font:800 30px Orbitron;color:#ff6fa8;letter-spacing:4px;text-shadow:0 0 10px rgba(255,111,168,.9)}
+.scr .v{font:900 96px Orbitron;color:#FFD43B;text-shadow:0 0 8px #ffb700,0 0 26px rgba(255,190,0,.8);letter-spacing:4px}
+.scr:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 2px,transparent 2px 5px);pointer-events:none}
+.lamp{position:absolute;width:34px;height:34px;border-radius:50%;top:381px}
+.lamp.on{background:radial-gradient(circle at 40% 35%,#fffbe0,#FFD43B 45%,#ff9d00);box-shadow:0 0 18px 8px rgba(255,200,40,.85),0 0 50px 16px rgba(255,170,0,.45)}
+.plate{position:absolute;left:150px;width:592px;top:450px;text-align:center;font:400 62px 'Black Han Sans';color:#fff;letter-spacing:3px;text-shadow:0 3px 0 #c2507f,0 6px 14px rgba(120,20,60,.35)}
+.plate small{display:block;font:700 30px Pretendard;letter-spacing:8px;color:#fff;opacity:.9;margin-top:4px;text-shadow:0 2px 0 #c2507f}
+#ding{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.glow{position:absolute;left:715px;top:1180px;width:190px;height:120px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,40,60,.9),rgba(255,40,60,0) 70%);filter:blur(4px)}
+.burst{position:absolute;left:857px;top:1250px;width:0;height:0}
+.burst i{position:absolute;left:-6px;top:-60px;width:12px;height:60px;border-radius:6px;background:#FFE36B;box-shadow:0 0 12px rgba(255,220,80,.9);transform-origin:50% 100%}
+.dt{position:absolute;left:690px;top:1030px;transform:rotate(-8deg);font:400 96px 'Black Han Sans';color:#FFE36B;-webkit-text-stroke:5px #d62a50;paint-order:stroke fill;text-shadow:0 8px 0 #8f1532,0 0 30px rgba(255,210,80,.8);white-space:nowrap}
+</style></head><body>
+<div id="bg"></div><div id="person">대표님 영상 자리</div>
+<div id="desk"><img src="desk-crop.png">
+ <div class="scr"><span class="lb">SCORE</span><span class="v" id="v">0</span></div>
+ <div class="lamp" style="left:327px"></div><div class="lamp" style="left:429px"></div><div class="lamp" style="left:530px"></div>
+ <div class="plate">착한언니<small>부동산 퀴즈</small></div>
+</div>
+<div id="ding"><div class="glow"></div><div class="burst" id="bu"></div><div class="dt">띵동!</div></div>
+<script>
+const q=new URLSearchParams(location.search),n=+(q.get('n')||0),L=q.get('layer')||'all';
+document.getElementById('v').textContent=n;document.querySelectorAll('.lamp').forEach((e,i)=>{if(i<n)e.classList.add('on')});
+const bu=document.getElementById('bu');[-80,-50,-20,10,40,70].forEach(a=>{const i=document.createElement('i');i.style.transform=`rotate(${a}deg) translateY(-70px)`;bu.appendChild(i)});
+const rm=id=>document.getElementById(id).remove();
+if(L=='bg'){rm('person');rm('desk');rm('ding')}
+if(L=='desk'){rm('bg');rm('person');rm('ding')}
+if(L=='ding'){rm('bg');rm('person');rm('desk')}
+if(L=='all'&&!q.get('press'))rm('ding');
+</script></body></html>
