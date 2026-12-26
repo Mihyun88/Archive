@@ -838,6 +838,18 @@
    "insta": null,
    "folder": "https://github.com/Mihyun88/Archive/tree/main/assets/cards/cheongyak-bot",
    "memo": "릴스 q2 카드 버전 · 사진 표지 → 알림 화면 → 줍줍 표 → 2줄 프롬프트 → 캘린더+'신청은 직접' → CTA · ⚠️ 공고 날짜 지나면 표 숫자 교체"
+  },
+  {
+   "id": "c28",
+   "title": "연말연시 청약 달력 12/28~1/5 (카드뉴스 7장)",
+   "status": "대표님 확인",
+   "kind": "청약·뉴스",
+   "date": "2026-12-26",
+   "keyword": "청약",
+   "resource": "청약홈 공고 API 12/26 조회 · 분양가 = 주택형 최고가 · 표지 Canva AI 실사",
+   "insta": null,
+   "folder": "https://github.com/Mihyun88/Archive/tree/main/instagram/cards/2026-12-26-연말연시-청약",
+   "memo": "서울 4곳(반포124·문래 무순위·서대문포레스트힐·장안 솔렌시아) + 6억 이하 수도권 3곳(수원당수·검단·영종) · 12/27(일) 게시 추천 · 캡션·고정 댓글은 초안.md · '청약' 댓글 DM용 자격 체크표(노션) 아직 없음 · ⚠️ 거주지·무주택 요건은 공고문 확인"
   }
  ]
 }
