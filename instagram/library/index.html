@@ -89,7 +89,7 @@ function render(){
  const all=D[K].filter(x=>!gone(x));const cnt={};all.forEach(x=>{const v=st(x);cnt[v]=(cnt[v]||0)+1});
  document.getElementById('chips').innerHTML=ORDER[K].map(s=>`<button class="${s==F?'on':''}" onclick="F='${s}';render()">${s}${s!='전체'&&cnt[s]?' '+cnt[s]:''}</button>`).join('');
  let L=all.filter(x=>F=='전체'||st(x)==F);
- if(F=='전체'){const rank=v=>v=='촬영 예정'?0:v=='보류'?3:(v=='촬영 완료'||v=='게시 완료')?2:1;L=L.slice().sort((a,b)=>rank(st(a))-rank(st(b)))}
+ {const rank=v=>F!='전체'?0:v=='촬영 예정'?0:v=='보류'?3:(v=='촬영 완료'||v=='게시 완료')?2:1;L=L.slice().sort((a,b)=>rank(st(a))-rank(st(b))||String(b.date||'').localeCompare(String(a.date||'')))}
  document.getElementById('cnt').textContent=L.length+'개';
  document.getElementById('list').innerHTML=L.map(x=>{const s=st(x);const m=[`<span class="b s-${s.replace(/ /g,'_')}">${s}</span>`,x.format||x.kind?`<span class="b">${x.format||x.kind}</span>`:'',x.date?`<span class="b">📅 ${x.date}</span>`:'',x.keyword?`<span class="b">💬 ${esc(x.keyword)}</span>`:''].join('');
   const links=[x.insta?`<a href="${x.insta}" target="_blank">인스타 보기</a>`:'',x.file?`<a href="${x.file}" target="_blank">원본 파일</a>`:'',x.folder?`<a href="${x.folder}" target="_blank">원본 폴더</a>`:''].join('');
