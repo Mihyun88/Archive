@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:transparent;position:relative;font-family:Pretendard;color:#1d1d1f}
+#studio{position:absolute;inset:0}
+.card{position:absolute;left:110px;top:230px;transform:scale(.74);transform-origin:50% 0;width:860px;background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.45);padding:34px 34px 30px;overflow:hidden}
+.tag{display:inline-block;background:#E8507A;color:#fff;font:800 30px Pretendard;padding:8px 22px;border-radius:999px}
+.tag.y{background:#FFD43B;color:#1d1d1f}
+.ttl{font:800 44px Pretendard;margin-top:16px;letter-spacing:-1px}
+.big{font:400 120px 'Black Han Sans';color:#E8507A;line-height:1.05;margin-top:6px}
+.big small{font-size:56px;color:#1d1d1f;margin-left:10px}
+.photo{width:792px;height:560px;border-radius:26px;margin-top:22px;background:url(photo/lct-night.jpg) no-repeat;background-size:2112px auto;background-position:-660px -110px;position:relative}
+.photo .cap{position:absolute;right:14px;bottom:10px;font:500 18px Pretendard;color:rgba(255,255,255,.75)}
+.cmp{display:flex;align-items:flex-end;gap:40px;margin-top:24px;height:250px;padding-left:20px}
+.bar{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar b{display:block;width:120px;border-radius:14px 14px 0 0}
+.bar span{font:800 30px Pretendard;margin-top:10px}.bar em{font:700 26px Pretendard;font-style:normal;color:#666;margin-bottom:8px}
+.note{font:600 26px Pretendard;color:#777;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:26px}
+.ch{position:relative;height:118px;border-radius:18px;background:#FFF0F5;border:3px solid #F7B6CC;display:flex;align-items:center;justify-content:center;font:800 58px Pretendard;color:#1d1d1f}
+.ch i{position:absolute;left:8px;top:4px;font:700 18px Pretendard;font-style:normal;color:#E8507A}
+.ch.x{background:#FFF7D6;border-color:#FFD43B}
+.chart{display:flex;align-items:flex-end;gap:22px;height:430px;margin-top:26px;padding:0 6px;border-bottom:4px solid #eee}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.col b{width:100%;border-radius:16px 16px 0 0;background:#F4C2D3}
+.col.top b{background:linear-gradient(180deg,#FF6F9B,#E8507A)}
+.col .v{font:800 36px Pretendard;margin-bottom:8px}.col.top .v{color:#E8507A;font-size:44px}
+.lab{display:flex;gap:22px;padding:0 6px}.lab div{flex:1;text-align:center;font:700 24px Pretendard;color:#555;margin-top:10px;line-height:1.3}
+</style></head><body>
+<iframe id="studio" frameborder="0" style="width:1080px;height:1920px;border:0"></iframe>
+<div class="card" id="c1">
+ <span class="tag">정답 2번</span>
+ <div class="ttl">부산 해운대 엘시티 더샵</div>
+ <div class="photo"><span class="cap">사진: 308 Bees · Wikimedia Commons (CC0)</span></div>
+ <div style="display:flex;align-items:flex-end;justify-content:space-between">
+  <div class="big">339m<small>85층</small></div>
+  <div class="cmp" style="height:230px">
+   <div class="bar"><em>339m</em><b style="height:170px;background:#E8507A"></b><span>엘시티</span></div>
+   <div class="bar"><em>약 250m</em><b style="height:125px;background:#C9C9CF"></b><span>63빌딩</span></div>
+  </div>
+ </div>
+ <div class="note">* 시그니엘 레지던스(555m 롯데월드타워)는 오피스텔이라 제외</div>
+</div>
+<div class="card" id="c2">
+ <span class="tag">정답</span>
+ <div class="big">25글자</div>
+ <div class="ttl" style="margin-top:0">우리나라에서 이름이 제일 긴 아파트</div>
+ <div class="grid" id="g"></div>
+ <div class="note">광주전남공동혁신도시 빛가람 대방엘리움 로얄카운티 1차 · 띄어쓰기 빼고 셈</div>
+</div>
+<div class="card" id="c3">
+ <span class="tag">정답</span>
+ <div class="ttl">성수동 아크로서울포레스트 · 전용 273㎡</div>
+ <div class="big">290억</div>
+ <div class="chart">
+  <div class="col"><span class="v">145억</span><b style="height:150px"></b></div>
+  <div class="col"><span class="v">200억</span><b style="height:207px"></b></div>
+  <div class="col"><span class="v">250억</span><b style="height:258px"></b></div>
+  <div class="col top"><span class="v">290억</span><b style="height:300px"></b></div>
+ </div>
+ <div class="lab"><div>2022.4<br>PH129</div><div>2024.6<br>나인원한남</div><div>2025.2<br>나인원한남</div><div>2025.6<br>아크로서울<br>포레스트</div></div>
+ <div class="note">아파트 최고가 실거래 기준 · 국토교통부 실거래가 공개시스템</div>
+</div>
+<script>
+const n=[...'광주전남공동혁신도시빛가람대방엘리움로얄카운티1차'];const g=document.getElementById('g');
+n.forEach((c,i)=>{const d=document.createElement('div');d.className='ch'+(i>=23?' x':'');d.innerHTML='<i>'+(i+1)+'</i>'+c;g.appendChild(d)});
+const q=new URLSearchParams(location.search),c=q.get('c')||'1';
+['1','2','3'].forEach(k=>{if(k!=c)document.getElementById('c'+k).remove()});
+if(q.get('studio'))document.getElementById('studio').src='studio.html?layer=all&n='+c;else document.getElementById('studio').remove();
+</script></body></html>
