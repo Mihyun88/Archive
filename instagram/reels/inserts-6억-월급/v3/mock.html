@@ -14,7 +14,8 @@ body{width:1080px;height:1920px;background:transparent;font-family:Pretendard;wo
 .row{display:flex;justify-content:space-between;align-items:baseline;padding:13px 0;font-size:34px;letter-spacing:-1px}
 .A .row{border-bottom:2px solid #eee}.B .row{border-bottom:2px solid rgba(255,255,255,.35)}
 .row:last-child{border-bottom:0}
-.row span{font-weight:600;opacity:.75}.row b{font-weight:800}
+.row span{font-weight:600;color:#55555a}
+.row em{display:inline-block;width:22px;height:22px;border-radius:7px;margin-right:14px;vertical-align:-1px}.row b{font-weight:800}
 .row i{font-style:normal;font-size:24px;font-weight:600;color:#C8962E;margin-left:10px}
 .B .row i{color:#FFD98A}
 .face{position:absolute;left:240px;top:400px;width:600px;height:620px;border:4px dashed rgba(255,255,255,.7);border-radius:40px;color:#fff;font:700 40px Pretendard;display:flex;align-items:center;justify-content:center}
@@ -23,11 +24,11 @@ body{width:1080px;height:1920px;background:transparent;font-family:Pretendard;wo
 <div class="card" id="card">
  <div class="left"><div class="cap">필요한 현금</div><div class="tot">1억 9,100만</div><canvas id="d" width="500" height="500"></canvas></div>
  <div class="right">
-  <div class="row"><span>집값 내 돈</span><b>1억 8,000만</b></div>
-  <div class="row"><span>취득세<i>생애최초 −200만</i></span><b>460만</b></div>
-  <div class="row"><span>복비</span><b>최대 264만</b></div>
-  <div class="row"><span>등기비</span><b>약 150만</b></div>
-  <div class="row"><span>이사비<i>5톤</i></span><b>약 200만</b></div>
+  <div class="row"><span><em style="background:#E2B547"></em>집값 내 돈</span><b>1억 8,000만</b></div>
+  <div class="row"><span><em style="background:#E8507A"></em>취득세<i>생애최초 −200만</i></span><b>460만</b></div>
+  <div class="row"><span><em style="background:#4C8FE8"></em>복비</span><b>최대 264만</b></div>
+  <div class="row"><span><em style="background:#35B583"></em>등기비</span><b>약 150만</b></div>
+  <div class="row"><span><em style="background:#F28C38"></em>이사비<i>5톤</i></span><b>약 200만</b></div>
  </div>
 </div>
 <script>
@@ -35,9 +36,7 @@ const q=new URLSearchParams(location.search);document.getElementById('card').cla
 if(q.get('noface'))document.getElementById('face').remove();
 const c=document.createElement('canvas');c.width=c.height=200;const g=c.getContext('2d');const gr=g.createLinearGradient(0,0,200,200);gr.addColorStop(0,'#F7E3A1');gr.addColorStop(.5,'#D9A93F');gr.addColorStop(1,'#F2D27A');g.fillStyle=gr;g.fillRect(0,0,200,200);let s=3;const r=()=>{s=s*16807%2147483647;return s/2147483647};for(let i=0;i<900;i++){g.fillStyle=r()>.6?`rgba(255,255,255,${r()*.8})`:`rgba(150,100,20,${r()*.35})`;g.beginPath();g.arc(r()*200,r()*200,r()*1.3+.2,0,7);g.fill();}
 document.fonts.ready.then(()=>{const d=document.getElementById('d').getContext('2d'),P=d.createPattern(c,'repeat');
-const seg=[[18000,P],[460,'#E9C46A'],[264,'#B8B8B8'],[150,'#9a9a9a'],[200,'#6e6e6e']];const T=19074;let a=-Math.PI/2;
-// 6억 기준 30% 내 돈 + 70% 대출 표시
-d.lineWidth=70;d.beginPath();d.arc(250,250,200,-Math.PI/2,Math.PI*1.5);d.strokeStyle=(q.get('s')=='B')?'rgba(255,255,255,.35)':'#EFEFEF';d.stroke();
-d.beginPath();d.arc(250,250,200,-Math.PI/2,-Math.PI/2+Math.PI*2*0.3);d.strokeStyle=P;d.stroke();
-d.fillStyle=(q.get('s')=='B')?'#fff':'#1d1d1f';d.font='800 64px Pretendard';d.textAlign='center';d.fillText('30%',250,262);d.font='600 34px Pretendard';d.globalAlpha=.6;d.fillText('집값 6억 중 내 돈',250,300);});
+const segs=(q.get('d')=='2')?[[460,'#E8507A'],[264,'#4C8FE8'],[150,'#35B583'],[200,'#F28C38']]:[[18000,'#E2B547'],[460,'#E8507A'],[264,'#4C8FE8'],[150,'#35B583'],[200,'#F28C38']];const T=segs.reduce((s,x)=>s+x[0],0);let a=-Math.PI/2;d.lineWidth=70;
+segs.forEach(([v,col])=>{const b=a+Math.PI*2*v/T;d.beginPath();d.arc(250,250,200,a,b);d.strokeStyle=col;d.stroke();a=b;});
+d.fillStyle='#1d1d1f';d.textAlign='center';d.font='600 30px Pretendard';d.globalAlpha=.6;d.fillText('부대비용',250,232);d.globalAlpha=1;d.font='800 52px Pretendard';d.fillText('1,074만',250,292);});
 </script></body></html>
