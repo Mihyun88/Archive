@@ -36,14 +36,15 @@ const scenes=[
 ['04-감면',[[B.own],[B.tax2,'new']],'1억 8,460만','',P(30,120,700,2,'취득세 납부서',[['산출세액','<span class="strike">660만</span>'],['생애최초 감면','−200만'],['납부할 세액','460만','tot2']],'예시','<div class="stamp" style="right:40px;top:-30px">감면</div>')+`<div class="chip" style="top:640px;font-size:26px">40세 미만 27년 300만까지 예정 · 국회 통과 시</div>`],
 ['05-추가비용',[[B.own],[B.tax2],[B.fee,'new'],[B.law,'new','animation-delay:.6s']],'약 1억 8,900만','',P(0,0,520,-4,'중개보수 영수증',[['중개보수','240만'],['부가세','24만'],['합계','264만','tot2']])+P(230,400,520,4,'등기완료통지',[['법무사 보수','포함'],['채권·인지','포함'],['합계','약 150만','tot2']],'예시','<div class="seal">등기</div>')+`<div class="chip" style="top:830px;font-size:28px">은행 지정 아니면 보수 네고 → 20만 원 깎았어요</div>`],
 ['06-결론',[[B.own],[B.tax2],[B.fee],[B.law]],'약 1억 8,900만','glow',P(30,60,700,-1,'내가 준비할 현금',[['내 돈 (집값)','1억 8,000만'],['취득세','460만'],['복비','264만'],['법무사·채권','약 150만'],['합계','약 1억 8,900만','tot2']],'예시 · 이사비 제외')+`<div class="tag" style="top:700px;font-size:40px">월급은 얼마? 2편에서</div>`]];
+const OUT=process.env.BARONLY?'막대만/':'';if(OUT)fs.mkdirSync(path.resolve(__dirname,'막대만'),{recursive:true});
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});const FPS=30,DUR=3;
 for(const [n,blocks,tot,totcls,card] of scenes.filter(s=>!process.env.ONLY||s[0]===process.env.ONLY)){const f=path.resolve(__dirname,'_t.html');
  const bar=`<div class="bar"><div class="tot ${totcls}"><div class="k">준비할 현금</div><div class="v">${tot}</div></div><div class="stack">${blocks.map(x=>blk(x[0],x[1]||'',x[2]||'')).join('')}</div></div>`;
- fs.writeFileSync(f,`<!doctype html><html><head><meta charset="utf-8"><link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet"><style>${css}</style></head><body>${bar}<div class="card">${card}</div></body></html>`);
+ fs.writeFileSync(f,`<!doctype html><html><head><meta charset="utf-8"><link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet"><style>${css}</style></head><body>${bar}${process.env.BARONLY?'':`<div class="card">${card}</div>`}</body></html>`);
  await p.goto('file://'+f,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
  const fd=path.resolve(__dirname,'_frames');fs.rmSync(fd,{recursive:true,force:true});fs.mkdirSync(fd);
  for(let i=0;i<FPS*DUR;i++){await p.evaluate(t=>document.getAnimations().forEach(a=>{a.pause();a.currentTime=t}),i*1000/FPS);await p.screenshot({path:`${fd}/${String(i).padStart(4,'0')}.png`,omitBackground:true});}
- execSync(`ffmpeg -y -loglevel error -framerate ${FPS} -i ${fd}/%04d.png -c:v libvpx-vp9 -pix_fmt yuva420p -b:v 4M -auto-alt-ref 0 "${n}.webm"`);
- execSync(`ffmpeg -y -loglevel error -framerate ${FPS} -i ${fd}/%04d.png -c:v prores_ks -profile:v 4444 -pix_fmt yuva444p10le "${n}.mov"`);
- fs.copyFileSync(`${fd}/${String(FPS*DUR-1).padStart(4,'0')}.png`,`${n}-마지막장면.png`);}
+ execSync(`ffmpeg -y -loglevel error -framerate ${FPS} -i ${fd}/%04d.png -c:v libvpx-vp9 -pix_fmt yuva420p -b:v 4M -auto-alt-ref 0 "${OUT}${n}.webm"`);
+ execSync(`ffmpeg -y -loglevel error -framerate ${FPS} -i ${fd}/%04d.png -c:v prores_ks -profile:v 4444 -pix_fmt yuva444p10le "${OUT}${n}.mov"`);
+ fs.copyFileSync(`${fd}/${String(FPS*DUR-1).padStart(4,'0')}.png`,`${OUT}${n}-마지막장면.png`);}
 fs.rmSync(path.resolve(__dirname,'_frames'),{recursive:true,force:true});fs.unlinkSync(path.resolve(__dirname,'_t.html'));await b.close();console.log('ok')})();
