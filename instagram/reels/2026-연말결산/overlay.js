@@ -8,7 +8,7 @@ const html=`<!doctype html><html><head><meta charset="utf-8"><link href="https:/
 .box{flex:1;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);border-radius:30px;padding:24px 20px;text-align:center}
 .box .k{font:800 34px Pretendard;color:#ffd1de}.box .v{font:900 72px Pretendard;letter-spacing:-2px;font-variant-numeric:tabular-nums;white-space:nowrap}
 #yr{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 36px Pretendard;color:#fff;opacity:.85}
-#sub{position:absolute;left:70px;right:70px;bottom:250px;text-align:center;font:900 60px Pretendard;line-height:1.35;word-break:keep-all;text-shadow:0 4px 16px rgba(0,0,0,.5)}
+#sub{position:absolute;left:40px;right:40px;bottom:300px;text-align:center;font:900 88px Pretendard;line-height:1.28;letter-spacing:-2px;word-break:keep-all;color:#fff;-webkit-text-stroke:10px #000;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.6)}
 #chip{position:absolute;right:60px;top:430px;background:#E8507A;font:900 38px Pretendard;padding:10px 26px;border-radius:999px}
 #intro{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column}
 #intro .y{font:900 300px Pretendard;letter-spacing:-10px;background:linear-gradient(#fff,#ffb3c8);-webkit-background-clip:text;color:transparent}
@@ -23,7 +23,7 @@ const html=`<!doctype html><html><head><meta charset="utf-8"><link href="https:/
 <div id="end"><div class="a">2027년에도<br><b>함께해요</b> ✨</div><div class="b">새해 복 많이 받으세요</div><div class="c">착한언니복덕방 · @goodsister4080</div></div>
 <script>
 const F=25518,V=5796659;const ease=t=>1-Math.pow(1-t,3);
-const subs=[[1.2,4.4,'2026년, 어려운 부동산 정보를<br>쉽게 알려드려 보자!<br>하고 다시 인스타그램을 시작했어요'],[4.4,7.6,'어느새 팔로워 <span style="color:#ffb3c8">2.5만</span> 명 🥹'],[7.6,10.8,'너무 감사한 한 해였습니다 🙏'],[10.8,13.2,'2027년에도<br>더 좋은 정보로 함께할게요']];
+const subs=[[1.2,4.4,'어려운 부동산 정보<br><span style="color:#FFE14D">쉽게 알려드려 보자!</span><br>하고 다시 시작한 인스타'],[4.4,7.6,'어느새 팔로워<br><span style="color:#FFE14D">2.5만 명</span> 🥹'],[7.6,10.8,'너무 감사한<br>한 해였습니다 🙏'],[10.8,13.2,'2027년에도<br><span style="color:#FFE14D">더 좋은 정보</span>로<br>함께할게요']];
 const chips=[[1.2,'🔥 조회 151만'],[3.6,'조회 35만'],[6.0,'조회 29만'],[8.4,'조회 26만'],[10.8,'조회 19만']];
 const fx=document.getElementById('fx');const P=[];const cols=['#E8507A','#ffd1de','#FFD166','#fff','#9ad1ff'];
 let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
