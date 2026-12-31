@@ -18,11 +18,11 @@ const html=`<!doctype html><html><head><meta charset="utf-8"><link href="https:/
 .sp{position:absolute;border-radius:50%}
 </style></head><body><div id="fx"></div><div class="gt" id="gt"></div><div class="gb" id="gb"></div>
 <div id="intro"><div class="y">2026</div><div class="s">착한언니복덕방의 한 해</div></div>
-<div id="cnt"><div class="box"><div class="k">팔로워 ♥</div><div class="v" id="f">0</div></div><div class="box"><div class="k">조회수 합계</div><div class="v" id="v">0</div></div></div>
-<div id="yr">2026년 릴스 기준</div><div id="chip"></div><div id="sub"></div>
+<div id="cnt"><div class="box"><div class="k">팔로워 ♥</div><div class="v" id="f">0</div></div><div class="box"><div class="k">조회수</div><div class="v" id="v">0</div></div></div>
+<div id="yr">최근 90일 조회수 · 인스타 인사이트</div><div id="chip"></div><div id="sub"></div>
 <div id="end"><div class="a">2027년에도<br><b>함께해요</b> ✨</div><div class="b">새해 복 많이 받으세요</div><div class="c">착한언니복덕방 · @goodsister4080</div></div>
 <script>
-const F=25518,V=5796659;const ease=t=>1-Math.pow(1-t,3);
+const F=25518,V=2568784;const ease=t=>1-Math.pow(1-t,3);
 const subs=[[1.2,4.4,'어려운 부동산 정보<br><span style="color:#FFE14D">쉽게 알려드려 보자!</span><br>하고 다시 시작한 인스타'],[4.4,7.6,'어느새 팔로워<br><span style="color:#FFE14D">2.5만 명</span> 🥹'],[7.6,10.8,'너무 감사한<br>한 해였습니다 🙏'],[10.8,13.2,'2027년에도<br><span style="color:#FFE14D">더 좋은 정보</span>로<br>함께할게요']];
 const chips=[[1.2,'🔥 조회 151만'],[3.6,'조회 35만'],[6.0,'조회 29만'],[8.4,'조회 26만'],[10.8,'조회 19만']];
 const fx=document.getElementById('fx');const P=[];const cols=['#E8507A','#ffd1de','#FFD166','#fff','#9ad1ff'];
