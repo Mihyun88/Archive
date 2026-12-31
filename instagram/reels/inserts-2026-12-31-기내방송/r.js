@@ -1,8 +1,8 @@
 const {chromium}=require('playwright');
 const css=`*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;background:transparent;font-family:Pretendard;position:relative}
-.t{position:absolute;left:60px;right:60px;top:1240px;text-align:center}
-.t p{display:inline;background:rgba(0,0,0,.55);color:#fff;font:700 54px Pretendard;line-height:1.55;padding:6px 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;word-break:keep-all}
-.t .en{display:block;margin-top:18px}.t .en span{background:rgba(0,0,0,.55);color:#eee;font:600 38px Pretendard;line-height:1.5;padding:4px 12px;-webkit-box-decoration-break:clone}
+.t{position:absolute;left:120px;right:150px;top:1120px;text-align:center}
+.t p{display:inline;background:rgba(0,0,0,.55);color:#fff;font:700 50px Pretendard;line-height:1.55;padding:6px 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;word-break:keep-all}
+.t .en{display:block;margin-top:18px}.t .en span{background:rgba(0,0,0,.55);color:#eee;font:600 34px Pretendard;line-height:1.5;padding:4px 12px;-webkit-box-decoration-break:clone}
 .ding{position:absolute;left:50%;top:300px;transform:translateX(-50%);background:#fff;color:#333;font:800 52px Pretendard;padding:18px 40px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3)}`;
 const T=(ko,en)=>`<div class="t"><p>${ko}</p><div class="en"><span>${en}</span></div></div>`;
 const cards={
