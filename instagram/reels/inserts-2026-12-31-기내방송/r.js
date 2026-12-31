@@ -8,7 +8,8 @@ const T=(ko,en)=>`<div class="t"><p>${ko}</p><div class="en"><span>${en}</span><
 const cards={
 '01-등기부':T('Pov. 실례지만 승객분들 중에<br>혹시 등기부등본 볼 줄 아시는 분 계십니까?','May I ask if any of our passengers<br>can read a property register?'),
 '02-보증금':T('…혹시 보증금 안 돌려주는<br>집주인 상대해 보신 분 계십니까?','…has anyone dealt with a landlord<br>who won\'t return the deposit?'),
-'00-띵동':'<div class="ding">🔔 띵동~ 기내 방송</div>'};
+'00-띵동':'<div class="ding">🔔 띵동~ 기내 방송</div>',
+'03-합본':T('Pov. 실례지만 승객분들 중에 혹시<br>보증금 안 돌려주는 집주인<br>상대해 보신 분 계십니까?','Has any passenger dealt with<br>a landlord who won\'t return the deposit?')};
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 for(const [n,h] of Object.entries(cards)){await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet"><style>${css}</style></head><body>${h}</body></html>`,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:n+'.png',omitBackground:true});}
 await b.close();console.log('ok')})();
