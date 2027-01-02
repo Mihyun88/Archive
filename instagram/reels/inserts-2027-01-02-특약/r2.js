@@ -1,0 +1,23 @@
+const {chromium}=require('playwright');const fs=require('fs');
+const P='file:///home/user/Archive/instagram/reels/inserts-2026-12-30/photos/';
+const base='<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:Pretendard;color:#111;background:transparent}</style>';
+// 릴스용: 계약서 종이 + 키워드만
+const reel=(n,kw,sub)=>base+'<style>body{width:1080px;height:1920px;position:relative}</style><div style="position:absolute;left:28px;right:28px;top:520px;background:#fbfaf5;border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.45);padding:40px 44px 70px"><div style="display:flex;justify-content:space-between;align-items:center;border-bottom:4px double #333;padding-bottom:18px"><span style="font-size:46px;font-weight:900;letter-spacing:6px">특약사항</span><span style="background:#1f7a4d;color:#fff;font-size:52px;font-weight:900;padding:6px 26px;border-radius:14px">'+n+'</span></div><div style="font-size:96px;font-weight:900;line-height:1.2;letter-spacing:-3px;margin-top:40px"><span style="background:linear-gradient(transparent 55%,#ffe14d 55%)">'+kw+'</span></div><div style="font-size:70px;font-weight:900;color:#E8507A;margin-top:26px">'+sub+'</div><div style="position:absolute;right:24px;bottom:16px;font-size:30px;font-weight:700;color:#999">예시</div></div>';
+const money=base+'<style>body{width:1080px;height:1920px;position:relative}</style><div style="position:absolute;left:28px;right:28px;top:520px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45)"><img src="'+P+'현금다발.jpg" style="width:100%;height:480px;object-fit:cover;display:block"><div style="padding:36px 20px 56px;text-align:center"><div style="font-size:170px;font-weight:900;letter-spacing:-6px;line-height:1">2천 <span style="color:#E8507A">→ 4천</span></div></div></div>';
+// 노션용: 실제 계약서처럼 (개인정보 가림)
+const row=(a,b)=>'<tr><td style="border:2px solid #555;background:#eee;font-weight:800;padding:14px 16px;width:22%">'+a+'</td><td style="border:2px solid #555;padding:14px 16px">'+b+'</td></tr>';
+const li=(t,h)=>'<li style="margin:14px 0;line-height:1.55">'+(h?'<span style="background:linear-gradient(transparent 55%,#ffe14d 55%);font-weight:800">'+t+'</span>':t)+'</li>';
+const contract=base+'<style>body{width:1240px;background:#fff}</style><div style="padding:60px 70px 70px;font-size:28px;position:relative"><div style="text-align:center;font-size:52px;font-weight:900;letter-spacing:14px">주택임대차계약서</div><div style="text-align:center;font-size:26px;color:#666;margin:8px 0 30px">(전세 · 예시)</div><table style="width:100%;border-collapse:collapse;font-size:28px">'+row('소재지','서울특별시 ○○구 ○○동 ○○ (○○호)')+row('보증금','금 ○억 원정 (계약금 10% · 잔금 90%)')+row('임대기간','2년')+'</table><div style="font-size:36px;font-weight:900;margin:40px 0 10px;border-bottom:3px solid #333;padding-bottom:10px">특약사항</div><ol style="padding-left:40px">'
++li('현 시설물 상태에서의 임대차계약이며, 등기부등본 확인한 계약임.')
++li('임대인은 임차인이 전세보증보험 반환보증 가입에 관한 서류 등 일체를 협조한다.',1)
++li('전세보증보험 반환보증 가입이 불가할 시에는 임대인은 계약금을 즉시 반환하고 본 계약은 무효이다.',1)
++li('임대인은 임차인이 전입신고 및 확정일자를 완료할 때까지 본 건물의 근저당, 가등기, 가압류 등과 제3자의 전입신고 또는 추가 확정일자 부여가 발생하지 않도록 하고, 위반 시 임차인은 본 계약을 해제할 수 있고 임대인은 계약금 및 지급된 전액을 즉시 반환한다.',1)
++li('임차인은 소모품 사용 중 파손 시 임차인 비용으로 수리하되, 임차인의 책임 없는 건물 노후 시설물의 고장 및 파손은 임대인이 수리한다. (선수리 후통보 금지)')
++li('임차인은 만기 3개월 전에 이사 여부를 임대인에게 통보하고 집 보여주기에 적극 협조한다.')
++li('기타 사항은 민법, 주택임대차보호법 및 부동산 임대차 계약 일반 관례에 따르기로 한다.')
++'</ol><div style="margin-top:34px;font-size:26px;color:#888;text-align:right">착한언니복덕방 실제 계약서 특약 예시 · 주소·금액·이름은 가렸어요</div><div style="position:absolute;right:60px;top:60px;border:6px solid #d7192b;color:#d7192b;font-weight:900;font-size:40px;padding:6px 18px;border-radius:12px;transform:rotate(8deg)">예시</div></div>';
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
+const R={'01-특약1-권리변동':reel('특약 1','잔금 익일까지<br>권리변동 ✕','어기면 계약 해제'),'01b-계약금-2천4천':money,'02-특약2-근저당말소':reel('특약 2','잔금날<br>근저당 말소','안 되면 전액 반환'),'03-특약3-보증보험':reel('특약 3','보증보험<br>가입 불가','계약금 즉시 반환')};
+for(const [n,h] of Object.entries(R)){fs.writeFileSync(__dirname+'/'+n+'.html',h);await p.goto('file://'+__dirname+'/'+n+'.html');await p.waitForTimeout(1800);await p.screenshot({path:n+'.png',omitBackground:true});fs.unlinkSync(__dirname+'/'+n+'.html');}
+await p.setViewportSize({width:1240,height:1000});fs.writeFileSync(__dirname+'/c.html',contract);await p.goto('file://'+__dirname+'/c.html');await p.waitForTimeout(1800);await p.screenshot({path:'/home/user/Archive/assets/notion/tukyak-contract-example.png',fullPage:true});fs.unlinkSync(__dirname+'/c.html');
+await b.close()})();
